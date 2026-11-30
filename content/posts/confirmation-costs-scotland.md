@@ -5,7 +5,7 @@ short: Confirmation costs in Scotland
 description: "Confirmation in Scotland is free for estates up to £50,000, then £351 up to £250,000 and £705 above that. Solicitors' fees for the executry are extra."
 summary: "From 1 April 2026, confirmation costs nothing when the estate for which it is required is £50,000 or less, £351 up to £250,000, and £705 above that. An estate of £36,000 or less can be prepared with help from the sheriff clerk, and there is no court fee for the confirmation itself. Solicitors' fees for the executry are extra."
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-11-30
 category: probate
 nations: [Scotland]
 service: grant
@@ -64,7 +64,7 @@ If the estate is over £36,000 and there is no will, you also apply to be appoin
 
 ## What a solicitor charges
 
-Solicitors offer confirmation only, or the full executry. Confirmation only is often a fixed fee: the firm prepares the inventory and the tax forms, and you collect the assets. Full executry is the collecting, the sale or transfer of property, the debts, the tax and the payments to beneficiaries. Firms charge a fixed fee, an hourly rate, or a percentage of the estate. Ask for any percentage as a pound figure for this estate before you compare it with a fixed fee. VAT is added to the legal fee.
+Solicitors offer confirmation only, or the full executry. Confirmation only is often a fixed fee: the firm prepares the inventory and the tax forms, and you collect the assets. Full executry is the collecting, the sale or transfer of property, the debts, the tax and the payments to beneficiaries. Firms charge a fixed fee, an hourly rate, or a percentage of the estate. Ask for any percentage as a pound figure for this estate before you compare it with a fixed fee. VAT is added to the legal fee. What that charge covers on a full executry, and how an executor can question the account, is set out in [solicitors' fees for winding up an estate in Scotland](/blog/executry-solicitor-fees-scotland/).
 
 [Compare confirmation-only fees in Scotland](/probate/scotland/). The total on Compare Legal includes VAT and the disbursements the firm lists. The court fee above should be one of those disbursements, or it should be named beside the quote.
 

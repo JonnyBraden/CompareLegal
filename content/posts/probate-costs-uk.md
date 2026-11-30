@@ -5,7 +5,7 @@ short: Probate costs across the UK
 description: "Court fees for probate and confirmation in England and Wales, Scotland and Northern Ireland, and how a solicitor's own charge sits on top of that fee."
 summary: Court and confirmation fees are fixed. The solicitor's charge is not. From 13 July 2026 the England and Wales probate fee is £526 on estates over £5,000. Scotland's confirmation fee from 1 April 2026 is nothing up to £50,000, then £351 or £705. Northern Ireland charges £326 above £10,000.
 date: 2026-11-13
-updated: 2026-11-21
+updated: 2026-11-30
 category: probate
 nations: [England, Wales, Scotland, Northern Ireland]
 service: grant
@@ -34,7 +34,7 @@ Executors apply to HM Courts and Tribunals Service, usually online. If inheritan
 
 ### Scotland
 
-There is no probate. Executors apply to the sheriff court for confirmation, using an inventory of the estate. Winding the estate up is called executry. Estates at or below the small-estate limit can use a simpler procedure, and the sheriff clerk's office can help with the forms. The limit and the steps are on the [Scottish Courts and Tribunals Service](https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland) page. You can [compare confirmation and probate fees](/probate/) across the UK, including firms in Scotland.
+There is no probate. Executors apply to the sheriff court for confirmation, using an inventory of the estate. Winding the estate up is called executry. Estates at or below the small-estate limit can use a simpler procedure, and the sheriff clerk's office can help with the forms. The limit and the steps are on the [Scottish Courts and Tribunals Service](https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland) page. You can [compare confirmation and probate fees](/probate/) across the UK, including firms in Scotland. The solicitor's own charge for the whole executry is a separate question: [solicitors' fees for winding up an estate in Scotland](/blog/executry-solicitor-fees-scotland/).
 
 ### Northern Ireland
 
