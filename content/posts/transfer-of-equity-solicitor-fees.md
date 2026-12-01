@@ -1,96 +1,119 @@
 ---
-title: "Transfer of equity solicitor fees"
-seo_title: "Transfer of Equity Solicitor Fees"
-short: Transfer of equity fees
-description: "Solicitor fees for adding or removing a name on the title deeds, the Land Registry fee, and when Stamp Duty, LTT or LBTT is due on the share taken on."
-summary: A transfer of equity changes the names on the title. The solicitor's fee is set by the firm. In England and Northern Ireland, Stamp Duty Land Tax is charged on cash paid plus any share of the mortgage taken on, and it is not charged on a transfer made under a divorce or separation order.
+title: "How much does a transfer of equity cost?"
+seo_title: "Transfer of equity costs in the UK"
+short: Transfer of equity costs
+description: "What a transfer of equity costs in the UK: the solicitor's fee, VAT, a registration fee, and any SDLT, LTT or LBTT on cash or a mortgage share taken on."
+summary: You pay the firm's legal fee, VAT at 20% on that fee, and a registration fee. Tax may also be due on cash paid and on mortgage debt the incoming owner takes on: Stamp Duty Land Tax in England and Northern Ireland, Land Transaction Tax in Wales, and LBTT in Scotland. The solicitor's fee is set by the firm.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-01
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: remortgage
 ---
-A transfer of equity adds someone to the title, or takes someone off it, without a sale on the open market. There is no official solicitor's fee. You pay the firm's legal fee, VAT at 20%, and a land-registry fee. You may also pay Stamp Duty Land Tax, Land Transaction Tax or Land and Buildings Transaction Tax, but only on the chargeable consideration: cash that changes hands, plus the share of any mortgage the incoming owner takes on. A gift with no mortgage and no cash is not normally taxed. You can [compare conveyancing fees](/conveyancing/) with VAT and disbursements in the total. If the mortgage is moving lender at the same time, read [remortgage legal fees](/blog/remortgage-legal-fees/) as well.
+A transfer of equity costs the firm's legal fee, VAT at 20% on that fee, and a registration fee from HM Land Registry in England and Wales, Registers of Scotland, or Land Registry NI. You may pay Stamp Duty Land Tax in England and Northern Ireland, Land Transaction Tax in Wales, or Land and Buildings Transaction Tax in Scotland, and the lender may charge to add or remove a borrower.
 
-## What are you paying for?
+[Compare conveyancing fees](/conveyancing/) with VAT and disbursements included. Moving the loan as well is covered in [remortgage legal fees](/blog/remortgage-legal-fees/). Lender "free legals" often exclude a change of owners.
 
-The legal work is more than a name change. The conveyancer checks the title, prepares the transfer, gets the lender's consent if there is a mortgage, and registers the new owners. If someone is coming off the mortgage, the lender has to agree to release them. If someone is joining, the lender usually reassesses the loan.
+## How much does a transfer of equity cost?
 
-On a separation, one firm often cannot act for both of you, because your interests differ. Budget for two sets of advice in that case. Where you are adding a partner and you both want the same outcome, one firm may be able to act, but it should say so plainly. [Questions to ask before you instruct](/blog/questions-to-ask-before-instructing-a-solicitor/) includes who the firm is acting for.
+Checked December 2026.
 
-## What is in the quote?
+| Part | England | Wales | Scotland | Northern Ireland |
+| --- | --- | --- | --- | --- |
+| Legal fee | Set by the firm | Set by the firm | Set by the firm | Set by the firm |
+| VAT on that fee | 20% | 20% | 20% | 20% |
+| Registration | HM Land Registry | HM Land Registry | Registers of Scotland | Land Registry NI |
+| Tax | SDLT to HMRC | LTT to the Welsh Revenue Authority | LBTT to Revenue Scotland | SDLT to HMRC |
+| Lender's fee | Set by the lender | Set by the lender | Set by the lender | Set by the lender |
 
-Checked 21 November 2026.
+VAT at 20% is the [standard rate](https://www.gov.uk/vat-rates) on the legal fee. HM Land Registry fees are not subject to VAT.
 
-| Part | What it is | Official figure, where there is one |
+## What is the Land Registry fee for a transfer of equity?
+
+England and Wales use the [Land Registration Fee Order 2024](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees), in force since 9 December 2024. Checked December 2026.
+
+A gift is Scale 2, including a share transferred with a mortgage on the title. Deduct the remaining mortgage, then the share. A price written in the deed is Scale 1, on that price. An order under the Matrimonial Causes Act 1973 or the Civil Partnership Act 2004 is Scale 2 even where money is payable, and that money is ignored.
+
+| Value assessed | By post | Electronic, whole title |
 | --- | --- | --- |
-| Legal fee | The transfer, the lender's consent, and registration. Higher than a standard remortgage because the owners change. | Set by the firm. |
-| VAT | On the legal fee. | 20%. |
-| Land registry fee | Registering the new ownership. In England and Wales the fee depends on whether money is paid and on the value used in the fee order. | HM Land Registry Scale 1 or Scale 2. An official example is below. |
-| Lender fees | The existing lender may charge to add or remove a borrower, separate from the legal fee. | The lender's tariff. |
-| Property tax | SDLT in England and Northern Ireland, LTT in Wales, LBTT in Scotland, on the chargeable consideration if the rules apply. | Not a legal fee. The same whichever firm you use. |
-| Identity checks and a bank transfer | Per person, plus sending any money. | Set by the firm. |
+| £0 to £100,000 | £45 | £20 |
+| £100,001 to £200,000 | £70 | £30 |
+| £200,001 to £500,000 | £100 | £45 |
+| £500,001 to £1,000,000 | £145 | £65 |
+| £1,000,001 and over | £305 | £140 |
 
-In England and Wales the Land Registration Fee Order 2024, in force since 9 December 2024, uses Scale 2 where the transfer is not for money, and the fee can be assessed on the value after deducting the mortgage. HM Land Registry's own example is a £250,000 home with a £100,000 mortgage, transferred to one owner by court order on divorce, with £50,000 paid to the other. The registration fee is worked out on £75,000 and charged on Scale 2. The cash paid is ignored for the fee. Scale 2 for an electronic application over the whole of a registered title is £20 on a value up to £100,000. A postal application in that band is £45. If you are paying a price in the ordinary way, Scale 1 can apply instead. Use the [fee tables](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees), or ask the conveyancer which scale the quote assumes. A consultation on simplifying Scale 2 runs until 22 December 2026 and had not replaced these figures when checked.
+A gift into equal shares of a £200,000 home, with £100,000 owing, is assessed on £50,000: £20 electronically or £45 by post. On divorce, a £250,000 home with a £100,000 mortgage, transferred to one owner who must pay £50,000, is assessed on £75,000, and the electronic fee is £20.
 
-## When is tax due on a transfer of equity?
+## Do you pay Stamp Duty on a transfer of equity?
 
-In England and Northern Ireland the tax is Stamp Duty Land Tax. [HMRC's guidance](https://www.gov.uk/guidance/sdlt-transferring-ownership-of-land-or-property) calls anything of monetary value you give the "chargeable consideration". That includes cash you pay the other owner, and the share of the outstanding mortgage you agree to take on, even if no cash changes hands. The worked examples on that page use the thresholds in force when it was last updated, in September 2022. Use the current residential rates, or [HMRC's calculator](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/).
+In England and Northern Ireland, [HMRC](https://www.gov.uk/guidance/sdlt-transferring-ownership-of-land-or-property) taxes cash and any existing mortgage the incoming owner takes on. A gift with no cash and no mortgage is not normally taxed. For an only home, [rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates) are 0% to £125,000, 2% to £250,000 and 5% to £925,000. Checked December 2026. Half a £600,000 mortgage is £300,000 of consideration in HMRC's example, and £5,000 of tax on these rates: nothing on £125,000, 2% of £125,000 (£2,500) and 5% of £50,000 (£2,500). Totals on the transfer page date from September 2022. Use these rates or the [calculator](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/). Another home usually adds 5% to each rate, £15,000 more on £300,000, unless a main home is replaced.
 
-On the main-home rates in force since 1 April 2025, chargeable consideration of £200,000 is £1,500: nothing on the first £125,000 and 2% on the remaining £75,000. That illustration assumes this is your only home. If you already own another dwelling, higher rates can apply. The [comparison of SDLT, LTT and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) sets those rates out.
+A return is due within 14 days if consideration is £40,000 or more. Nothing is payable, and HMRC need not be told, where a spouse or civil partner takes the share under an agreement or court order on divorce, dissolution, annulment or separation. That order is separate: [consent order costs](/blog/consent-order-cost/). Purchase bands are in [SDLT, LTT and LBTT compared](/blog/stamp-duty-sdlt-ltt-lbtt-compared/).
 
-Three situations come up often:
+Wales charges Land Transaction Tax, not SDLT. On a main home, 0% applies to £225,000, then 6% to £400,000, 7.5% to £750,000, 10% to £1.5 million and 12% above. The [example](https://www.gov.wales/land-transaction-tax-rates-and-bands) at £280,000 is £3,300. Checked December 2026. [Half a mortgage](https://www.gov.wales/chargeable-consideration-technical-guidance) taken on with a gift is consideration. On the main rates, tax is nil at £225,000 or under. Higher rates start at 5% if another home is owned, and there is no first-time buyer relief. No return is required on divorce between the couple, or on a freehold under £40,000.
 
-- **A gift, and no mortgage.** If nothing is paid and nobody takes on a debt, SDLT is not normally due.
-- **A gift, but the recipient takes on a mortgage.** SDLT can be due if the debt taken on is over the threshold. Taking on half of a £300,000 mortgage is £150,000 of chargeable consideration, before any cash is added.
-- **Divorce, dissolution or separation.** You do not pay SDLT, and you do not need to tell HMRC, if you transfer a share to a spouse or civil partner under an agreement or a court order because you are divorcing, dissolving a civil partnership, annulling the marriage or legally separating. The court fee and the solicitor's fee for the divorce are a different bill: [divorce costs](/blog/divorce-costs-uk/).
+## What does a transfer of equity cost in Scotland and Northern Ireland?
 
-Wales charges Land Transaction Tax and Scotland charges LBTT. The idea of chargeable consideration is similar, but the bands and the reliefs are not the English ones. Do not assume the divorce exemption above applies word for word. Ask the conveyancer to check the [Welsh Revenue Authority](https://www.gov.wales/land-transaction-tax-guide) or [Revenue Scotland](https://revenue.scot/taxes/land-buildings-transaction-tax) guidance before you treat the transfer as tax-free.
+Scotland uses a disposition, not a TR1. A mortgage is a standard security. [Registers of Scotland](https://kb.ros.gov.uk/fees/registration-fees) charges the price or the value, whichever is greater. Checked December 2026. A standard security is £80. Above £1 million, bands continue to £8,250.
 
-Whether an SDLT return is required, even when no tax is due, depends on the transfer. The conveyancer files it when it is needed. That filing is not itself a reason to prefer one firm on price.
+| Consideration or value | Fee |
+| --- | --- |
+| £0 to £50,000 | £80 |
+| £50,001 to £100,000 | £140 |
+| £100,001 to £150,000 | £260 |
+| £150,001 to £200,000 | £400 |
+| £200,001 to £300,000 | £530 |
+| £300,001 to £500,000 | £660 |
+| £500,001 to £700,000 | £800 |
+| £700,001 to £1,000,000 | £930 |
 
-## How does the paperwork differ across the UK?
+[LBTT](https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property) is 0% to £145,000, 2% to £250,000, 5% to £325,000, 10% to £750,000 and 12% above. Half a £300,000 mortgage is £150,000 in Revenue Scotland's example, and £100 of tax at 2% of £5,000. If that person already owns a home, the [Additional Dwelling Supplement](https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads) is 8% of the £150,000 from 5 December 2024, so £12,000. A new mortgage with no old debt and no cash is not taxed. Otherwise [file](https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt4001-paying-submitting-lbtt-return/lbtt4002-making-lbtt-return/lbtt4004-duty-make-lbtt-return) within 30 days of the day after the effective date once consideration is £40,000 or more. [Divorce, nullity, legal separation and dissolution of a civil partnership](https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt3001-exemptions-reliefs/lbtt3002-exempt-transactions) are exempt.
 
-- **England and Wales.** The transfer is registered at HM Land Registry. Any solicitor or licensed conveyancer qualified in England and Wales can act. A purchase quote is explained in [conveyancing quotes in England and Wales](/blog/conveyancing-quote-explained-england-wales/).
-- **Scotland.** The deed is a disposition, and a mortgage is a standard security. Your solicitor must be qualified in Scots law. [Buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/) explains missives and registration, which is a different process from a transfer of a share of a home you already own. LBTT, not SDLT, is the tax to check.
-- **Northern Ireland.** Land Registry NI charges on the value of the share being transferred, under the Land Registry (Fees) Order (Northern Ireland) 2014. Where a registered owner transfers to themselves and another person, the fee is on the share passing to the other person. The electronic scale runs from £80 to £445. The full table is in [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/). Your solicitor must be qualified in Northern Ireland.
+Northern Ireland uses the [2014 fees order](https://www.legislation.gov.uk/nisr/2014/139) at Land Registry NI, part of Land & Property Services. Checked December 2026. A draft 2026 order is not in force. Adding a person is charged on the share that passes. Co-owners transferring to themselves pay £100, or £80 electronically.
 
-Before you instruct, ask whether the fee is fixed and includes the lender's consent, which Land Registry scale was used, and whether anyone has checked the tax on the mortgage share as well as any cash. If the firm can act for only one of you, the quote is not the whole cost. Lender "free legals" on a remortgage often exclude the change of owners.
+| Value | Fee | Electronic |
+| --- | --- | --- |
+| £20,000 or less | £100 | £80 |
+| £20,001 to £80,000 | £160 | £120 |
+| £80,001 to £100,000 | £220 | £160 |
+| £100,001 to £150,000 | £260 | £220 |
+| £150,001 to £200,000 | £370 | £310 |
+| £200,001 to £250,000 | £425 | £355 |
+| £250,001 and above | £535 | £445 |
+
+A charge is £110, or £90 electronically. A release is £20. SDLT matches England.
+
+## Can you do a transfer of equity without a solicitor?
+
+In England and Wales you can lodge [form TR1](https://www.gov.uk/government/publications/registered-titles-whole-transfer-tr1/guidance-completing-form-tr1-for-the-transfer-of-registered-property) yourself. HM Land Registry will not advise you, and a lender may require a solicitor or licensed conveyancer. See [applying without a conveyancer](https://www.gov.uk/guidance/making-an-application-without-legal-representation). In Scotland and Northern Ireland, instruct a solicitor qualified in that nation.
+
+## How can you keep the cost down?
+
+The tax is the same at every firm. The legal fee is not. [Questions to ask before you instruct](/blog/questions-to-ask-before-instructing-a-solicitor/) covers comparing quotes. Ask for:
+
+- a fixed fee, including whether the lender's consent, the tax return and registration are in it
+- the scale and the value used
+- whether the firm acts for both of you
+- the lender's fee, and whether "free legals" exclude the transfer
 
 ## Frequently asked questions
 
-### How much does a solicitor charge for a transfer of equity?
+### How much does a transfer of equity cost?
 
-There is no official fee. You pay the legal fee, VAT at 20%, the land-registry fee, and any lender charge for adding or removing a borrower. Compare those totals. The tax, if any, is the same whichever firm you use.
+The firm's legal fee, VAT at 20%, a registration fee, any SDLT, LTT or LBTT, and any lender's charge.
 
-### Do I pay stamp duty if no money changes hands?
+### What is the Land Registry fee for a transfer of equity?
 
-You can. In England and Northern Ireland, taking on a share of the mortgage counts as chargeable consideration even when no cash is paid. If that share is over the Stamp Duty Land Tax threshold, tax is due. A gift with no mortgage and no cash is not normally taxed.
+In England and Wales a gift is usually Scale 2. Equal shares in a £200,000 home with £100,000 owed are assessed on £50,000: £20 electronically, or £45 by post.
 
-### Do I pay stamp duty when we transfer the house on divorce?
+### Do you pay stamp duty if no cash is paid?
 
-Not in England and Northern Ireland, if the transfer is to your spouse or civil partner under an agreement or court order because you are divorcing, dissolving a civil partnership, annulling the marriage or separating. You do not need to tell HMRC about that transfer. Wales and Scotland have their own taxes, so the conveyancer should check LTT or LBTT relief rather than assume the same rule.
+You can, because a share of the mortgage counts. A gift with no mortgage and no cash does not.
 
-### Can a transfer of equity be done with a remortgage?
+### Is stamp duty due when you divorce?
 
-Yes, and it often is, because the lender has to agree to the new borrowers. It is extra work. A lender's free legal package usually covers the remortgage only, and charges for the change of owners on top.
+Not in England or Northern Ireland, if a spouse or civil partner takes the share under an agreement or court order. Wales and Scotland exempt a transfer between the couple, and no return is required.
 
-### Does the person coming off the title have to agree?
+### Can you do a transfer of equity without a solicitor?
 
-Yes. A transfer needs the current owners' signatures, and the lender's consent if a mortgage is being changed. One owner cannot remove the other, or take them off the mortgage, without that agreement or a court order.
-
-### Is the process the same in Scotland?
-
-No. A Scottish solicitor prepares a disposition, and any mortgage is a standard security registered with Registers of Scotland. The tax to check is LBTT, not Stamp Duty Land Tax. The solicitor must be qualified in Scots law.
-
-## Sources
-
-Figures checked 21 November 2026.
-
-- [Stamp Duty Land Tax: transfer ownership of land or property](https://www.gov.uk/guidance/sdlt-transferring-ownership-of-land-or-property) (HM Revenue & Customs)
-- [Stamp Duty Land Tax: residential property rates](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates) (GOV.UK)
-- [HM Land Registry registration services fees](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees) (GOV.UK)
-- [Land Transaction Tax](https://www.gov.wales/land-transaction-tax-guide) (Welsh Revenue Authority)
-- [Land and Buildings Transaction Tax](https://revenue.scot/taxes/land-buildings-transaction-tax) (Revenue Scotland)
-- [Land Registry (Fees) Order (Northern Ireland) 2014](https://www.legislation.gov.uk/nisr/2014/139) (legislation.gov.uk)
-- [VAT rates](https://www.gov.uk/vat-rates) (GOV.UK)
+In England and Wales, yes. A lender may still require one. Scotland and Northern Ireland: instruct a solicitor qualified there.
