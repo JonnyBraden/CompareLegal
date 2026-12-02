@@ -9,7 +9,7 @@ category: conveyancing
 nations: [England]
 service: purchase
 ---
-When you buy or sell a home in England, your conveyancer can make the difference between a smooth move and months of chasing. Compare Legal shows you what firms charge. This guide covers the other half of the decision, using Google reviews to find the best-reviewed conveyancing firms in Manchester, Birmingham, Leeds and Bristol, and summarising what their clients consistently praise.
+When you buy or sell a home in England, your conveyancer can make the difference between a smooth move and months of chasing. Compare Legal shows you what firms charge. This guide covers the other half of the decision, using Google reviews to find the best-reviewed conveyancing firms in Manchester, Birmingham, Leeds and Bristol, and summarising what their clients consistently praise. If you are choosing between an online firm and a local solicitor, see [online conveyancing versus a local solicitor](/blog/online-conveyancing-vs-local-solicitor/).
 
 Every firm below has a Google rating of 4.7 or higher from at least 30 reviews, and its recent reviews show it handles residential property. No firm paid to be included. You can read [how we chose these firms](#how-we-chose-these-firms) at the end.
 
