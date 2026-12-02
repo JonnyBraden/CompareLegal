@@ -47,7 +47,7 @@ The tax is not a disbursement and not a legal cost. [SDLT, LTT and LBTT compared
 
 ## Why do fees differ between firms?
 
-Fees reflect overheads, how much of the work a qualified lawyer does, and how many cases each person handles. Firms in central London and the South East often charge more, but any solicitor or licensed conveyancer in England and Wales can act on a property in either country, so a local office is not required. A local firm can offer a meeting and local knowledge, for example flood risk or the usual leasehold arrangements on a particular development.
+Fees reflect overheads, how much of the work a qualified lawyer does, and how many cases each person handles. Firms in central London and the South East often charge more, but any solicitor or licensed conveyancer in England and Wales can act on a property in either country, so a local office is not required. A local firm can offer a meeting and local knowledge, for example flood risk or the usual leasehold arrangements on a particular development. [Online conveyancing versus a local solicitor](/blog/online-conveyancing-vs-local-solicitor/) sets out when that local office is the better value.
 
 A very low fee can mean a high caseload and slow replies. Look at what is included, who will handle the file, and how the firm communicates. The longer checklist is in [questions to ask before instructing a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/). Northern Ireland is a different legal system: [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/) covers it. A remortgage is simpler than a purchase, and you only need a conveyancer if you are switching lender: [remortgage legal fees](/blog/remortgage-legal-fees/).
 
