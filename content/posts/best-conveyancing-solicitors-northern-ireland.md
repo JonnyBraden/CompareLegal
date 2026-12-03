@@ -5,7 +5,7 @@ short: Top-rated NI conveyancers
 description: "Best-reviewed conveyancing solicitors in Belfast, Derry, Lisburn and Newry, with Google ratings and what clients praise. Ratings checked in November 2026."
 summary: "The best-reviewed conveyancing solicitors in Northern Ireland, on Google ratings checked in November 2026, include Boyd Rice, O'Hare and MKB Law in Belfast, Hasson & Company and Dickson & McNulty in Derry~Londonderry, Skelton Callender, Donaldson McConnell and Reid & Co in Lisburn, and Luke Curran & Co. and McShanes in Newry. Compare the full quote, including VAT and disbursements, before you instruct."
 date: 2026-11-16
-updated: 2026-11-26
+updated: 2026-12-03
 category: conveyancing
 nations: [Northern Ireland]
 service: purchase
@@ -55,7 +55,7 @@ First-time buyers say they were updated at every step, with quick replies and a 
 
 [See MKB Law on Google](https://www.google.com/maps/place/?q=place_id:ChIJ3WKw-_cIYUgRSOLS00jBn_E)
 
-[Compare conveyancing fees in Belfast](/conveyancing/northern-ireland/belfast/)
+[Compare conveyancing fees in Belfast](/conveyancing/northern-ireland/belfast/). What goes into that quote, including VAT, outlays and stamp duty, is set out in [conveyancing solicitors in Belfast](/blog/conveyancing-solicitors-belfast/).
 
 ## Who are the best-reviewed conveyancing solicitors in Derry~Londonderry?
 
