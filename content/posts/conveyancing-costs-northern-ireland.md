@@ -5,7 +5,7 @@ short: Conveyancing costs in NI
 description: "What you pay a solicitor to buy or sell a home in Northern Ireland, including VAT, searches, Land Registry fees and Stamp Duty Land Tax on the purchase."
 summary: There is no official scale for a solicitor's conveyancing fee in Northern Ireland. Compare the total of the legal fee, VAT at 20% and outlays. Land Registry fees follow the 2014 Fees Order, and buyers pay Stamp Duty Land Tax at the same rates as England.
 date: 2026-11-13
-updated: 2026-11-21
+updated: 2026-12-03
 category: conveyancing
 nations: [Northern Ireland]
 service: purchase
@@ -72,7 +72,7 @@ Many homes in Northern Ireland sell for less than the UK average, so plenty of b
 - **Different searches.** These include property certificates from the council and statutory bodies, and a search against the seller in the Enforcement of Judgments Office. They are outlays and should be itemised. There is no single national price for a property certificate.
 - **The same stamp duty as England**, unlike Scotland and Wales, which have their own property taxes.
 
-Firms clients rate highly in Belfast, Derry~Londonderry, Lisburn and Newry are covered in [best-reviewed conveyancing solicitors in Northern Ireland](/blog/best-conveyancing-solicitors-northern-ireland/). Any NI solicitor can act, wherever their office is.
+Firms clients rate highly in Belfast, Derry~Londonderry, Lisburn and Newry are covered in [best-reviewed conveyancing solicitors in Northern Ireland](/blog/best-conveyancing-solicitors-northern-ireland/). Any NI solicitor can act, wherever their office is. Choosing a firm and reading the quote in Belfast is covered in [conveyancing solicitors in Belfast](/blog/conveyancing-solicitors-belfast/).
 
 ## What makes the solicitor's fee higher?
 
