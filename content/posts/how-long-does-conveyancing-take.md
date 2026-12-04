@@ -5,7 +5,7 @@ short: How long conveyancing takes
 description: "How long conveyancing takes in England, Wales, Scotland and Northern Ireland, which official figures to trust, and what can make a purchase take longer."
 summary: There is no single UK timetable. GOV.UK says buying a home in England and Wales takes about five months on average, while the legal work itself is usually 8 to 12 weeks if nothing significant delays it, and nidirect puts a Northern Ireland purchase at around two to three months. In Scotland the moving-in date is agreed in the offer, and the contract becomes binding when missives are concluded.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-04
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
@@ -48,7 +48,7 @@ Scottish conveyancing does not use exchange of contracts, and mygov.scot does no
 - The letters that follow are the **missives**. When they are concluded you have a binding contract. [mygov.scot](https://www.mygov.scot/buy-home/make-offer) warns that pulling out after that leaves you liable to pay the seller damages.
 - [Settlement](https://www.mygov.scot/buy-home/settlement) is the day you get the keys, usually the date of entry. Your solicitor's examination of the title is described on mygov.scot as the conveyancing that follows the concluded missives.
 
-Choose a Scottish solicitor before you start viewing, so they can note interest quickly. [Buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/) explains missives, the Home Report and Land and Buildings Transaction Tax. The solicitor has to be qualified in Scots law.
+Choose a Scottish solicitor before you start viewing, so they can note interest quickly. [How long conveyancing takes in Scotland](/blog/how-long-does-conveyancing-take-scotland/) sets out each stage from noting interest to the keys. [Buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/) explains missives, the Home Report and Land and Buildings Transaction Tax. The solicitor has to be qualified in Scots law.
 
 ## How long it takes in Northern Ireland
 
