@@ -10,15 +10,15 @@ category: conveyancing
 nations: [Scotland]
 service: purchase
 ---
-Scotland has no single official average for how long conveyancing takes. Timing is driven by noting interest and any closing date, the offer, the missives, and the date of entry agreed in the missives. This applies to homes in Scotland. England, Wales and Northern Ireland are covered in [how long conveyancing takes](/blog/how-long-does-conveyancing-take/).
+Scotland has no single official average for how long conveyancing takes. Timing is driven by noting interest and any closing date, the offer, the missives, and the date of entry agreed in the missives. This applies to homes in Scotland.
 
 You take possession at settlement, usually on that date of entry ([offers](https://www.mygov.scot/buy-home/make-offer) and [settlement](https://www.mygov.scot/buy-home/settlement)). Missives bind you earlier. [Buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/) sets out the steps, and [conveyancing costs in Scotland](/blog/conveyancing-costs-scotland/) the official charges.
 
 ## How long do missives take to conclude?
 
-No number of days is published. Your solicitor notes your interest. If several people do, the seller may set a closing date. If not, you may negotiate ([making an offer](https://www.mygov.scot/buy-home/make-offer)). The offer states the price, the date of entry and how long it stays open. The [Scottish Standard Clauses (Edition 6)](https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-f/division-c/advice-and-information/scottish-standard-clauses/), from 1 January 2025, treat the offer as withdrawn.
+No number of days is published. Your solicitor notes your interest. If several people do, the seller may set a closing date. If not, you may negotiate ([making an offer](https://www.mygov.scot/buy-home/make-offer)). The offer states the price, the date of entry and how long it stays open. Under the [Scottish Standard Clauses (Edition 6)](https://www.lawscot.org.uk/members/rules-and-guidance/rules-and-guidance/section-f/division-c/advice-and-information/scottish-standard-clauses/), in use from 1 January 2025, an offer that is not accepted within the time it states is treated as withdrawn.
 
-A qualified acceptance means the seller will proceed, with conditions. The concluding missive binds ([sellers](https://www.mygov.scot/sell-home/missives)). The [Edition 6 client guide](https://www.lawscot.org.uk/media/r4cj1kvd/3-client-guide-for-scottish-standard-clauses-edition-6.pdf) aims at a straight acceptance or one qualified acceptance, and says that is not realistic at present without an offer of loan or an offer in principle. Most buyers, it says, will not conclude until they have sold, which it calls a missive chain. Until then either side can withdraw without penalty. Afterwards, [mygov.scot](https://www.mygov.scot/buy-home/make-offer) warns of thousands of pounds in damages.
+A qualified acceptance means the seller will proceed, with conditions. The concluding missive binds ([sellers](https://www.mygov.scot/sell-home/missives)). The [Edition 6 client guide](https://www.lawscot.org.uk/media/r4cj1kvd/3-client-guide-for-scottish-standard-clauses-edition-6.pdf) aims at a straight acceptance or one qualified acceptance. Most buyers, it says, will not conclude until they have sold, which it calls a missive chain. Until then either side can withdraw without penalty. Afterwards, [mygov.scot](https://www.mygov.scot/buy-home/make-offer) warns of thousands of pounds in damages.
 
 ## What happens between missives and the date of entry?
 
@@ -48,11 +48,11 @@ For LBTT, settlement is the effective date ([Revenue Scotland](https://revenue.s
 | Settlement | Price, disposition and keys | Solicitors, lender, buyer | Funds, or papers not signed |
 | After the keys | LBTT return, then the Land Register | Solicitor, Revenue Scotland, Registers of Scotland | Rejection, or a complex case |
 
-A public sale should already have a Home Report ([Home Report](https://www.mygov.scot/buy-home/home-report)). [Regulation 6](https://www.legislation.gov.uk/ssi/2008/76/regulation/6) says its information must be no earlier than 12 weeks before marketing, and a break of not more than 4 weeks at a time (28 days on [mygov.scot](https://www.mygov.scot/sell-home/first-steps)) does not reset that. Provide it within nine days or the seller can be fined £500. New homes sold off-plan or to the first occupier are exempt. An Energy Performance Certificate is still required.
+A public sale should already have a Home Report ([Home Report](https://www.mygov.scot/buy-home/home-report)). [Regulation 6](https://www.legislation.gov.uk/ssi/2008/76/regulation/6) says its information must be no earlier than 12 weeks before marketing, and a break of not more than 4 weeks at a time (28 days on [mygov.scot](https://www.mygov.scot/sell-home/first-steps)) does not reset that. A seller must give a prospective buyer the Home Report within nine days of being asked, or can be fined £500 by the council's trading standards service ([mygov.scot first steps](https://www.mygov.scot/sell-home/first-steps)). Off-plan or first-occupier new homes are exempt. An EPC is still required.
 
 ## Is selling quicker or slower than buying?
 
-No official comparison is published. Sellers prepare the title and the Home Report before marketing. Buyers should not conclude until the loan is clear. After missives, both sides share the date of entry.
+No official comparison is published. Sellers prepare the title and the Home Report before marketing. Buyers usually will not conclude missives until their loan is in place.
 
 ## What delays a Scottish purchase?
 
@@ -77,14 +77,14 @@ The stages, checked December 2026, are in [how long conveyancing takes](/blog/ho
 
 ## How do you keep a Scottish purchase on time?
 
-- Instruct a Scots law solicitor before you note interest.
-- Read the Home Report, and price urgent repairs, before offering.
-- Have a loan offer or an offer in principle before you conclude.
-- If selling as well, decide whether to wait for that sale.
-- Set a date of entry you can fund, inside the 35-day notice.
-- Pay by the due date, or clause 13.4 can allow the seller to rescind after 14 days.
-- File LBTT within 30 days of the day after settlement.
-- Sellers: get the Home Report before marketing and send it within nine days.
+- Instruct a Scots law solicitor before noting interest.
+- Read the Home Report, and price urgent repairs, before you offer.
+- Have a loan offer or an offer in principle before concluding.
+- If also selling, decide whether to wait.
+- Agree a date of entry you can fund.
+- Pay on the due date.
+- File the LBTT return within 30 days of the day after settlement.
+- Sellers: have the Home Report before marketing, and send it within nine days.
 
 ## Frequently asked questions
 
@@ -94,7 +94,7 @@ No single official average. Noting interest, any closing date, the missives and 
 
 ### How quickly can conveyancing in Scotland be done?
 
-As fast as the agreed date of entry. The standard-clauses guide says that is not realistic at present without a loan offer or an offer in principle.
+There is no minimum period: settlement can take place on whatever date of entry is agreed in the missives. In practice the [Law Society of Scotland's Edition 6 client guide](https://www.lawscot.org.uk/media/r4cj1kvd/3-client-guide-for-scottish-standard-clauses-edition-6.pdf) says a quick, cleanly concluded deal is not realistic at present unless the buyer has a loan offer or an offer in principle.
 
 ### How long do missives take?
 
