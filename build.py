@@ -87,8 +87,10 @@ doc = f"""<!doctype html>
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>:root{{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}}body{{margin:0}}img{{max-width:100%}}[hidden]{{display:none!important}}</style>
+<script>document.documentElement.classList.add('js')</script>
 <script src="/vendor/supabase-2.119.0.js"></script>
 <script src="/consent.js" defer></script>
+<script src="/assets/menu.js?v={sitegen.TODAY:%Y%m%d}" defer></script>
 {ld}
 {head}
 </head>

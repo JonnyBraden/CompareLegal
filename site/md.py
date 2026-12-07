@@ -87,7 +87,7 @@ def render(src):
                 i += 1
             body = [r for r in rows if not all(re.fullmatch(r':?-{2,}:?', c) for c in r)]
             if body:
-                h = ['<div class="tbl"><table>', '<thead><tr>' + ''.join(f'<th scope="col">{inline(c)}</th>' for c in body[0]) + '</tr></thead><tbody>']
+                h = ['<div class="tbl" tabindex="0"><table>', '<thead><tr>' + ''.join(f'<th scope="col">{inline(c)}</th>' for c in body[0]) + '</tr></thead><tbody>']
                 for r in body[1:]:
                     h.append('<tr>' + ''.join(f'<td>{inline(c)}</td>' for c in r) + '</tr>')
                 h.append('</tbody></table></div>')

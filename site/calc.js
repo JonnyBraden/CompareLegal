@@ -127,7 +127,7 @@
     var rows = r.rows.map(function (b) {
       return '<tr><td>' + fmt(b.from) + ' to ' + fmt(b.to) + '</td><td>' + b.rate + '%</td><td>' + fmt(b.tax) + '</td></tr>';
     }).join('');
-    return '<div class="tbl"><table><thead><tr><th>Part of the price</th><th>Rate</th><th>Tax</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    return '<div class="tbl" tabindex="0"><table><thead><tr><th>Part of the price</th><th>Rate</th><th>Tax</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
   }
 
   function renderTax(f, out) {
@@ -242,11 +242,11 @@
     var other = money(val(f, 'other'));
     if (other) { quoted = other; mine.push(['Searches and other items from your quote', other]); }
     var row = function (l) { return '<tr><td>' + esc(l[0]) + (l[2] ? '<br><span class="small muted">' + esc(l[2]) + '</span>' : '') + '</td><td>' + fmt(l[1]) + '</td></tr>'; };
-    var h = '<h3>Official costs</h3><div class="tbl"><table><tbody>' + (lines.length ? lines.map(row).join('') : '<tr><td>No official tax or registration fee to show for a sale in this nation.</td><td>£0</td></tr>') +
+    var h = '<h3>Official costs</h3><div class="tbl" tabindex="0"><table><tbody>' + (lines.length ? lines.map(row).join('') : '<tr><td>No official tax or registration fee to show for a sale in this nation.</td><td>£0</td></tr>') +
       '<tr><th>Official costs total</th><th>' + fmt(official) + '</th></tr></tbody></table></div>';
     if (mine.length) {
       var yours = legal + vat + quoted;
-      h += '<h3>From your quote</h3><div class="tbl"><table><tbody>' + mine.map(row).join('') + '<tr><th>Quote total</th><th>' + fmt(yours) + '</th></tr></tbody></table></div>' +
+      h += '<h3>From your quote</h3><div class="tbl" tabindex="0"><table><tbody>' + mine.map(row).join('') + '<tr><th>Quote total</th><th>' + fmt(yours) + '</th></tr></tbody></table></div>' +
         '<p class="calc-big">' + fmt(official + yours) + '</p><p class="calc-sub">Estimated total: official costs plus the figures you entered from your quote</p>';
     } else {
       h += '<p class="calc-note">Add the legal fee from your quote to see your total. We do not fill in a typical legal fee: firms set their own, so compare real quotes.</p>';

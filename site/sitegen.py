@@ -460,14 +460,17 @@ def shell(*, title, desc, path, body, ld=(), index=True, og_type='website', acti
 <link rel="preload" href="/fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{FONT}">
 <link rel="stylesheet" href="/assets/site.css?v={TODAY:%Y%m%d}">
+<script>document.documentElement.classList.add('js')</script>
 <script src="/consent.js" defer></script>
+<script src="/assets/menu.js?v={TODAY:%Y%m%d}" defer></script>
 {lds}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="/">{LOGO}<b>Compare Legal</b></a>
-  <nav class="nav" aria-label="Main">{navh}</nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-ico" aria-hidden="true"></span><span>Menu</span></button>
+  <nav class="nav" id="site-nav" aria-label="Main">{navh}</nav>
 </div></header>
 <main id="main">
 {body}
@@ -1012,7 +1015,7 @@ def build_firms(firms, cities):
 </div></section>
 <section class="band"><div class="wrap two">
   <div><h2>Fees</h2><p class="muted sub">Totals include VAT and the disbursements the firm has listed{(', updated ' + nice_date(upd)) if upd else ''}. Prices are set by the firm; confirm your quote before you instruct them.</p>
-  {f'<div class="tbl"><table><tbody>{rows}</tbody></table></div>' if rows else no_prices}</div>
+  {f'<div class="tbl" tabindex="0"><table><tbody>{rows}</tbody></table></div>' if rows else no_prices}</div>
   <div><h2>Contact</h2><ul class="contact">{contact}</ul>
   {('<h2 class="mt">Nearby</h2><ul class="cities">' + ''.join(f'<li><a href="/{a}/{N["slug"]}/{near_city["slug"]}/">{e(AREAS[a]["pro"][jur].capitalize())} in {e(near_city["name"])}</a></li>' for a in areas) + '</ul>') if near_city and areas else ''}</div>
 </div></section>'''
@@ -1125,6 +1128,7 @@ def build_meta(posts, pages):
     assets.mkdir(exist_ok=True)
     shutil.copy(ROOT / 'site' / 'site.css', assets / 'site.css')
     shutil.copy(ROOT / 'site' / 'calc.js', assets / 'calc.js')
+    shutil.copy(ROOT / 'site' / 'menu.js', assets / 'menu.js')
     return len(urls)
 
 
