@@ -420,7 +420,7 @@ def faq_ld(faqs):
 def shell(*, title, desc, path, body, ld=(), index=True, og_type='website', active=''):
     title = page_title(title)
     desc = fit_meta(desc)
-    nav = [('Compare fees', '/#results', 'compare'), ('Guides', '/blog/', 'blog'), ('Find a solicitor', '/solicitors/', 'local'), ('For law firms', '/#firms', 'firms')]
+    nav = [('Compare fees', '/#results', 'compare'), ('Guides', '/blog/', 'blog'), ('Calculators', '/tools/', 'tools'), ('Find a solicitor', '/solicitors/', 'local'), ('For law firms', '/#firms', 'firms')]
     navh = ''.join(f'<a href="{u}"{" aria-current=page" if k == active else ""}{" class=hide-sm" if k in ("compare", "local") else ""}>{t}</a>' for t, u, k in nav)
     esc_ld = lambda x: json.dumps(x, ensure_ascii=False).replace('</', '<' + chr(92) + '/')
     ld = (organization_node(), website_node(), *ld)

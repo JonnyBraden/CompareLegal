@@ -340,7 +340,7 @@ def build(sg):
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'GBP'},
             'areaServed': [{'@type': 'Place', 'name': n} for n in t['area']],
             'publisher': {'@id': sg.ORG_ID}, 'dateModified': CHECKED}, sg.faq_ld(t['faqs'])]
-        sg.write(t['path'], sg.shell(title=t['title'], desc=t['desc'], path=t['path'], body=body, ld=ld))
+        sg.write(t['path'], sg.shell(title=t['title'], desc=t['desc'], path=t['path'], body=body, ld=ld, active='tools'))
         out.append((t['path'], True, TOOLS_DATE))
     # index
     cards = ''.join(f'<a class="card" href="{t["path"]}"><p class="eyebrow">Calculator</p><h2>{e(t["h1"])}</h2><p class="muted">{e(t["lede"])}</p></a>' for t in all_tools)
@@ -355,7 +355,7 @@ def build(sg):
     ld = [sg.crumbs_ld(crumbs), {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Stamp duty and conveyancing cost calculators',
                                  'url': sg.BASE + '/tools/', 'inLanguage': 'en-GB', 'publisher': {'@id': sg.ORG_ID},
                                  'hasPart': [{'@type': 'WebApplication', 'name': t['h1'], 'url': sg.BASE + t['path']} for t in all_tools]}]
-    sg.write('/tools/', sg.shell(title='Stamp Duty and Conveyancing Cost Calculators', path='/tools/', body=body, ld=ld,
+    sg.write('/tools/', sg.shell(title='Stamp Duty and Conveyancing Cost Calculators', path='/tools/', body=body, ld=ld, active='tools',
                                  desc='Free UK property calculators: stamp duty for England, Scotland, Wales and Northern Ireland, total conveyancing cost and Land Registry fees, from official rates.'))
     out.append(('/tools/', True, TOOLS_DATE))
     return out
