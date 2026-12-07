@@ -57,7 +57,8 @@
   font:15px/1.45 var(--f-body,system-ui,-apple-system,"Segoe UI",sans-serif)}
 #cl-consent p{margin:0 0 12px}
 #cl-consent .row{display:flex;flex-wrap:wrap;gap:8px}
-#cl-consent button{font:inherit;font-weight:600;cursor:pointer;border-radius:6px;padding:8px 14px;
+@media (max-width:520px){#cl-consent{left:10px;right:10px;bottom:10px;padding:14px;font-size:14px}#cl-consent p{margin-bottom:10px}#cl-consent .row button{flex:1}}
+#cl-consent button{font:inherit;font-weight:600;cursor:pointer;border-radius:6px;padding:10px 16px;min-height:44px;
   border:1px solid var(--accent,#24507A)}
 #cl-consent .yes{background:var(--accent,#24507A);color:var(--accent-ink,#fff)}
 #cl-consent .no{background:transparent;color:var(--accent,#24507A)}
