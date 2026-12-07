@@ -40,7 +40,7 @@ def rate_rows(bands):
 def table(head, rows, cls=''):
     th = ''.join(f'<th>{h}</th>' for h in head)
     tb = ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
-    return f'<div class="tbl{(" " + cls) if cls else ""}"><table><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></div>'
+    return f'<div class="tbl{(" " + cls) if cls else ""}" tabindex="0"><table><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></div>'
 
 
 PRICES = list(range(100000, 1000001, 50000))
@@ -57,7 +57,7 @@ def sources_html(keys, e):
 # ------------------------------------------------------------------ form pieces
 def price_input(label='Purchase price', name='price', value='300,000', show=''):
     sh = f' data-show="{show}"' if show else ''
-    return f'<label class="field"{sh}><span>{label}</span><span class="money"><b>£</b><input name="{name}" inputmode="decimal" autocomplete="off" value="{value}"></span></label>'
+    return f'<label class="field"{sh}><span>{label}</span><span class="money"><b>£</b><input name="{name}" inputmode="numeric" enterkeyhint="done" autocomplete="off" value="{value}"></span></label>'
 
 
 def radios(name, opts, legend, show=''):
