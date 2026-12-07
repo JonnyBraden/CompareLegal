@@ -701,6 +701,7 @@ function matches(){
 }
 function renderResults(){
   const jur = NATIONS[state.nation].jur, def = svcById(state.svc);
+  window.clTrack&&clTrack('comparison_search',{service:state.svc,nation:state.nation});
   app.innerHTML = `
   <div class="res-head"><div class="wrap">
     <p class="eyebrow">${esc(AREAS.find(a=>a.id===def.area).name)} · ${esc(JUR[jur].label)}</p>
@@ -794,7 +795,7 @@ function modal(html,wide=false){
 function closeModal(){ $('.scrim')?.remove(); document.body.style.overflow=''; }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeModal(); });
 function copyBtn(text){ return `<button class="copy" data-copy="${esc(text)}">Copy</button>`; }
-document.addEventListener('click',e=>{ const b=e.target.closest('[data-copy]'); if(!b) return; const t=b.dataset.copy;
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-copy]'); if(!b) return; const t=b.dataset.copy; window.clTrack&&clTrack('firm_contact_copy',{});
   const done=()=>{ b.textContent='Copied'; setTimeout(()=>b.textContent='Copy',1500); };
   try{ navigator.clipboard.writeText(t).then(done,()=>selectText(b)); }catch(err){ selectText(b); } });
 function selectText(b){ const dd=b.previousElementSibling; const r=document.createRange(); r.selectNodeContents(dd); const s=getSelection(); s.removeAllRanges(); s.addRange(r); }
@@ -816,7 +817,8 @@ function feeTableHTML(f){
   }).join('');
 }
 function openFirm(id, toQuote=false){
-  const f = firmById(id); if(!f) return; const jur = jurOf(f), sid = f.services?.[state.svc]?state.svc:Object.keys(f.services||{})[0];
+  const f = firmById(id); if(!f) return;
+  window.clTrack&&clTrack('firm_view',{service:state.svc,nation:state.nation,sample:!!f.sample}); const jur = jurOf(f), sid = f.services?.[state.svc]?state.svc:Object.keys(f.services||{})[0];
   const def = sid ? svcById(sid) : null, o = sid ? f.services[sid] : {}, q = sid ? quote(f,sid,state.price) : null;
   const s = modal(`
     <div class="m-head">${logo(f,64)}<div style="min-width:0"><h2 style="font-size:1.5rem">${esc(f.name)}</h2><p class="muted" style="font-size:.9rem">${esc(f.town)}, ${esc(f.nation)} · Fees updated ${new Date(f.updated||Date.now()).toLocaleDateString('en-GB',{month:'long',year:'numeric'})}</p></div><button class="x" aria-label="Close">×</button></div>
@@ -862,10 +864,12 @@ function openFirm(id, toQuote=false){
     const row = {firm_id:f.id, svc:sid, nation:state.nation, price:def?.banded?Math.round(state.price):null, name:$('#q-name',s).value.trim(), email:$('#q-email',s).value.trim(), phone:$('#q-phone',s).value.trim(), msg:$('#q-msg',s).value.trim(), total:q?.total??null};
     const {error} = await sb.from('enquiries').insert(row);
     if (error){ btn.disabled=false; btn.textContent=`Send request to ${f.name}`; toast(f.listed ? 'We couldn’t send that. Check your details and try again.' : 'This listing isn’t live yet, so it can’t receive requests.'); return; }
+    window.clTrack&&clTrack('generate_lead',{service:sid||'',nation:state.nation});
     form.innerHTML = `<div class="ok"><b>Request sent to ${esc(f.name)}.</b><br>The firm will contact you at ${esc(row.email)} with a written quote.</div>`;
   });
 }
 function openCompare(){
+  window.clTrack&&clTrack('compare_firms',{firm_count:state.compare.length,service:state.svc});
   const band = bandFor(state.price), def = svcById(state.svc), jur = NATIONS[state.nation].jur;
   const firms = state.compare.map(firmById).filter(Boolean); const qs = firms.map(f=>quote(f,state.svc,state.price));
   const totals = qs.map(q=>q?.total).filter(Boolean); const best = Math.min(...totals);
@@ -948,6 +952,7 @@ function renderAuth(){
         const {data,error} = await sb.auth.signUp({email,password:pw,options:{emailRedirectTo:SITE,data:{firm_name,nation}}});
         if (error) return fail(/registered|exists/i.test(error.message) ? 'An account with this email already exists. Sign in instead.' : errMsg(error));
         if (data.user && data.user.identities && data.user.identities.length===0) return fail('An account with this email already exists. Sign in instead.');
+        window.clTrack&&clTrack('sign_up',{method:'firm_register',nation});
         if (data.session){ await setSession(data.session); toast('Account created. Add your details and prices to go live.'); go('portal'); return; }
         ok.innerHTML = `<b>Check your inbox.</b><br>We've sent a confirmation link to ${esc(email)}. Open it to finish setting up ${esc(firm_name)}.`; ok.hidden = false; btn.disabled = false;
       } else if (authMode==='forgot'){

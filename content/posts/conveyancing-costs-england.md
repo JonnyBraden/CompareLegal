@@ -1,8 +1,8 @@
 ---
 title: How much does conveyancing cost in England?
-seo_title: "Conveyancing costs in England"
+seo_title: "Conveyancing Fees in England: What You Pay (2026)"
 short: Conveyancing costs in England
-description: "What you pay a solicitor or licensed conveyancer in England: the legal fee, VAT, searches, the HM Land Registry fee and Stamp Duty Land Tax on a purchase."
+description: "What conveyancing costs in England: the legal fee, VAT at 20%, searches, the HM Land Registry fee and Stamp Duty Land Tax, and how to compare quotes fairly."
 summary: There is no set price for conveyancing in England. A quote is the firm's legal fee, VAT at 20% on that fee, and disbursements such as searches and the HM Land Registry fee, and buyers also pay Stamp Duty Land Tax, which is the same whichever firm you use.
 date: 2026-11-21
 updated: 2026-11-21

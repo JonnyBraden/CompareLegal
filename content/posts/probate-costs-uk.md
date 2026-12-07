@@ -1,8 +1,8 @@
 ---
 title: "Probate costs in 2026: England and Wales, Scotland and Northern Ireland"
-seo_title: "Probate Costs in the UK: Fees Compared"
+seo_title: "How Much Does Probate Cost in the UK? (2026)"
 short: Probate costs across the UK
-description: "Court fees for probate and confirmation in England and Wales, Scotland and Northern Ireland, and how a solicitor's own charge sits on top of that fee."
+description: "The probate court fee is £526 on estates over £5,000 in England and Wales. Scotland and Northern Ireland differ, and a solicitor's fee is added on top."
 summary: Court and confirmation fees are fixed. The solicitor's charge is not. From 13 July 2026 the England and Wales probate fee is £526 on estates over £5,000. Scotland's confirmation fee from 1 April 2026 is nothing up to £50,000, then £351 or £705. Northern Ireland charges £326 above £10,000.
 date: 2026-11-13
 updated: 2026-11-30
