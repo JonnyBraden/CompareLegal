@@ -1,8 +1,8 @@
 ---
 title: "How much does a power of attorney cost in the UK?"
-seo_title: "Power of Attorney Costs in the UK"
+seo_title: "Lasting Power of Attorney Cost: UK Fees (2026)"
 short: Power of attorney costs
-description: "Official registration is £92 per lasting power of attorney in England and Wales, £99 in Scotland and £189 to register an enduring power in Northern Ireland."
+description: "Registering a lasting power of attorney costs £92 in England and Wales and £99 in Scotland. Northern Ireland charges £189 for an enduring power. Fees by nation."
 summary: "Registering a lasting power of attorney in England and Wales costs £92 each, so £184 for both. A reduced fee applies if income before tax is under £12,000. Scotland charges £99 to register a continuing or welfare power, or both in one document. Northern Ireland charges £189 to register an enduring power of attorney, paid when the attorney applies."
 date: 2026-11-21
 updated: 2026-11-21

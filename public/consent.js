@@ -21,6 +21,26 @@
     document.head.appendChild(s);
   }
 
+  /* Event helper for the site and the comparison tool. Sends nothing unless the visitor accepted analytics.
+     Never pass names, emails, phone numbers or free text as parameters. */
+  window.clTrack = function (name, params) {
+    if (loaded && typeof window.gtag === 'function') window.gtag('event', name, params || {});
+  };
+
+  /* Click events on static pages. Key events in GA4: generate_lead, sign_up, firm_website_click,
+     firm_phone_click, firm_contact_copy, calculator_use. */
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest && ev.target.closest('a[href]');
+    if (!a) return;
+    const href = a.getAttribute('href') || '';
+    const page = location.pathname;
+    if (href.indexOf('tel:') === 0) window.clTrack('firm_phone_click', { page_path: page });
+    else if (/^https?:/.test(href) && a.hostname !== location.hostname && /^\/firms\//.test(page)) window.clTrack('firm_website_click', { page_path: page });
+    else if (href.indexOf('/#results') === 0) window.clTrack('compare_cta_click', { page_path: page });
+    else if (href.indexOf('/#firms') === 0) window.clTrack('list_firm_click', { page_path: page });
+    else if (href.indexOf('/firms/') === 0) window.clTrack('firm_page_click', { page_path: page });
+  });
+
   function clearGaCookies() {
     const host = location.hostname.replace(/^www\./, '');
     document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => /^_ga/.test(n)).forEach(n => {
