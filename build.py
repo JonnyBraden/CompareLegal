@@ -42,7 +42,9 @@ static_home = f'''<div class="wrap" style="padding:40px 0">
 <p>England and Wales: solicitors regulated by the SRA, property registered at HM Land Registry, and Land Transaction Tax for buyers in Wales. Scotland: solicitors regulated by the Law Society of Scotland, confirmation instead of probate, and LBTT for buyers. Northern Ireland: solicitors regulated by the Law Society of Northern Ireland, Stamp Duty Land Tax at England's rates, and enduring powers of attorney.</p>
 <h2>Guides to legal fees</h2>
 <ul>{guide_list}</ul>
-<p><a href="/blog/">All guides</a> · <a href="/solicitors/">Find a solicitor by city</a> · <a href="/about/">About Compare Legal and how prices are compared</a></p>
+<h2>Stamp duty and conveyancing cost calculators</h2>
+<ul><li><a href="/tools/stamp-duty-calculator-england/">Stamp Duty calculator for England</a></li><li><a href="/tools/stamp-duty-calculator-scotland/">LBTT calculator for Scotland</a></li><li><a href="/tools/stamp-duty-calculator-wales/">Land Transaction Tax calculator for Wales</a></li><li><a href="/tools/stamp-duty-calculator-northern-ireland/">Stamp Duty calculator for Northern Ireland</a></li><li><a href="/tools/conveyancing-cost-calculator/">Conveyancing cost calculator</a></li><li><a href="/tools/land-registry-fee-calculator/">Land Registry fee calculator</a></li></ul>
+<p><a href="/blog/">All guides</a> · <a href="/tools/">All calculators</a> · <a href="/solicitors/">Find a solicitor by city</a> · <a href="/about/">About Compare Legal and how prices are compared</a></p>
 </div>'''
 assert src.count('<main id="app"></main>') == 1
 src = src.replace('<main id="app"></main>', f'<main id="app">{static_home}</main>')
