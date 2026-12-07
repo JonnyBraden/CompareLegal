@@ -1,88 +1,126 @@
 ---
 title: "How much does a financial consent order cost?"
-seo_title: "Consent Order Costs in the UK"
-short: Consent order costs
-description: "In England and Wales the court fee for a financial order by consent is £62. Divorce and the solicitor's drafting are charged separately. Scotland and NI differ."
-summary: "In England and Wales the court fee for a financial order by consent is £62, separate from the £628 divorce application and from the solicitor's fee for drafting the order. If you have not agreed, the application fee is £321. Scotland uses a minute of agreement, which can be registered for £20. In Northern Ireland, filing for ancillary relief costs £407 in the county court or £488 in the High Court."
+seo_title: "Consent order fee: UK court costs explained (2026)"
+short: Consent order fee
+description: "In England and Wales the consent order fee is a £62 court fee, separate from the divorce and from a solicitor's drafting. Scotland and Northern Ireland differ."
+summary: "In England and Wales the court fee for a financial consent order is £62, separate from the £628 divorce application and from the solicitor's fee for drafting. If you have not agreed, the fee is £321. A civil application by consent, where no other fee is specified, is £126 and is a different fee. Scotland registers a minute of agreement for £20. In Northern Ireland a notice of application for ancillary relief is £407 in the county court or £488 in the High Court."
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 category: family-law
 nations: [England, Wales, Scotland, Northern Ireland]
 service: finances
 ---
-A financial consent order is the document that makes an agreement about money and property binding at the end of a marriage or civil partnership. In England and Wales the court fee for that application, when you apply by consent, is **£62**. The fee has applied since 13 July 2026. It is separate from the divorce application and from whatever a solicitor charges to draft the order and the statement of information that goes with it. The figures in this guide were checked on 21 November 2026.
+In England and Wales, the court fee for a financial consent order is **£62**. That fee is separate from the divorce application and from a solicitor's fee for drafting the order, and Scotland and Northern Ireland charge differently.
 
-You can [compare family law fees](/family-law/), including a financial consent order in England and Wales and a minute of agreement in Scotland. [Divorce costs across the UK](/blog/divorce-costs-uk/) covers the application that ends the marriage itself.
+The order makes an agreement about money and property binding when a marriage or civil partnership ends. A civil consent application is a different fee, below. Figures were checked in December 2026. [Compare family law fees](/family-law/), and see [divorce costs](/blog/divorce-costs-uk/) for the application that ends the marriage.
 
-## The divorce and the finances are separate
+## How much is the court fee for a consent order?
 
-A divorce ends the marriage. It leaves the financial claims you have against each other in place until an order, or a Scottish minute of agreement, deals with them. Those claims can be brought years later, which is why an agreement that can be enforced matters.
+In England and Wales the fee is in family court fees EX50, updated on 26 October 2026. Wales uses the same fees.
 
-The order can cover the home, savings, investments, pensions and maintenance. Many couples ask for a clean break, so that neither can claim against the other afterwards. Where there are children, the court looks at whether the proposed order meets their needs. Arrangements for where children live, and how they spend time with each parent, are a different application. [Children arrangements](/blog/children-arrangements-order-cost/) explains that fee.
-
-## England and Wales
-
-HM Courts and Tribunals Service publishes the fees in guide EX50, updated on 26 October 2026. They apply in England and Wales.
-
-| Application | Court fee from 13 July 2026 |
+| Application in England and Wales | Court fee |
 | --- | --- |
 | Financial order by consent | £62 |
 | Financial order, other than by consent | £321 |
-| Divorce or dissolution application, for comparison | £628 |
+| Divorce, nullity or dissolution | £628 |
 
-The £62 fee is what you pay the court to consider an agreed financial order. You send a draft order and a statement of information about each person's finances. The form for that statement is Form D81. A judge reads the papers. You do not usually attend a hearing. The court can ask questions, or refuse to make the order, if the terms look unfair.
+You pay £62 for the court to consider an agreed order. File a draft order, Form D81 and a notice of application. A judge usually decides on the papers and can ask for changes. In England and Wales it cannot be approved before the conditional order, and it takes effect with the final order. Applying later can affect pensions.
 
-If you have not agreed, the fee to start a financial application is £321, and the work from there is usually charged by the solicitor's hour. Hearings, disclosure and a dispute about a pension or a business are what push that bill up. People on a low income or certain benefits can apply for [Help with Fees](https://www.gov.uk/get-help-with-court-fees).
+It can cover the home, savings, investments, pensions and maintenance. The court looks at children's needs. Where they live is separate: [children arrangements](/blog/children-arrangements-order-cost/). If you have not agreed, the fee to start a financial application in England and Wales is £321.
 
-A solicitor can act for only one of you. The other person should take their own advice before signing. Ask the quote to say whether it includes:
+Family agreements only, not a civil application:
 
-- Drafting the order and the statement of information
-- One round of changes after the other person has taken advice
-- The £62 court fee, as a disbursement
+| Nation | What the agreement is called | Official fee | Source |
+| --- | --- | --- | --- |
+| England and Wales | Financial consent order | £62 | EX50 family fees, 26 October 2026 |
+| Scotland | Minute of agreement | £20 to register, including the first extract | Registers of Scotland, 1 June 2026 |
+| Northern Ireland | Ancillary relief, or terms made a rule of court | £407 county court or £488 High Court. Consent is outside the other-application fee | NI Family Proceedings Fees Order 2026 |
+
+## What does a solicitor charge to draft a consent order?
+
+No solicitor's fee for this work is published in any UK nation. Firms set the price. An agreed case is less work than a negotiation. A pension share, a business, a farm or assets abroad add time, and the scheme may charge to carry out a pension share. A solicitor acts for one of you, so the other person should take advice before signing.
+
+Ask the quote to show:
+
+- Drafting the order or minute, and Form D81 where it is required
+- One round of changes after the other person has advice
+- The court or registration fee, as a disbursement
 - Pensions, if either of you has one
-- What you pay if the other person does not sign, or the court raises a query
+- What you pay if they will not sign, or the court queries the draft
 - VAT
 
-Pension sharing needs an extra annex to the order. The pension scheme may charge to carry the sharing out. That charge comes from the scheme, so ask the scheme as well as the solicitor. If the quote assumes the finances are already agreed, ask what happens to the fee if they are not. [Questions to ask before you instruct](/blog/questions-to-ask-before-instructing-a-solicitor/) is a short checklist for that conversation.
+## How much is a consent order in a civil case?
 
-## Scotland: a minute of agreement
+In England and Wales this is not the family fee of £62. Civil court fees EX50, updated on 26 October 2026, apply in the High Court and the county court unless the guide says otherwise.
 
-Scotland records a financial agreement in a **minute of agreement**, which is a contract between the two of you. It can be signed without a court case. To make it enforceable, solicitors register it in the Books of Council and Session, which is the Register of Deeds kept by Registers of Scotland.
+| Civil application in England and Wales | Court fee |
+| --- | --- |
+| Application by consent or without notice where no other fee is specified | £126 |
+| Application on notice where no other fee is specified | £321 |
 
-Registration costs **£20**, including the first extract. Registers of Scotland updated that fee on 13 November 2026. If the agreement contains a clause consenting to registration for preservation and execution, the extract can be used as the basis for enforcing it. A digital extract and a paper extract are each charged if you ask for both. The solicitor's fee for negotiating and drafting the minute is separate, and is the main part of the cost when the finances take time to agree.
+On notice means the other party has been told. Without notice means they have not. There is no fee for a consent application to adjourn if the court receives it at least 14 days before the hearing. If a consent or without-notice application is refused and ordered on notice, you pay the balance. It is not the fee for issuing the claim. Scotland and Northern Ireland set their own civil fees.
 
-If you cannot agree, and the dispute goes into a sheriff court divorce, the fee for an initial writ in an ordinary divorce (anything other than the simplified procedure) is **£191** from 1 April 2026. That is the fee to start the case. Further court fees apply as it goes on, and solicitors usually charge by the hour. You can [compare family law fees in Scotland](/family-law/scotland/). The simplified divorce procedure is only available where there are no children under 16 and no outstanding financial claims, so a couple with finances still to resolve will not be on that route.
+## What does it cost in Scotland?
 
-## Northern Ireland
+Scotland uses a **minute of agreement**, which you can sign without a court case. Register it in the Books of Council and Session (the Register of Deeds) for enforcement. If it consents to registration for preservation and execution, the extract can support summary diligence. Registration does not repair an invalid deed.
 
-nidirect lists **£407 in the county court** and **£488 in the High Court** as the fee for a court date, on top of £326 to lodge the petition and £123 for the decree absolute. The Family Proceedings Fees Order, from 1 April 2026, uses those same amounts for a notice of application for ancillary relief, which is how financial claims are put before the court. An application for an order by consent is treated differently from other applications in the case. If you have already agreed the terms, ask the court office or your solicitor which fee applies to the form you are lodging. The solicitor's work to draft the order is on top.
+Registers of Scotland charges **£20**, including the first extract (guidance updated 1 June 2026). Each further extract is £20 plus VAT, and both a paper and a digital extract are charged if you ask for both.
 
-Northern Ireland has its own divorce grounds, including a two-year bar from the date of the marriage. [Divorce costs](/blog/divorce-costs-uk/) sets those out. You can [compare family law fees in Northern Ireland](/family-law/northern-ireland/). The Department of Justice consulted on a no-fault system in 2025, so check the current position before you start.
+If you cannot agree, an initial writ in an ordinary sheriff court divorce is **£191** from 1 April 2026. Simplified divorce is **£156**, but only with no children under 16 and no financial claims left. [Family law fees in Scotland](/family-law/scotland/).
+
+## What does it cost in Northern Ireland?
+
+From 1 April 2026, nidirect and the Family Proceedings Fees (Amendment) Order (Northern Ireland) 2026 list **£326** to lodge a petition in the High Court or the county court, **£407** to set a County Court case down, **£488** in the High Court, and **£123** for the decree absolute or a conditional order made final. An undefended case is usually in the County Court.
+
+The same £407 and £488 are the fees to file a notice of application for ancillary relief. An order by consent is excluded from the other-application fee, £189 to a Master or £244 to a judge. If you have already agreed, ask the court which fee your form carries. You cannot petition in the first two years of the marriage or civil partnership. [Family law fees in Northern Ireland](/family-law/northern-ireland/).
+
+## How can I get help with the fee?
+
+Each nation tests this separately. None of these schemes pays the solicitor.
+
+In England and Wales, [Help with Fees](https://www.gov.uk/get-help-with-court-fees) can cover the £62, the £321 and the civil fees. Apply before you pay, or within three months if you were eligible then. It depends on savings, income and benefits, including Universal Credit if you earn less than £6,000 a year.
+
+In Scotland, certain benefits or civil legal aid can exempt a sheriff court fee. Personal Independence Payment and Adult Disability Payment can qualify if gross annual income is £26,437 or less. That does not cover the £20 registration fee.
+
+In Northern Ireland a low income or certain benefits may reduce the fee or remove it. nidirect sends you to the [Department of Justice](https://www.justice-ni.gov.uk/topics/courts-and-tribunals) for how to pay and for help.
 
 ## Frequently asked questions
 
+### How much is a consent order fee?
+
+£62 in England and Wales, separate from the £628 divorce application and from drafting. Scotland charges £20 to register a minute of agreement. Northern Ireland charges £407 in the county court or £488 in the High Court for ancillary relief.
+
+### How much is a court order?
+
+There is no single UK fee. In England and Wales a financial consent order is £62, a financial application that is not by consent is £321, and a civil application by consent where no other fee is specified is £126.
+
+### How much is a civil consent order fee?
+
+In England and Wales it is £126 where no other fee is specified. That is not the £62 family fee. If the court refuses it and orders the application on notice, the balance is payable. A consent adjournment has no fee if received at least 14 days before the hearing.
+
 ### Is a consent order included in the divorce fee?
 
-In England and Wales, no. The divorce application is £628 and the consent application for a financial order is a further £62. A solicitor's fee for drafting is extra again. Check the quote to see which of those it covers.
+No, in England and Wales. Divorce is £628 and the financial consent order is a further £62. Drafting by a solicitor is extra.
 
-### What if we already agree?
+### What if we already agree the finances?
 
-The court fee in England and Wales is the £62 consent fee, and many solicitors will draft and lodge the order for a fixed fee. Each of you should take your own advice before signing. The court still has to approve the terms.
+In England and Wales the court fee is still £62. A judge must approve the terms, and cannot do so before the conditional order. A solicitor usually acts for only one of you.
 
-### Does a consent order cover pensions?
+### What does Scotland use instead of a consent order?
 
-Only the pensions the order mentions. Sharing a pension needs a pension sharing annex, and the scheme may charge to implement it. Ask whether the quote includes pensions before you compare it with a quote that leaves them out.
-
-### What do we use in Scotland?
-
-A minute of agreement. Registering it in the Books of Council and Session costs £20, including the first extract. That registration fee is separate from the solicitor's fee for writing the agreement.
+A minute of agreement, registered for £20 including the first extract. A disputed ordinary sheriff court divorce starts at £191 from 1 April 2026.
 
 ## Sources
 
-- [Family court fees (EX50)](https://www.gov.uk/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50) (HM Courts and Tribunals Service), updated 26 October 2026
-- [Get a divorce](https://www.gov.uk/divorce) (GOV.UK)
-- [Register of Deeds](https://www.ros.gov.uk/our-registers/register-of-deeds) (Registers of Scotland), updated 13 November 2026
-- [The Sheriff Court Fees Order 2026](https://www.legislation.gov.uk/ssi/2026/74)
-- [The Family Proceedings Fees (Amendment) Order (Northern Ireland) 2026](https://www.legislation.gov.uk/nisr/2026/38)
-- [Court fees from 1 April 2026](https://www.justice-ni.gov.uk/publications/court-fees-1-april-2026) (Department of Justice)
-- [Getting a divorce or dissolving a civil partnership](https://www.nidirect.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership) (nidirect)
+- [Family court fees EX50](https://www.gov.uk/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50), updated 26 October 2026, checked December 2026
+- [Civil court fees EX50](https://www.gov.uk/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/civil-court-fees-ex50), updated 26 October 2026, checked December 2026
+- [If you agree](https://www.gov.uk/money-property-when-relationship-ends/apply-for-consent-order) (GOV.UK), checked December 2026
+- [Form D81](https://www.gov.uk/government/publications/form-d81-statement-of-information-for-a-consent-order-in-relation-to-a-financial-remedy), updated 16 July 2026, checked December 2026
+- [Get help with court fees](https://www.gov.uk/get-help-with-court-fees) (GOV.UK), checked December 2026
+- [Register of Deeds guidance](https://kb.ros.gov.uk/other-registration-types/register-of-deeds/register-of-deeds-guidance) (Registers of Scotland), updated 1 June 2026, checked December 2026
+- [Sheriff Court Fees Order 2026](https://www.legislation.gov.uk/ssi/2026/74), checked December 2026
+- [Guide to court fees](https://www.scotcourts.gov.uk/taking-action/court-fees/guide-to-court-fees/) (Scottish Courts and Tribunals Service), checked December 2026
+- [Family Proceedings Fees (Amendment) Order (Northern Ireland) 2026](https://www.legislation.gov.uk/nisr/2026/38), checked December 2026
+- [Divorce and dissolution](https://www.nidirect.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership) (nidirect), checked December 2026
+- [Court fees from 1 April 2026](https://www.justice-ni.gov.uk/publications/court-fees-1-april-2026), checked December 2026
+- [Courts and tribunals](https://www.justice-ni.gov.uk/topics/courts-and-tribunals) (Department of Justice), checked December 2026
