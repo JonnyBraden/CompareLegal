@@ -24,8 +24,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<script>document.documentElement.classList.add('js')</script>
 <script src="/vendor/supabase-2.119.0.js"></script>
 <script src="/consent.js" defer></script>
+<script src="/assets/menu.js?v=20261207" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://comparelegal.com/#organization", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "logo": {"@type": "ImageObject", "url": "https://comparelegal.com/logo.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://comparelegal.com/#website", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "inLanguage": "en-GB", "publisher": {"@id": "https://comparelegal.com/#organization"}}]}</script>
 <title>Compare Legal: compare solicitors' fees across the UK</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -96,9 +98,31 @@ button,input,select,textarea{font:inherit;color:inherit}
 .nav a.navlink:hover{color:var(--ink);background:var(--sunk)}
 .nav #nav-firm{background:var(--ink);color:var(--paper);margin-left:8px;padding:9px 18px}
 .nav #nav-firm:hover,.nav #nav-firm[aria-current="page"]{background:var(--accent);color:var(--accent-ink)}
-@media (max-width:640px){.nav .hide-sm{display:none}.top .wrap{gap:10px;min-height:60px}.nav #nav-firm{padding:8px 14px;font-size:.9rem;margin-left:2px}.nav a.navlink{padding:8px 10px}}
-@media (max-width:480px){.top .wrap{gap:6px;padding-left:14px;padding-right:14px}.brand{gap:8px}.brand svg{width:30px;height:30px}.brand b{font-size:1.08rem}.nav a.navlink{padding:8px 7px;font-size:.88rem}.nav #nav-firm{padding:8px 11px;font-size:.84rem}}
-@media (max-width:350px){.brand b{font-size:.98rem}.nav #nav-firm{padding:7px 9px}}
+/* phones and small tablets get a menu button; desktop is unchanged */
+.menu-btn{display:none}
+.menu-ico,.menu-ico::before,.menu-ico::after{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s ease,top .2s ease,background-color .2s ease}
+.menu-ico{position:relative}
+.menu-ico::before,.menu-ico::after{content:"";position:absolute;left:0}
+.menu-ico::before{top:-6px}.menu-ico::after{top:6px}
+.menu-btn[aria-expanded="true"] .menu-ico{background:transparent}
+.menu-btn[aria-expanded="true"] .menu-ico::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] .menu-ico::after{top:0;transform:rotate(-45deg)}
+@media (max-width:900px){
+  .top .wrap{gap:6px 10px;min-height:60px;flex-wrap:wrap;padding-block:4px}
+  .brand{min-height:44px}
+  .nav{width:100%;margin-left:0;flex-wrap:wrap;padding-bottom:8px}
+  .nav button,.nav a.navlink{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px}
+  .nav #nav-firm{margin-left:auto}
+  .js .top .wrap{flex-wrap:nowrap;padding-block:0}
+  .js .menu-btn{display:inline-flex;align-items:center;gap:10px;margin-left:auto;min-height:44px;min-width:44px;padding:0 16px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--ink);font-weight:700;font-size:.95rem;cursor:pointer}
+  .js .menu-btn:hover{background:var(--sunk)}
+  .js .nav{display:none;position:absolute;left:0;right:0;top:100%;width:auto;margin:0;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:4px;padding:10px 16px 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:var(--shadow);max-height:calc(100vh - 64px);overflow-y:auto}
+  .js .top.open .nav{display:flex}
+  .js .nav button,.js .nav a.navlink{display:flex;align-items:center;justify-content:flex-start;text-align:left;min-height:48px;padding:12px 16px;font-size:1.02rem;border-radius:12px;width:100%}
+  .js .nav #nav-firm{margin:8px 0 0;justify-content:center;text-align:center}
+}
+@media (max-width:480px){.top .wrap{padding-left:14px;padding-right:14px}.brand{gap:8px}.brand svg{width:30px;height:30px}.brand b{font-size:1.08rem}}
+@media (max-width:350px){.brand b{font-size:.98rem}.js .menu-btn{padding:0 12px}}
 .proto{background:var(--deep);color:#D5E5DC;font-size:.84rem}
 .proto .wrap{padding-block:8px;display:flex;gap:10px;align-items:center}
 .proto svg{color:var(--mark);flex:none}
@@ -346,6 +370,30 @@ tr.tot td{font-weight:700;background:var(--sunk)}
 .guide .eyebrow{justify-self:start;background:var(--accent-soft);padding:3px 10px;border-radius:99px;font-size:.76rem}
 .guide b{font-family:var(--f-display);font-size:1.15rem;line-height:1.25;letter-spacing:-.015em}
 .guide .muted{font-size:.92rem}
+
+/* phones and tablets: tap targets, 16px fields (no iOS zoom), nothing wider than the screen */
+html,body{max-width:100%;overflow-x:clip}
+@media (max-width:900px){
+  .btn{min-height:44px}
+  .btn.sm{min-height:44px}
+  .btn.link{min-height:0}
+  .in,select.in{font-size:16px;min-height:48px}
+  .areas button{min-height:44px}
+  .seg button{min-height:44px}
+  .tabs button{min-height:44px}
+  .check{align-items:center;min-height:44px}
+  .check input{width:22px;height:22px;margin:0}
+  .cmp-toggle{min-height:44px}
+  .cmp-toggle input{width:22px;height:22px}
+  .proto .btn.link{display:inline-block!important;padding:13px 2px!important;margin:-13px 0!important;min-height:44px}
+  #sort,select.in{min-height:48px!important}
+  .copy{min-height:44px;min-width:44px;padding:3px 12px}
+  .m-head .x{width:44px;height:44px}
+  .tray .slot button{min-width:44px;min-height:44px}
+  footer nav a{display:inline-flex;align-items:center;min-height:44px}
+  footer nav{gap:0 22px}
+  .tbl-wrap{-webkit-overflow-scrolling:touch}
+}
 </style>
 </head>
 <body>
@@ -362,9 +410,10 @@ tr.tot td{font-weight:700;background:var(--sunk)}
     <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="17" fill="#0E6B4F"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M32 17v29"/><path d="M23 47h18"/><path d="M13 24l38-8"/></g><rect x="7" y="33" width="18" height="6" rx="3" fill="#FFC94A"/><rect x="40" y="25" width="18" height="6" rx="3" fill="#fff"/></svg>
     <b>Compare Legal</b>
   </button>
-  <nav class="nav" aria-label="Main">
-    <button data-go="results" class="hide-sm">Compare fees</button>
-    <button data-go="how" class="hide-sm">How it works</button>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-ico" aria-hidden="true"></span><span>Menu</span></button>
+  <nav class="nav" id="site-nav" aria-label="Main">
+    <button data-go="results">Compare fees</button>
+    <button data-go="how">How it works</button>
     <a href="/blog/" class="navlink">Guides</a>
     <a href="/tools/" class="navlink">Calculators</a>
     <button data-go="firms" id="nav-firm">For law firms</button>
