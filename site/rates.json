@@ -1,0 +1,59 @@
+{
+  "checked": "2026-12-07",
+  "sdlt": {
+    "standard": [[125000, 0], [250000, 2], [925000, 5], [1500000, 10], [null, 12]],
+    "ftb": [[300000, 0], [500000, 5]],
+    "ftb_max": 500000,
+    "additional_pp": 5,
+    "additional_min": 40000,
+    "nonres_pp": 2,
+    "sources": [
+      ["GOV.UK: Stamp Duty Land Tax residential property rates", "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"],
+      ["GOV.UK: higher rates of Stamp Duty Land Tax (last updated 1 April 2025)", "https://www.gov.uk/guidance/stamp-duty-land-tax-buying-an-additional-residential-property"]
+    ]
+  },
+  "lbtt": {
+    "standard": [[145000, 0], [250000, 2], [325000, 5], [750000, 10], [null, 12]],
+    "ftb": [[175000, 0], [250000, 2], [325000, 5], [750000, 10], [null, 12]],
+    "ads_pct": 8,
+    "ads_min": 40000,
+    "sources": [
+      ["Revenue Scotland: Land and Buildings Transaction Tax rates (revised 28 August 2026)", "https://revenue.scot/taxes/land-buildings-transaction-tax"],
+      ["Revenue Scotland: Additional Dwelling Supplement", "https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads"],
+      ["Revenue Scotland: LBTT4004 duty to make an LBTT return", "https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt4001-paying-submitting-lbtt-return/lbtt4002-making-lbtt-return/lbtt4004-duty-make-lbtt-return"]
+    ]
+  },
+  "ltt": {
+    "main": [[225000, 0], [400000, 6], [750000, 7.5], [1500000, 10], [null, 12]],
+    "higher": [[180000, 5], [250000, 8.5], [400000, 10], [750000, 12.5], [1500000, 15], [null, 17]],
+    "sources": [
+      ["GOV.WALES: Land Transaction Tax rates and bands (last updated 10 December 2024)", "https://www.gov.wales/land-transaction-tax-rates-and-bands"]
+    ]
+  },
+  "hmlr": {
+    "scale1": [[80000, 45, 20], [100000, 95, 40], [200000, 230, 100], [500000, 330, 150], [1000000, 655, 295], [null, 1105, 500]],
+    "scale2": [[100000, 45, 20], [200000, 70, 30], [500000, 100, 45], [1000000, 145, 65], [null, 305, 140]],
+    "sources": [
+      ["GOV.UK: HM Land Registry registration services fees (last updated 28 April 2025)", "https://www.gov.uk/guidance/hm-land-registry-registration-services-fees"]
+    ]
+  },
+  "ros": {
+    "table1": [[50000, 80], [100000, 140], [150000, 260], [200000, 400], [300000, 530], [500000, 660], [700000, 800], [1000000, 930], [2000000, 1100], [3000000, 3300], [5000000, 5500], [null, 8250]],
+    "extra_title": 80,
+    "security": 80,
+    "discharge": 80,
+    "discharge_digital": 60,
+    "sources": [
+      ["Registers of Scotland: registration fees (last updated 22 November 2026)", "https://kb.ros.gov.uk/fees/registration-fees"]
+    ]
+  },
+  "lrni": {
+    "scale": [[20000, 100, 80], [80000, 160, 120], [100000, 220, 160], [150000, 260, 220], [200000, 370, 310], [250000, 425, 355], [null, 535, 445]],
+    "charge": [110, 90],
+    "release": 20,
+    "sources": [
+      ["The Land Registry (Fees) Order (Northern Ireland) 2014, Schedule 1", "https://www.legislation.gov.uk/nisr/2014/139/schedule/1/made"]
+    ]
+  },
+  "vat_pct": 20
+}
