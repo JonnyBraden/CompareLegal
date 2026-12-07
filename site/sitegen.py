@@ -12,10 +12,14 @@ import os
 import pathlib
 import re
 import shutil
+import subprocess
+import sys
 import urllib.parse
 import urllib.request
 
 from md import front_matter, render, slugify
+import calc
+import tools
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / 'public'
@@ -471,7 +475,7 @@ def shell(*, title, desc, path, body, ld=(), index=True, og_type='website', acti
 <footer><div class="wrap foot">
   <div><b>{LOGO.replace('width="34" height="34"', 'width="28" height="28"')}Compare Legal</b><p>Compare solicitors' fees for conveyancing, wills, probate and family law across England, Wales, Scotland and Northern Ireland. Fees are set by each firm; always confirm the final quote before you instruct them.</p></div>
   <div><h2>Fees by service</h2><ul>{foot_links}</ul></div>
-  <div><h2>Guides</h2><ul><li><a href="/blog/">All guides</a></li><li><a href="/solicitors/">Solicitors by city</a></li><li><a href="/#firms">List your firm</a></li><li><a href="/about/">About Compare Legal</a></li><li><a href="#cookies" data-cookie-settings>Cookie settings</a></li></ul></div>
+  <div><h2>Guides</h2><ul><li><a href="/blog/">All guides</a></li><li><a href="/solicitors/">Solicitors by city</a></li><li><a href="/tools/">Stamp duty and cost calculators</a></li><li><a href="/#firms">List your firm</a></li><li><a href="/about/">About Compare Legal</a></li><li><a href="#cookies" data-cookie-settings>Cookie settings</a></li></ul></div>
 </div></footer>
 </body>
 </html>
@@ -704,6 +708,7 @@ def build_blog(posts, cities):
       <p><b>See what firms{(' in ' + e(cta_nation)) if cta_nation else ''} charge</b> for {e(area['what'])}. Totals include VAT and disbursements.</p>
       <a class="btn" href="{app_link(p['svc'], cta_nation)}">Compare {e(area['menu'].lower())} fees</a>
     </div>
+    {tools.tool_links_html(p['slug'], e)}
     <div class="sidecities"><p class="eyebrow">Find a solicitor near you</p>{city_links(p['cat'], [n for n in p['nations']], cities, limit=8 if len(p['nations']) > 1 else None)}</div>
   </aside>
 </div>
@@ -1093,6 +1098,7 @@ def build_llms(posts):
     lines += ['', '## Compare fees by service']
     for a, A in AREAS.items():
         lines.append(f'- [{A["name"]}]({BASE}/{a}/): ' + ', '.join(f'[{n}]({BASE}/{a}/{N["slug"]}/)' for n, N in NATIONS.items()))
+    lines += tools.llms_lines(BASE)
     lines += ['', '## About', f'- [About Compare Legal and how prices are compared]({BASE}/about/)', f'- [Compare fees (interactive)]({BASE}/)', '']
     (PUBLIC / 'llms.txt').write_text('\n'.join(lines))
 
@@ -1118,10 +1124,11 @@ def build_meta(posts, pages):
     assets = PUBLIC / 'assets'
     assets.mkdir(exist_ok=True)
     shutil.copy(ROOT / 'site' / 'site.css', assets / 'site.css')
+    shutil.copy(ROOT / 'site' / 'calc.js', assets / 'calc.js')
     return len(urls)
 
 
-GENERATED = ['blog', 'solicitors', 'assets', 'firms', 'about', *AREAS]
+GENERATED = ['blog', 'solicitors', 'assets', 'firms', 'about', 'tools', *AREAS]
 
 
 def main():
@@ -1133,6 +1140,7 @@ def main():
     build_blog(posts, cities)
     pages = build_local(cities, firms, posts)
     pages += build_firms(firms, cities)
+    pages += tools.build(sys.modules[__name__])
     build_404()
     build_about(posts, firms)
     build_llms(posts)
@@ -1208,6 +1216,20 @@ def audit_public(posts):
         print(f'sitegen: {key} hub intro {count} words')
         if not 270 <= count <= 360:
             bad.append(f'{key} hub intro is {count} words, expected about 300')
+    n_vec, vec_bad = calc.check_vectors()
+    bad += [f'calculator test failed (Python): {b}' for b in vec_bad]
+    node_ok = False
+    if shutil.which('node'):
+        ver = subprocess.run(['node', '--version'], capture_output=True, text=True).stdout.strip().lstrip('v')
+        node_ok = ver.split('.')[0].isdigit() and int(ver.split('.')[0]) >= 20
+    if node_ok:
+        res = subprocess.run(['node', '--test', str(ROOT / 'tests' / 'calc.test.mjs')], capture_output=True, text=True)
+        if res.returncode != 0:
+            bad.append('calculator test failed (JavaScript):\n' + res.stdout[-2000:])
+        else:
+            print('sitegen: calculator tests ok (JavaScript and Python, %d vectors)' % n_vec)
+    else:
+        print('sitegen: calculator tests ok (Python, %d vectors; node 20+ not found, JavaScript tests skipped)' % n_vec)
     if bad:
         raise SystemExit('SEO audit failed:\n' + '\n'.join(bad))
     print(f'sitegen: SEO audit ok ({len(html_files)} pages)')

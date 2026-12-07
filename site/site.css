@@ -229,3 +229,32 @@ footer{padding-block:52px;font-size:.9rem;color:#9DB3A7;background:var(--deep)}
 .answer{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--mark);border-radius:var(--r);padding:20px 24px;margin:0 0 30px;box-shadow:var(--shadow)}
 .answer p{margin:0}
 .answer .eyebrow{margin-bottom:6px}
+
+/* calculators (/tools/) */
+.calcgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;align-items:start}
+@media (max-width:860px){.calcgrid{grid-template-columns:1fr}}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:16px;box-shadow:var(--shadow)}
+.calc .btn{margin-top:4px;justify-self:start;border:0;font:inherit;font-weight:700;cursor:pointer}
+.calc.calc-live .btn{display:none}
+.calc .field{display:grid;gap:6px;border:0;margin:0;padding:0;min-width:0}
+.calc .field>span,.calc legend{font-weight:700;font-size:.95rem;padding:0}
+.calc input:not([type]),.calc input[inputmode],.calc select{font:inherit;font-size:1.05rem;padding:11px 12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--paper);color:var(--ink);width:100%;box-sizing:border-box}
+.calc .money{display:flex;align-items:center;gap:8px}
+.calc .money b{font-size:1.1rem;color:var(--muted)}
+.calc .opt{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+.calc .opt input{margin-top:5px;accent-color:var(--accent)}
+.calc-out{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:12px;min-height:120px}
+.calc-out h3{margin-top:8px}
+.calc-big{font-family:var(--f-display);font-size:clamp(2.2rem,5vw,3.2rem);font-weight:700;letter-spacing:-.03em;line-height:1;margin:0;color:var(--accent)}
+.calc-sub{color:var(--muted);margin:0}
+.calc-note{background:var(--warn-soft);border-radius:var(--r-sm);padding:10px 14px;margin:0}
+.calc-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.calc-card{border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;gap:6px;background:var(--paper)}
+.calc-card .calc-big{font-size:2rem}
+.sources{font-size:.92rem;color:var(--muted)}
+.ctabox.wide{max-width:none}
+.sidetools{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 22px}
+.sidetools ul{margin:8px 0 0;padding-left:1.1em}
+.sidetools li+li{margin-top:4px}
+.small{font-size:.86rem}
+.calc [hidden]{display:none!important}
