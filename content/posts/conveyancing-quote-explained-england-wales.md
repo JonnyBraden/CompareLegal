@@ -1,8 +1,8 @@
 ---
 title: "Conveyancing fees in England and Wales: what a quote should include"
-seo_title: "Conveyancing Quote Explained for England and Wales"
+seo_title: "Conveyancing Quote Explained: What to Check"
 short: Conveyancing quotes explained
-description: "What a conveyancing quote in England and Wales should show: the legal fee, VAT, disbursements, Stamp Duty or LTT, and the extras that change the total."
+description: "What a conveyancing quote in England and Wales should show: the legal fee, VAT, searches, Land Registry fee, Stamp Duty or LTT, and extras such as leasehold."
 summary: Every conveyancing quote in England and Wales should show the legal fee, VAT at 20%, disbursements such as searches and the HM Land Registry fee, and the property tax, which is the same whichever firm you use. Leasehold, new-build, shared ownership and unregistered titles are extras.
 date: 2026-11-13
 updated: 2026-11-21

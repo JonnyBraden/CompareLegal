@@ -1,8 +1,8 @@
 ---
 title: "Best-reviewed conveyancing solicitors in England: Manchester, Birmingham, Leeds and Bristol"
-seo_title: "Best conveyancers in England"
+seo_title: "Best Conveyancing Solicitors in England (2026)"
 short: Top-rated English conveyancers
-description: "Highest-rated conveyancing solicitors on Google in Manchester, Birmingham, Leeds and Bristol, and what their clients praise. Ratings checked in November 2026."
+description: "Top-rated conveyancing solicitors in Manchester, Birmingham, Leeds and Bristol, and what their clients praise. Google ratings checked in November 2026."
 date: 2026-11-16
 updated: 2026-11-16
 category: conveyancing

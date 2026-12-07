@@ -1,8 +1,8 @@
 ---
 title: "How much does a divorce cost? England and Wales, Scotland and Northern Ireland"
-seo_title: "Divorce Costs in the UK: Fees Compared"
+seo_title: "How Much Does a Divorce Cost in the UK? (2026)"
 short: Divorce costs across the UK
-description: "Court fees for an uncontested divorce in England and Wales, Scotland and Northern Ireland, and why the financial agreement is a separate solicitor cost."
+description: "A divorce application costs £628 in court fees in England and Wales, plus solicitor fees. See UK divorce court fees by nation and why the finances cost extra."
 summary: The court fee is separate from the solicitor's fee, and the financial order is a further cost. In England and Wales a divorce application is £628 and a consent order is £62, from 13 July 2026. Scotland charges £156 for a simplified divorce or £191 to start an ordinary one, from 1 April 2026. Northern Ireland charges £326 to lodge a petition.
 date: 2026-11-13
 updated: 2026-11-21
