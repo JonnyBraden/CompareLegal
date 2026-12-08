@@ -27,7 +27,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <script src="/vendor/supabase-2.119.0.js"></script>
 <script src="/consent.js" defer></script>
-<script src="/assets/menu.js?v=20261207" defer></script>
+<script src="/assets/menu.js?v=20261208" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://comparelegal.com/#organization", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "logo": {"@type": "ImageObject", "url": "https://comparelegal.com/logo.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://comparelegal.com/#website", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "inLanguage": "en-GB", "publisher": {"@id": "https://comparelegal.com/#organization"}}]}</script>
 <title>Compare Legal: compare solicitors' fees across the UK</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -1055,7 +1055,7 @@ function renderPortal(){
     <div class="dash-id">${logo(f0,56)}<div style="min-width:0;flex:1"><h1 style="font-size:1.7rem">${esc(f0.name)}</h1>
       <p class="muted" style="font-size:.9rem">${esc(sess.email)} · <span class="status ${live?'live':'draft'}">${live?'Live on Compare Legal':'Draft: not yet visible to clients'}</span></p></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost sm" id="view-live">View listing</button><button class="btn ghost sm" id="signout">Sign out</button></div></div>
-    <div class="tabs" role="tablist">${[['details','Firm details'],['prices','Prices'],['enquiries',`Enquiries${enq.length?` (${enq.length})`:''}`]].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
+    <div class="tabs" role="tablist">${[['details','Firm details'],['prices','Prices'],['enquiries',`Enquiries${enq.length?` (${enq.length})`:''}`],['pack','Matter Pack'],['intake','Client Intake'],['tracker','Stage Tracker']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
   </div></div>
   <div class="wrap dash-body"><div id="pane" style="min-width:0"></div>
     <aside class="side">
@@ -1088,6 +1088,9 @@ function drawPane(){
   const p = $('#pane');
   if (tab==='details') p.innerHTML = detailsPane();
   else if (tab==='prices') p.innerHTML = pricesPane();
+  else if (tab==='pack') p.innerHTML = packPane();
+  else if (tab==='intake') p.innerHTML = intakePane();
+  else if (tab==='tracker') p.innerHTML = trackerPane();
   else p.innerHTML = enquiriesPane();
   bindPane();
 }
@@ -1278,6 +1281,145 @@ function captureDetails(){
   const v = id => $(id)?.value.trim() ?? '';
   Object.assign(draft,{name:v('#p-name'),nation:$('#p-nation').value,regNo:v('#p-regno'),about:v('#p-about'),town:v('#p-town'),address:v('#p-address'),postcode:v('#p-postcode').toUpperCase(),phone:v('#p-phone'),email:v('#p-email'),website:v('#p-web'),remote:$('#p-remote').checked,vat:$('#p-vat').checked});
 }
+
+/* ---------- Premium tools: Matter Pack, Intake, Tracker ---------- */
+function packPane(){
+  return `<div class="pane">
+    <h3>One-Click Matter Pack</h3>
+    <p class="muted" style="margin-bottom:16px">Generate a branded client care pack. Supports sale, purchase, first-time buyer and multiple addresses.</p>
+    <form id="packf" class="grid" style="display:grid;gap:12px;max-width:720px">
+      <label class="f">Client full name<input class="in" id="mp-name" required></label>
+      <div class="row2">
+        <label class="f">Purchase address<textarea class="in" id="mp-paddress" rows="2" placeholder="Full property address being bought"></textarea></label>
+        <label class="f">Sale address<textarea class="in" id="mp-saddress" rows="2" placeholder="Full property address being sold (if applicable)"></textarea></label>
+      </div>
+      <label class="check"><input type="checkbox" id="mp-purchase"> Purchase</label>
+      <label class="check"><input type="checkbox" id="mp-sale"> Sale</label>
+      <label class="check"><input type="checkbox" id="mp-ftb"> First-time buyer</label>
+      <label class="f">Property value (£)<input class="in num" id="mp-value" inputmode="decimal"></label>
+      <label class="f">Jurisdiction<select class="in" id="mp-jur"><option>England & Wales</option><option>Scotland</option><option>Northern Ireland</option></select></label>
+      <button class="btn" type="submit">Generate pack</button>
+    </form>
+    <div id="pack-out" class="output" style="margin-top:16px;background:var(--sunk);padding:16px;border-radius:12px;white-space:pre-wrap;font-family:var(--f-mono);font-size:.85rem;max-height:480px;overflow:auto">Fill the form to generate.</div>
+  </div>`;
+}
+function intakePane(){
+  return `<div class="pane">
+    <h3>Smart Client Intake + KYC/AML</h3>
+    <p class="muted" style="margin-bottom:16px">Clients complete this form and upload documents. Documents are stored securely for verification. For production-grade foolproof AML/KYC, connect a certified provider (Thirdfort, Credas, etc.).</p>
+    <form id="intakef" class="grid" style="display:grid;gap:12px;max-width:720px">
+      <label class="f">Client name<input class="in" id="in-name" required></label>
+      <label class="f">Email<input class="in" id="in-email" type="email" required></label>
+      <label class="f">ID document (passport / driving licence)<input type="file" id="in-id" accept="image/*,.pdf"></label>
+      <label class="f">Proof of address<input type="file" id="in-poa" accept="image/*,.pdf"></label>
+      <label class="f">Source of funds evidence<input type="file" id="in-sof" accept="image/*,.pdf" multiple></label>
+      <label class="f">Notes / source of funds description<textarea class="in" id="in-notes" rows="3"></textarea></label>
+      <button class="btn" type="submit">Submit intake & store documents</button>
+    </form>
+    <div id="intake-out" class="output" style="margin-top:16px;background:var(--sunk);padding:16px;border-radius:12px">Waiting for submission.</div>
+  </div>`;
+}
+function trackerPane(){
+  return `<div class="pane">
+    <h3>Process Stage Tracker + Email Monitor</h3>
+    <p class="muted" style="margin-bottom:16px">Track stages. Paste emails you send or receive; the tracker advances based on keywords. Full mailbox integration (Microsoft Graph / Gmail) can be added later with OAuth.</p>
+    <div id="tracker-stages" class="stages" style="display:flex;flex-direction:column;gap:8px;margin-bottom:16px">
+      <div class="stage current" data-s="instruction" style="padding:10px 14px;border-radius:8px;background:var(--accent-soft)">Instruction & Client Care</div>
+      <div class="stage" data-s="searches" style="padding:10px 14px;border-radius:8px;background:var(--sunk)">Searches Ordered</div>
+      <div class="stage" data-s="enquiries" style="padding:10px 14px;border-radius:8px;background:var(--sunk)">Enquiries</div>
+      <div class="stage" data-s="report" style="padding:10px 14px;border-radius:8px;background:var(--sunk)">Report on Title</div>
+      <div class="stage" data-s="exchange" style="padding:10px 14px;border-radius:8px;background:var(--sunk)">Exchange</div>
+      <div class="stage" data-s="completion" style="padding:10px 14px;border-radius:8px;background:var(--sunk)">Completion</div>
+    </div>
+    <textarea class="in" id="email-paste" rows="6" placeholder="Paste an email here to update the tracker..."></textarea>
+    <button class="btn" id="process-email" style="margin-top:8px">Process email</button>
+    <div id="email-log" class="muted" style="margin-top:12px;font-size:.9rem"></div>
+  </div>`;
+}
+function bindTools(){
+  const packf = $('#packf');
+  if (packf) packf.onsubmit = e => {
+    e.preventDefault();
+    const name = $('#mp-name').value || 'Client';
+    const pAddr = $('#mp-paddress').value || 'TBC';
+    const sAddr = $('#mp-saddress').value || '—';
+    const purchase = $('#mp-purchase').checked;
+    const sale = $('#mp-sale').checked;
+    const ftb = $('#mp-ftb').checked;
+    const value = $('#mp-value').value || 'TBC';
+    const jur = $('#mp-jur').value;
+    const pack = `MATTER PACK
+Client: ${name}
+Jurisdiction: ${jur}
+Value: £${value}
+${purchase ? 'Purchase address: ' + pAddr + '\n' : ''}${sale ? 'Sale address: ' + sAddr + '\n' : ''}${ftb ? 'First-time buyer: Yes\n' : ''}
+CLIENT CARE LETTER
+Dear ${name},
+
+Thank you for instructing ${draft.name || 'the firm'} on your ${[purchase&&'purchase',sale&&'sale'].filter(Boolean).join(' and ') || 'matter'}.
+
+Our fixed fee is as published on Compare Legal (plus VAT and disbursements).
+
+Please complete the client intake form and upload identity and source-of-funds documents.
+
+We will keep you updated via the stage tracker.
+
+Yours sincerely,
+${draft.name || 'The firm'}
+Premium listed on Compare Legal`;
+    $('#pack-out').textContent = pack;
+    toast('Matter pack generated');
+  };
+
+  const intakef = $('#intakef');
+  if (intakef) intakef.onsubmit = async e => {
+    e.preventDefault();
+    const name = $('#in-name').value;
+    const email = $('#in-email').value;
+    const notes = $('#in-notes').value;
+    // Document upload to Supabase storage (bucket 'client-docs' – create in dashboard if needed)
+    const firmId = session()?.firmId || 'unknown';
+    const uploads = [];
+    for (const [id, label] of [['in-id','ID'],['in-poa','Proof of address'],['in-sof','Source of funds']]) {
+      const input = $(`#${id}`);
+      if (input && input.files.length) {
+        for (const file of input.files) {
+          const path = `${firmId}/${Date.now()}-${file.name}`;
+          const {error} = await sb.storage.from('client-docs').upload(path, file);
+          uploads.push(error ? `${label}: failed (${error.message})` : `${label}: uploaded to ${path}`);
+        }
+      }
+    }
+    $('#intake-out').textContent = `Intake submitted for ${name} (${email})\nNotes: ${notes}\n\nDocuments:\n${uploads.join('\n') || 'None uploaded'}\n\nKYC/AML: documents stored for manual or provider verification. Connect a certified AML provider for automated foolproof checks.`;
+    toast('Intake submitted');
+  };
+
+  let stageIdx = 0;
+  const stages = ['instruction','searches','enquiries','report','exchange','completion'];
+  const updateStages = () => {
+    $$('#tracker-stages .stage').forEach((el,i)=>{
+      el.style.background = i < stageIdx ? 'var(--good-soft)' : i === stageIdx ? 'var(--accent-soft)' : 'var(--sunk)';
+      el.style.fontWeight = i === stageIdx ? '600' : '400';
+    });
+  };
+  const processBtn = $('#process-email');
+  if (processBtn) processBtn.onclick = () => {
+    const body = ($('#email-paste').value || '').toLowerCase();
+    let msg = 'No matching stage keyword found.';
+    if (body.includes('search') && stageIdx < 1) { stageIdx = 1; msg = 'Searches detected – stage advanced.'; }
+    else if ((body.includes('enquir') || body.includes('reply')) && stageIdx < 2) { stageIdx = 2; msg = 'Enquiries detected – stage advanced.'; }
+    else if (body.includes('report') && stageIdx < 3) { stageIdx = 3; msg = 'Report on Title detected – stage advanced.'; }
+    else if (body.includes('exchange') && stageIdx < 4) { stageIdx = 4; msg = 'Exchange detected – stage advanced.'; }
+    else if (body.includes('completion') && stageIdx < 5) { stageIdx = 5; msg = 'Completion detected – stage advanced.'; }
+    updateStages();
+    $('#email-log').textContent = msg;
+    toast(msg);
+  };
+  updateStages();
+}
+// Call bindTools from bindPane if present
+const origBindPane = bindPane;
+bindPane = function(){ origBindPane(); bindTools(); };
 
 /* ---------- boot ---------- */
 app.innerHTML = '<div class="wrap" style="padding:80px 0;text-align:center"><p class="muted">Loading fees…</p></div>';
