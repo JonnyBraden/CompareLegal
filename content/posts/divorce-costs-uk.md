@@ -38,7 +38,7 @@ When you compare fees, check whether a quote covers:
 
 An agreed case is often a fixed fee. Disputes about money or children are usually charged by the hour, and that is where costs rise. Mediation is often much cheaper than a contested hearing. There is no official "typical" solicitor's fee, so do not compare a court fee with a headline that leaves the consent order out.
 
-If the home changes hands, that is a conveyancing job as well as a family-law job. A transfer between spouses as part of a divorce or separation agreement is treated differently for tax. [Transfer of equity solicitor fees](/blog/transfer-of-equity-solicitor-fees/) explains the difference. Divorce is also a reason to review a will, because marriage and divorce change what an existing will does. [Wills and powers of attorney](/blog/wills-and-powers-of-attorney-uk-differences/) explains how that differs by nation. The same checks on any quote are in [questions to ask before instructing a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/).
+If the home changes hands, that is a conveyancing job as well as a family-law job. A transfer between spouses as part of a divorce or [separation agreement](/blog/separation-agreement-cost/) is treated differently for tax. [Transfer of equity solicitor fees](/blog/transfer-of-equity-solicitor-fees/) explains the difference. Divorce is also a reason to review a will, because marriage and divorce change what an existing will does. [Wills and powers of attorney](/blog/wills-and-powers-of-attorney-uk-differences/) explains how that differs by nation. The same checks on any quote are in [questions to ask before instructing a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/).
 
 ## How does the process differ?
 
