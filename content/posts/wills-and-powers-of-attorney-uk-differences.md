@@ -54,7 +54,7 @@ Northern Ireland's Mental Capacity Act 2016 allows for a new kind of lasting pow
 - Guidance on signing, or a supervised signing appointment
 - Storage of the original, and whether that costs extra
 
-Simple wills are usually a fixed fee, with a discount for mirror wills for couples. Wills involving trusts, a business, property abroad or a blended family take more work and cost more. VAT is added to solicitors' fees. Ask [what else to check before you instruct](/blog/questions-to-ask-before-instructing-a-solicitor/).
+Simple wills are usually a fixed fee, with a discount for mirror wills for couples. [How much a will costs](/blog/will-cost-uk/) sets out published examples and the official storage fees. Wills involving trusts, a business, property abroad or a blended family take more work and cost more. VAT is added to solicitors' fees. Ask [what else to check before you instruct](/blog/questions-to-ask-before-instructing-a-solicitor/).
 
 ## Frequently asked questions
 
