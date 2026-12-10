@@ -1,88 +1,120 @@
 ---
-title: "Probate fees: fixed fee or a percentage of the estate?"
-seo_title: "Fixed Fee or Percentage for Probate"
-short: Fixed fee or percentage
-description: "A fixed fee and a percentage can price the same estate very differently. Ask for both in pounds, including VAT, before you compare probate or executry quotes."
-summary: "There is no official percentage for probate work. Firms choose a fixed fee, an hourly rate or a percentage of the estate. In England and Wales they must publish a price for uncontested estates with assets in the UK. Ask each firm to price the same job in pounds, including VAT, and compare those totals. The court fee is a separate disbursement."
+title: "Fixed fee probate: what it costs and what it covers"
+seo_title: "Fixed Fee Probate: What It Costs and Covers (2026)"
+short: Fixed fee probate
+description: "A fixed fee probate service is a set price for a defined job, often the grant. See what 2026 prices cover, and when a fixed fee costs less than a percentage."
+summary: "A fixed fee probate service is a solicitor's price, agreed in pounds before the work starts, for a defined job: often applying for the grant, and sometimes collecting the assets and paying the beneficiaries too. It costs less than a percentage of the estate when both prices are for that same job and the estate is mainly a home and UK accounts, because the fixed fee does not rise with the value of the home, and it costs less than an hourly rate when the papers are in order and nothing is disputed."
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-10
 category: probate
 nations: [England, Wales, Scotland, Northern Ireland]
 service: estate
 ---
-Solicitors charge for estate work in three ways: a fixed fee, an hourly rate, or a percentage of the estate. Sometimes they combine them, for example an hourly rate plus a percentage. There is no official scale, and no typical percentage set by a court or a regulator. The useful comparison is the same job, priced in pounds, with VAT and disbursements included. You can [compare probate fees](/probate/) on that basis. The fees and rules below were checked on 21 November 2026.
+A fixed fee probate service is a solicitor's price, agreed in pounds before the work starts, for a defined job: often applying for the grant, and sometimes collecting the assets and paying the beneficiaries too. It costs less than a percentage of the estate when both prices are for that same job and the estate is mainly a home and UK accounts, because the fixed fee does not rise with the value of the home, and it costs less than an hourly rate when the papers are in order and nothing is disputed.
 
-[Probate costs across the UK](/blog/probate-costs-uk/) lists the court fees. In Scotland the court issues confirmation, and [confirmation costs in Scotland](/blog/confirmation-costs-scotland/) covers that fee on its own.
+A fixed price for probate is the same thing. [Compare probate fees](/probate/) in pounds for that job.
 
-## Two different jobs
+## What is a fixed fee probate service?
 
-Firms usually offer two levels of service, and a price only makes sense once you know which one you are buying.
+England and Wales, and Northern Ireland, use a grant of probate or, with no will, letters of administration. Wales shares England's court fee. Scotland uses confirmation, and an executry is the winding-up. A fixed fee is one sum for a described job. An hourly rate follows time. A percentage follows a value the firm names. Grant only ends with the document.
 
-- **Grant only, or confirmation only.** The firm prepares the application and the tax forms and obtains the grant or confirmation. You then collect the assets and pay the beneficiaries. This is often a fixed fee.
-- **Full administration, called executry in Scotland.** The firm values the assets, deals with banks and pension providers, arranges the sale or transfer of property, pays debts and tax, and distributes the estate. This is where a percentage, an hourly rate or a larger fixed fee usually appears.
+## What does a fixed fee probate service include?
 
-A low fixed fee for the grant is a different service from a percentage for the whole estate. Compare them only after each quote names the work.
+Grant or confirmation only covers who can apply, the tax form, the application from your figures, and the document sent back to you. Full administration adds the assets, the debts and the distribution.
 
-## How a percentage fee behaves
+Fixed fee probate solicitors in England and Wales must publish a price for an uncontested estate with UK assets, as must every firm offering probate. SRA Transparency Rules require the inclusions, the likely gaps and the VAT position. A fixed fee meets that rule and is not compulsory. Scotland and Northern Ireland have no such rule.
 
-A percentage moves with the value of the estate. The same percentage applied to a house produces a much larger fee than the same percentage applied to a small current account, even when the forms are much the same. That is the arithmetic. It does not tell you whether a percentage will come out above or below a fixed fee for your estate. On a small estate the percentage can be the lower figure. On a large estate made up of a house and a few accounts, it can be far higher than the work involved.
+## How much does fixed fee probate cost?
 
-Before you accept a percentage, ask the firm to convert it into pounds for your estate, and ask:
+The court sets its fee. The solicitor sets the legal fee, plus VAT at 20% unless the price already includes it.
 
-- Which figure is the percentage applied to: the gross estate, the estate after debts, or only the assets the firm collects?
-- Does the home count? Does a house that passes automatically to a joint owner count?
-- Is there a minimum fee?
-- Is an hourly rate added for part of the work?
-- What sits outside the percentage: selling a property, a dispute, an inheritance tax enquiry, a business, or assets abroad?
-- Is VAT added on top?
+| Nation | Court or confirmation fee |
+| --- | --- |
+| England and Wales | £526 over £5,000. No fee at £5,000 or less. Copies £2 with the application, £16 later. A second grant is £22. Since 13 July 2026. |
+| Scotland | No fee to £50,000. £351 from £50,000.01 to £250,000. £705 above that. A certificate with the inventory is £10. Since 1 April 2026. |
+| Northern Ireland | No fee if the assessed value is £10,000 or under. £326 above that, plus £81 if you apply yourself and the estate is over £10,000. Since 1 April 2026. |
 
-VAT at 20% is charged on the legal fee when the firm is registered. The court fee is a disbursement. It is a set amount, and it is not worked out as a percentage of the estate. In England and Wales it is £526 when the estate is worth more than £5,000, from 13 July 2026, and there is no fee at £5,000 or below. In Northern Ireland, from 1 April 2026, the grant fee is £326 when the assessed value is over £10,000, and nothing at £10,000 or below. Someone applying without a solicitor pays a further £81 on an estate over £10,000.
+Sources, checked December 2026: [GOV.UK](https://www.gov.uk/applying-for-probate/fees), the [2026 fees order](https://www.legislation.gov.uk/uksi/2026/642/article/1), [sheriff court fees](https://www.scotcourts.gov.uk/taking-action/court-fees/sheriff-court-fees/) and the [Northern Ireland order](https://www.legislation.gov.uk/nisr/2026/35/schedule/2026-04-01). See [probate costs across the UK](/blog/probate-costs-uk/).
 
-## How a fixed fee behaves
+| Firm | Job | Published price |
+| --- | --- | --- |
+| [Jane Brooks Law](https://www.janebrookslaw.co.uk/grant-only-no-inheritance-tax-fixed-fee/), Hull | Grant only, no inheritance tax. You supply the valuations. | £750 plus VAT. Identity check £15 plus VAT each. |
+| [Martin Gaffney Solicitors](https://www.martingaffneysolicitors.co.uk/for-you/wills-trusts-and-probate/probate/our-costs-for-probate-matters-uncontested-matters-only/) | Grant or letters of administration. | £900 plus VAT. |
+| [Rudlings](https://www.rudlingsllp.co.uk/our-fees/fixed-fee-probate), Suffolk and Norfolk | Grant only. No administration. | £1,500 plus VAT (£1,800 with VAT) if no tax account is needed. £2,000 to £5,000 plus VAT if one is. |
+| [Lyons Bowe](https://lyonsbowe.co.uk/services/wills-probate/probate-solicitors/), England and Wales | Straightforward grant only. | £1,800 including VAT. Identity check £24 including VAT per executor. |
+| [Lyons Bowe](https://lyonsbowe.co.uk/services/wills-probate/probate-solicitors/) | Full administration. | From £3,600 including VAT. |
+| [Martin Gaffney Solicitors](https://www.martingaffneysolicitors.co.uk/for-you/wills-trusts-and-probate/probate/our-costs-for-probate-matters-uncontested-matters-only/) | Administration if there is a will, one property, up to three bank accounts, no other intangible assets, immediate family only, no dispute, no tax account and no claim. | £3,000 plus VAT if the gross estate is under £325,000. Above that, £3,000 plus VAT plus £225 plus VAT an hour. |
+| [Kippen Campbell](https://kippencampbell.co.uk/about-us/pricing/estate-administration/), Scotland | Confirmation only, no inheritance tax. The firm does not administer. | £850 plus VAT. |
+| [Gibson Kerr](https://www.gibsonkerr.co.uk/personal-law/dealing-with-a-death/executry-services/), Edinburgh and Glasgow | Confirmation only: a will, no tax return, and you supply the figures. | £2,500 plus VAT. |
 
-A fixed fee tells you the legal fee at the outset, for a piece of work the firm has described. The questions to ask are what sits inside it, and what would move the matter off it. A leasehold flat to sell, a missing beneficiary, a claim against the estate, or papers that do not match the will are the usual reasons a fixed fee is revised. Ask for those reasons in writing, in the client care letter. [Questions to ask a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/) puts that in a short list.
+Sources, checked December 2026: those price pages. The 20% VAT rate is on [GOV.UK](https://www.gov.uk/vat-rates).
 
-## What firms must publish
+## Is a fixed fee or a percentage cheaper?
 
-In England and Wales, the Solicitors Regulation Authority's Transparency Rules require firms that offer probate to publish prices for uncontested cases where all the assets are in the UK. The published price has to say what is included, what a client might reasonably expect to be included and is not, and whether VAT is included. If the firm shows a range, it has to explain the basis, including any hourly rate and the factors that decide where in the range a matter will fall. Typical timescales and the main stages have to be there too.
+On the same job the fixed fee does not rise with the house, so it is lower for a home and a few UK accounts where there is a will and no dispute. On a small estate a percentage can be lower.
 
-Read that page, then ask the firm to turn it into a figure for your estate. The published range is the starting point. It is not yet a quote.
+Martin Gaffney Solicitors cap any uplift at 2.5% of a value they do not name. At the cap, 2.5% of £200,000 is £5,000, more than the £3,000 fee.
 
-Scotland and Northern Ireland do not have that same publication rule. Solicitors there are regulated by the Law Society of Scotland and the Law Society of Northern Ireland. Ask for the same breakdown in writing: the job, the fee in pounds, VAT, and the disbursements. The confirmation fee, or the Northern Ireland probate fee, should be named rather than folded into a percentage you cannot see.
+Kippen Campbell may add commission, plus VAT, to the hourly rate on a full executry: up to 5% of interest and dividends, 1% of bank money, 1% of policies, 1.5% of shares and 1% of heritable property, then 0.5% of the moveable estate, 0.5% of a house transferred or sold, and 0.25% of heritage transferred by docquet. On a £400,000 house, 0.5% is £2,000 before VAT. The £850 confirmation fee does not include that work. They may also add 5% of the assessed fee, plus VAT, for posts. The published partner rate is £305 plus VAT an hour.
 
-## A way to choose
+## What is not included in a fixed fee?
 
-1. Write down the job. Grant or confirmation only, or full administration.
-2. List the assets. Note anything abroad, a business, a trust, or a likely disagreement.
-3. Ask two or three firms for a price in pounds for that job, including VAT and the disbursements they expect.
-4. If a firm quotes a percentage, ask for that percentage worked out on your estate, and ask whether they will also quote a fixed fee for the same work.
-5. Compare the totals for the same scope. A grant-only quote and a full-administration quote are answering different questions.
-6. Ask who will do the work, and how long they expect it to take.
+If the letter is silent, budget for it: VAT on a plus-VAT price, the court fee and copies, and a house sale. Rudlings also omits trusts, disputes, court work and assets outside England and Wales.
 
-A fixed fee is the clearer figure when the firm can see the work: there is a will, the assets are in the UK, and nothing is in dispute. An hourly rate, or a percentage with a ceiling, fits better when the firm cannot yet see the work. Missing papers, a business, a claim against the estate, or assets in another country are that kind of case. Ask for the ceiling, or for the work to be done in stages, so the bill cannot rise without you agreeing the next stage.
+Lyons Bowe's fee cards use £526. One answer on that page still says £300. Kippen Campbell still shows dues of £266 and £532, which are not the current sheriff court fees in the table above.
+
+## How does it work in Scotland and Northern Ireland?
+
+The Scottish prices above are for confirmation only. A full executry is hourly, and firms need not publish a price as they must in England and Wales. [Confirmation costs in Scotland](/blog/confirmation-costs-scotland/) is the court fee. [Executry solicitor fees](/blog/executry-solicitor-fees-scotland/) is the solicitor's charge.
+
+Northern Ireland grants are issued in Belfast. The court fee is in the table. [nidirect](https://www.nidirect.gov.uk/articles/probate) says a grant is usually needed for a solely owned property, shares, or about £20,000 in one account. Solicitors need not publish a fee. [Compare probate fees in Northern Ireland](/probate/northern-ireland/). If your income is low, ask the court about help with the fee.
+
+## What should I ask before agreeing a fixed fee?
+
+Ask in writing first.
+
+1. Grant or confirmation only, or full administration?
+2. The pounds for this estate, and whether VAT at 20% is included.
+3. Court fee, copies and identity checks: in or out?
+4. What is excluded, including a house sale, tax, a dispute and assets abroad.
+5. What ends the fixed fee, and that any new price is agreed first.
+6. Any percentage: which value, the pounds here, and whether it is on top.
+7. Who does the work, and how long they expect.
 
 ## Frequently asked questions
 
-### Is there a standard percentage for probate?
+### What is fixed fee probate?
 
-No. Each firm sets its own fixed fee, hourly rate or percentage. Courts and regulators do not publish a rate that firms must use. Ask for the price of your estate in pounds.
+A price in pounds, agreed before the work starts, for a described job such as the grant or, in Scotland, confirmation only.
 
-### Do solicitors have to publish probate prices?
+### How much does fixed fee probate cost?
 
-In England and Wales, yes, for uncontested probate where all the assets are in the UK. The SRA Transparency Rules require the price, what it covers, and whether VAT is included. Scotland and Northern Ireland do not have the same rule. You can still ask for a written quote, and [compare firms that list their fees](/probate/).
+Firms set their own. December 2026 examples are £750 plus VAT and £1,800 including VAT for a grant only, and £850 or £2,500 plus VAT for confirmation only. The England and Wales court fee is £526 over £5,000.
 
-### Does the percentage include the court fee?
+### Is a fixed fee cheaper than a percentage of the estate?
 
-Treat the court fee as extra unless the quote says it is included. In England and Wales the probate application is £526 if the estate is over £5,000. In Scotland the confirmation fee depends on the value of the estate. Both are set out in [probate costs across the UK](/blog/probate-costs-uk/).
+On the same work, yes when a percentage would rise with the home. On a small estate a percentage can be lower.
 
-### Which is the better choice for a straightforward estate?
+### Does a fixed fee include VAT and the court fee?
 
-Where there is a will, the assets are in the UK, and nothing is disputed, a fixed fee for a clearly described job is the easier figure to compare. Ask what would take the estate outside that fee before you instruct the firm.
+Only if the quote says so. Otherwise add VAT at 20% to the legal fee. The court fee is extra.
+
+### Do probate solicitors have to publish a fixed fee?
+
+In England and Wales they must publish a price for uncontested UK estates. A fixed fee is allowed, not required. Scotland and Northern Ireland have no such rule.
+
+### Is there a fixed fee for confirmation in Scotland?
+
+Yes. Kippen Campbell publishes £850 plus VAT and Gibson Kerr £2,500 plus VAT for confirmation only. A full executry at either firm is hourly.
 
 ## Sources
 
-- [Transparency in price and service](https://www.sra.org.uk/solicitors/guidance/transparency-in-price-and-service/) (Solicitors Regulation Authority)
-- [Applying for probate: fees](https://www.gov.uk/applying-for-probate/fees) (GOV.UK)
-- [Probate in Northern Ireland](https://www.nidirect.gov.uk/articles/probate) (nidirect)
-- [The Court of Judicature (Non-Contentious Probate) Fees (Amendment) Order (Northern Ireland) 2026](https://www.legislation.gov.uk/nisr/2026/35)
+Checked December 2026.
+
+- [GOV.UK probate fees](https://www.gov.uk/applying-for-probate/fees) and the [2026 fees order](https://www.legislation.gov.uk/uksi/2026/642/article/1)
+- [VAT rates](https://www.gov.uk/vat-rates) (GOV.UK)
 - [Sheriff court fees](https://www.scotcourts.gov.uk/taking-action/court-fees/sheriff-court-fees/) (Scottish Courts and Tribunals Service)
+- [Northern Ireland probate fees order 2026](https://www.legislation.gov.uk/nisr/2026/35/schedule/2026-04-01)
+- [Probate on nidirect](https://www.nidirect.gov.uk/articles/probate)
+- [SRA transparency guidance](https://www.sra.org.uk/solicitors/guidance/transparency-in-price-and-service/)
+- Firm price pages linked in the table
