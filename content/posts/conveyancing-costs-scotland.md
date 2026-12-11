@@ -83,7 +83,7 @@ There is no scale for the legal fee. A firm may quote a fixed fee or an hourly r
 
 ## How do missives affect what you pay?
 
-Missives are the letters that form the contract. Once concluded, both sides are bound, which can be weeks before the date of entry. England and Wales usually exchange later. Agree the mortgage offer, and read the Home Report, before you conclude: withdrawing afterwards can leave you liable for the seller's losses. Offers and closing dates are in [buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/).
+Missives are the letters that form the contract. Once concluded, both sides are bound, which can be weeks before the date of entry. England and Wales usually exchange later. Agree the mortgage offer, and read the Home Report, before you conclude: withdrawing afterwards can leave you liable for the seller's losses. Offers and closing dates are in [buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/). Whether a seller can conclude missives without a solicitor is covered in [do I need a solicitor to sell my house in Scotland](/blog/do-i-need-a-solicitor-to-sell-my-house-in-scotland/).
 
 ## How should you compare conveyancing quotes in Scotland?
 
