@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sign a document | Compare Legal</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0E6B4F">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{
+  --paper:#F3F6F1; --surface:#FFFFFF; --sunk:#E6ECE4; --ink:#0F2A20; --muted:#54665C; --line:#D6DED4;
+  --accent:#0E6B4F; --accent-ink:#FFFFFF; --accent-soft:#DDEFE6; --mark:#FFC94A; --mark-ink:#0F2A20;
+  --good:#17794A; --good-soft:#DDF3E7; --warn:#8F5200; --warn-soft:#FFF1CC; --danger:#B3261E; --deep:#0B261C;
+  --shadow:0 1px 2px rgba(15,42,32,.05),0 10px 30px rgba(15,42,32,.08);
+  --f-display:"Bricolage Grotesque","Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0}
+h1{font-size:clamp(1.5rem,4.5vw,2.1rem)} h2{font-size:1.25rem} h3{font-size:1.05rem}
+p{margin:0} a{color:var(--accent)}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left))}
+.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}
+.brand b{font-family:var(--f-display);font-size:1.15rem;letter-spacing:-.03em}
+.secure{margin-left:auto;font-size:.82rem;color:var(--muted);display:flex;gap:6px;align-items:center}
+main{padding:22px 0 120px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);display:grid;gap:14px;margin-bottom:16px}
+.firm{display:flex;gap:12px;align-items:center}
+.firm img{width:46px;height:46px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.muted{color:var(--muted)} .small{font-size:.88rem}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;padding:4px 11px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+.pill.gold{background:var(--mark);color:var(--mark-ink)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:12px;align-items:flex-start}
+.steps .n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.85rem;background:var(--sunk);color:var(--muted)}
+.steps .done .n{background:var(--good);color:#fff}
+.steps .now .n{background:var(--accent);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:99px;padding:12px 22px;font-weight:700;cursor:pointer;background:var(--accent);color:var(--accent-ink);min-height:48px}
+.btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn.gold{background:var(--mark);color:var(--mark-ink)}
+.btn.link{background:none;border:0;color:var(--muted);padding:6px;min-height:0;font-weight:600;text-decoration:underline}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.in{width:100%;background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:11px 13px;min-height:48px}
+.in:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 4px var(--accent-soft)}
+textarea.in{min-height:84px;resize:vertical}
+.code{font-size:1.6rem;letter-spacing:.4em;text-align:center;font-variant-numeric:tabular-nums;max-width:240px}
+.check{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.check input{width:22px;height:22px;margin-top:1px;accent-color:var(--accent);flex:none}
+.notice{background:var(--warn-soft);color:var(--warn);border-radius:14px;padding:14px;font-size:.92rem}
+.ok{background:var(--good-soft);color:var(--good);border-radius:14px;padding:14px}
+.err{color:var(--danger);font-size:.9rem;font-weight:600}
+.doc-title{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:6px 2px 8px}
+.page{position:relative;margin:0 auto 14px;background:#fff;box-shadow:var(--shadow);border-radius:4px;overflow:hidden}
+.page canvas{display:block;width:100%;height:auto}
+.box{position:absolute;border:2px dashed var(--accent);background:rgba(255,201,74,.28);border-radius:4px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:.72rem;font-weight:700;color:var(--ink);padding:0;overflow:hidden;min-height:18px}
+.box.filled{border-style:solid;background:rgba(221,239,230,.55)}
+.box img{max-width:100%;max-height:100%}
+.box input[type=text]{width:100%;height:100%;border:0;background:transparent;font-size:12px;padding:0 3px}
+.box input[type=checkbox]{width:70%;height:70%;accent-color:var(--accent)}
+.box.auto{cursor:default;border-style:dotted;background:rgba(230,236,228,.7);color:var(--muted);font-weight:600}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom));z-index:20;box-shadow:0 -6px 20px rgba(15,42,32,.08)}
+.bar .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.scrim{position:fixed;inset:0;background:rgba(5,13,10,.6);z-index:40;display:flex;align-items:flex-end;justify-content:center}
+@media (min-width:640px){.scrim{align-items:center}}
+.sheet{background:var(--surface);width:min(600px,100%);border-radius:22px 22px 0 0;padding:22px;display:grid;gap:14px}
+@media (min-width:640px){.sheet{border-radius:22px}}
+.tabs{display:flex;gap:4px;background:var(--sunk);padding:4px;border-radius:12px}
+.tabs button{flex:1;border:0;background:none;padding:10px;border-radius:9px;font-weight:600;cursor:pointer;color:var(--muted)}
+.tabs button[aria-pressed=true]{background:var(--surface);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.1)}
+.pad{position:relative;border:1.5px solid var(--line);border-radius:12px;background:#fff;touch-action:none}
+.pad canvas{display:block;width:100%;height:170px;touch-action:none}
+.pad .line{position:absolute;left:18px;right:18px;bottom:36px;border-bottom:1.5px dashed var(--line);pointer-events:none}
+.typed{font-family:"Segoe Script","Brush Script MT","Snell Roundhand",cursive;font-size:2rem;padding:20px;border:1.5px solid var(--line);border-radius:12px;min-height:90px;background:#fff;overflow:hidden;white-space:nowrap}
+.spin{width:28px;height:28px;border:3px solid var(--sunk);border-top-color:var(--accent);border-radius:50%;animation:s 0.8s linear infinite;margin:40px auto}
+@keyframes s{to{transform:rotate(360deg)}}
+footer{color:var(--muted);font-size:.8rem;text-align:center;padding:10px 16px 30px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Compare Legal"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="17" fill="#0E6B4F"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M32 17v29"/><path d="M23 47h18"/><path d="M13 24l38-8"/></g><rect x="7" y="33" width="18" height="6" rx="3" fill="#FFC94A"/><rect x="40" y="25" width="18" height="6" rx="3" fill="#fff"/></svg><b>Compare Legal</b></a>
+  <span class="secure"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Secure signing</span>
+</div></header>
+<main class="wrap" id="app"><div class="spin" role="status" aria-label="Loading"></div></main>
+<footer>Compare Legal e-signing. Your solicitor's firm sent you this document. Every step is recorded in a tamper-evident audit trail.</footer>
+<script type="module">
+const SB_URL = 'https://dtsxrmmdnyjmplhoyinv.supabase.co';
+const SB_KEY = 'sb_publishable_gyrD_o-zaQ2XvgFLTUBgrQ_3r0MYZ3g';
+const FN = SB_URL + '/functions/v1/esign-signer';
+const PDFJS = '/vendor/pdfjs-4.10.38/';
+const app = document.getElementById('app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = (s, el = document) => el.querySelector(s);
+const token = new URLSearchParams(location.hash.slice(1)).get('t') || '';
+
+let S = null;               // the session from the server
+const values = {};          // field id -> value
+let adopted = { signature: '', initials: '' };
+
+async function call(action, extra = {}) {
+  const res = await fetch(FN, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: SB_KEY }, body: JSON.stringify({ token, action, ...extra }) });
+  const body = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(body.error || 'Something went wrong. Please try again.');
+  return body;
+}
+
+function message(title, html, tone = '') {
+  app.innerHTML = `<div class="card">${firmHead()}<h1>${title}</h1><div class="${tone}">${html}</div></div>`;
+}
+function firmHead() {
+  if (!S) return '';
+  const f = S.firm || {};
+  return `<div class="firm">${f.logo_url ? `<img src="${esc(f.logo_url)}" alt="">` : ''}<div><b>${esc(f.name)}</b><div class="muted small">${esc(S.envelope.title)}${S.envelope.matter_ref ? ` · Ref ${esc(S.envelope.matter_ref)}` : ''}</div></div></div>`;
+}
+
+async function load() {
+  if (!token) return message('This link is incomplete', '<p>Open the link from your email again. If it still doesn’t work, ask your solicitor to send it again.</p>');
+  try { S = await call('session'); }
+  catch (e) { return message('We can’t open this document', `<p>${esc(e.message)}</p>`); }
+  render();
+}
+
+function render() {
+  const e = S.envelope, me = S.me, deed = e.kind === 'hmlr_deed';
+  if (e.status === 'voided') return message('This document has been cancelled', `<p>${esc(S.firm.name)} has cancelled this signing request. You don’t need to do anything.</p>`);
+  if (e.status === 'declined') return message('This signing request is closed', '<p>Someone declined to sign, so the firm will be in touch.</p>');
+  if (me.status === 'signed') return message('You’ve signed', `<p>Thank you, ${esc(me.name)}. ${deed ? 'Once everyone has signed, your conveyancer will date the deed and keep the signed copy.' : 'The firm will send you a copy once everyone has signed.'}</p>`, 'ok');
+  if (e.status === 'completed' || e.status === 'awaiting_date') return message('Everyone has signed', '<p>There’s nothing more for you to do.</p>', 'ok');
+  if (!S.can_sign) {
+    const why = S.witness_for ? `You’re witnessing ${esc(S.witness_for)}’s signature. You can sign once they have signed, with you there in person. We’ll email you when it’s your turn.` : 'Someone else needs to sign first. We’ll email you when it’s your turn.';
+    return message('It isn’t your turn yet', `<p>${why}</p>`);
+  }
+  const needCode = S.needs_code && !S.code_verified;
+  const role = me.role === 'witness' ? 'witness' : 'signatory';
+  const steps = [
+    ...(S.needs_code ? [['Confirm it’s you', 'We’ll text a six-digit code to your mobile.', !needCode]] : []),
+    ['Read the document', deed ? 'Read the whole deed before you sign.' : 'Read it all before you sign.', false],
+    [deed ? (me.role === 'witness' ? 'Witness and sign' : 'Sign with your witness watching') : 'Sign', me.role === 'witness' ? 'Add your signature and address.' : 'Fill in the highlighted boxes.', false],
+  ];
+  const nowAt = steps.findIndex(s => !s[2]);
+  app.innerHTML = `
+  <div class="card">
+    ${firmHead()}
+    <div><span class="pill ${deed ? 'gold' : ''}">${deed ? 'Deed' : 'Document'} · signing as ${role}</span></div>
+    <h1>${esc(e.title)}</h1>
+    <p>Hello ${esc(me.name)}. ${esc(S.firm.name)} has asked you to sign this ${deed ? 'deed' : 'document'}${me.role === 'witness' && S.witness_for ? ` as the witness for ${esc(S.witness_for)}` : ''}.</p>
+    ${e.message ? `<p class="small muted" style="white-space:pre-wrap;border-left:3px solid var(--mark);padding-left:10px">${esc(e.message)}</p>` : ''}
+    ${deed ? deedNotice() : ''}
+    <ol class="steps">${steps.map((s, i) => `<li class="${s[2] ? 'done' : i === nowAt ? 'now' : ''}"><span class="n">${s[2] ? '✓' : i + 1}</span><div><b>${s[0]}</b><div class="small muted">${s[1]}</div></div></li>`).join('')}</ol>
+  </div>
+  ${needCode ? codeCard() : docsAndSign()}`;
+  if (needCode) bindCode(); else bindSign();
+}
+
+function deedNotice() {
+  if (S.me.role === 'witness') return `<div class="notice"><b>As the witness</b>, you must have been in the same room as ${esc(S.witness_for)} when they signed, watching them do it. You can’t be a party to the deed. Ideally you shouldn’t be their spouse, partner or relative.</div>`;
+  return `<div class="notice"><b>Your witness must be with you, in person, while you sign.</b> ${S.witness_name ? `Your witness is ${esc(S.witness_name)}. ` : ''}They’ll then get their own link and a text code, and sign as your witness. A video call doesn’t count.</div>`;
+}
+
+function codeCard() {
+  return `<div class="card" id="codecard">
+    <h2>Confirm it’s you</h2>
+    <p>We’ll text a code to <b>${esc(S.me.mobile_masked || 'your mobile')}</b>, the number ${esc(S.firm.name)} gave us. If that isn’t your number, don’t continue: contact the firm.</p>
+    <div id="code-step-1"><button class="btn" id="send">Text me a code</button></div>
+    <div id="code-step-2" hidden><div style="display:grid;gap:10px">
+      <label for="code" class="small"><b>Enter the six-digit code</b></label>
+      <input class="in code" id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]*">
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="verify">Continue</button><button class="btn link" id="resend">Send a new code</button></div>
+    </div></div>
+    <p class="err" id="code-err" role="alert"></p>
+  </div>`;
+}
+function bindCode() {
+  const err = $('#code-err');
+  const send = async (btn) => {
+    btn.disabled = true; err.textContent = '';
+    try { await call('send_code'); $('#code-step-1').hidden = true; $('#code-step-2').hidden = false; $('#code').focus(); }
+    catch (e) { err.textContent = e.message; }
+    btn.disabled = false;
+  };
+  $('#send').onclick = e => send(e.currentTarget);
+  $('#resend').onclick = e => send(e.currentTarget);
+  const verify = async () => {
+    const b = $('#verify'); b.disabled = true; err.textContent = '';
+    try { await call('verify_code', { code: $('#code').value.trim() }); S.code_verified = true; render(); }
+    catch (e) { err.textContent = e.message; b.disabled = false; }
+  };
+  $('#verify').onclick = verify;
+  $('#code').addEventListener('input', e => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 6); if (e.target.value.length === 6) verify(); });
+}
+
+function docsAndSign() {
+  const deed = S.envelope.kind === 'hmlr_deed', w = S.me.role === 'witness';
+  const attest = deed ? (w
+    ? `I was physically present when ${S.witness_for} signed this deed, and I watched them sign it.`
+    : `My witness${S.witness_name ? `, ${S.witness_name},` : ''} is physically with me and is watching me sign.`) : '';
+  return `
+  <div id="docs">${S.documents.map(d => `<section data-doc="${esc(d.id)}"><div class="doc-title"><h3>${esc(d.title)}</h3><span class="small muted">${d.page_count || ''} page${d.page_count === 1 ? '' : 's'}</span></div><div class="pages"><div class="spin"></div></div></section>`).join('')}</div>
+  <div class="card" id="finish">
+    <h2>${w ? 'Your details as witness' : 'Finish and sign'}</h2>
+    ${w ? `<label class="small" for="waddr"><b>Your address</b> (it’s recorded on the deed’s audit report)</label><textarea class="in" id="waddr" autocomplete="street-address" placeholder="House number, street, town, postcode"></textarea>` : ''}
+    ${deed ? `<label class="check"><input type="checkbox" id="attest"><span>${esc(attest)}</span></label>` : ''}
+    <label class="check"><input type="checkbox" id="consent"><span>I agree to sign electronically. My electronic signature has the same effect as signing by hand.</span></label>
+    <p class="err" id="sign-err" role="alert"></p>
+    <button class="btn link" id="decline" style="justify-self:start">I don’t want to sign this</button>
+  </div>
+  <div class="bar"><div class="wrap"><span class="small" id="todo"></span><button class="btn" id="submit">Sign</button></div></div>`;
+}
+
+let pdfjs = null;
+async function loadPdfJs() {
+  if (pdfjs) return pdfjs;
+  pdfjs = await import(PDFJS + 'pdf.min.mjs');
+  pdfjs.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.mjs';
+  return pdfjs;
+}
+
+async function bindSign() {
+  for (const f of S.fields) if (f.type === 'name' && !values[f.id]) values[f.id] = S.me.name;
+  $('#submit').onclick = submit;
+  $('#decline').onclick = decline;
+  updateTodo();
+  const lib = await loadPdfJs();
+  for (const d of S.documents) {
+    const host = $(`[data-doc="${CSS.escape(d.id)}"] .pages`);
+    if (!d.url) { host.innerHTML = '<p class="err">This document couldn’t be loaded. Refresh the page.</p>'; continue; }
+    try {
+      const pdf = await lib.getDocument({ url: d.url }).promise;
+      host.innerHTML = '';
+      for (let n = 1; n <= pdf.numPages; n++) {
+        const page = await pdf.getPage(n);
+        const [x0, y0, x1, y1] = page.view; const pw = x1 - x0, ph = y1 - y0;
+        const width = Math.min(host.clientWidth || 800, 860);
+        const vp = page.getViewport({ scale: (width / pw) * (window.devicePixelRatio || 1) });
+        const wrap = document.createElement('div'); wrap.className = 'page'; wrap.style.maxWidth = width + 'px';
+        wrap.setAttribute('aria-label', `Page ${n} of ${pdf.numPages}`);
+        const c = document.createElement('canvas'); c.width = vp.width; c.height = vp.height; wrap.append(c); host.append(wrap);
+        await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+        for (const f of S.fields.filter(f => f.document_id === d.id && f.page === n)) wrap.append(boxEl(f, x0, y0, pw, ph));
+      }
+    } catch (e) { host.innerHTML = '<p class="err">This document couldn’t be shown. Refresh the page to try again.</p>'; }
+  }
+}
+
+function boxEl(f, x0, y0, pw, ph) {
+  const b = document.createElement(f.type === 'text' || f.type === 'name' || f.type === 'checkbox' ? 'div' : 'button');
+  b.className = 'box'; b.dataset.field = f.id;
+  Object.assign(b.style, { left: ((f.x - x0) / pw * 100) + '%', top: ((ph - (f.y - y0) - f.h) / ph * 100) + '%', width: (f.w / pw * 100) + '%', height: (f.h / ph * 100) + '%' });
+  if (f.type === 'date_signed') { b.classList.add('auto'); b.textContent = 'Date: added when you sign'; b.disabled = true; b.type = 'button'; return b; }
+  if (f.type === 'signature' || f.type === 'initials') {
+    b.type = 'button'; b.setAttribute('aria-label', f.type === 'signature' ? 'Add your signature' : 'Add your initials');
+    b.onclick = () => adopt(f.type);
+  } else if (f.type === 'checkbox') {
+    const i = document.createElement('input'); i.type = 'checkbox'; i.checked = values[f.id] === 'true'; i.setAttribute('aria-label', f.label || 'Tick box');
+    i.onchange = () => { values[f.id] = i.checked ? 'true' : ''; paint(); }; b.append(i);
+  } else {
+    const i = document.createElement('input'); i.type = 'text'; i.value = values[f.id] || ''; i.placeholder = f.label || (f.type === 'name' ? 'Your full name' : 'Type here'); i.setAttribute('aria-label', f.label || 'Text');
+    i.oninput = () => { values[f.id] = i.value; paint(); }; b.append(i);
+  }
+  setTimeout(paint, 0);
+  return b;
+}
+
+function paint() {
+  for (const el of document.querySelectorAll('.box[data-field]')) {
+    const f = S.fields.find(x => x.id === el.dataset.field); if (!f || f.type === 'date_signed') continue;
+    const v = values[f.id];
+    el.classList.toggle('filled', !!v);
+    if (f.type === 'signature' || f.type === 'initials') {
+      el.innerHTML = v ? (v.startsWith('data:image') ? `<img src="${v}" alt="Your ${f.type}">` : `<span style="font-family:cursive;font-size:14px">${esc(v)}</span>`) : (f.type === 'signature' ? 'Sign here' : 'Initials');
+    }
+  }
+  updateTodo();
+}
+function missing() {
+  return S.fields.filter(f => f.required && f.type !== 'date_signed' && !(f.type === 'checkbox' ? values[f.id] === 'true' : String(values[f.id] || '').trim()));
+}
+function updateTodo() {
+  const n = missing().length, t = $('#todo');
+  if (t) t.textContent = n ? `${n} box${n === 1 ? '' : 'es'} left to fill` : 'All boxes filled';
+}
+
+function adopt(type) {
+  const label = type === 'signature' ? 'signature' : 'initials';
+  const def = type === 'initials' ? S.me.name.split(/\s+/).map(w => w[0] || '').join('').toUpperCase() : S.me.name;
+  const scrim = document.createElement('div'); scrim.className = 'scrim';
+  scrim.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="Add your ${label}">
+    <h2>Add your ${label}</h2>
+    <div class="tabs"><button aria-pressed="true" data-m="draw">Draw</button><button aria-pressed="false" data-m="type">Type</button></div>
+    <div data-pane="draw"><div class="pad"><canvas width="1100" height="340"></canvas><div class="line"></div></div><div class="small muted" style="margin-top:6px">Draw with your finger or mouse. <button class="btn link" data-clear>Clear</button></div></div>
+    <div data-pane="type" hidden><input class="in" data-typed value="${esc(def)}" aria-label="Type your ${label}"><div class="typed" data-preview>${esc(def)}</div></div>
+    <p class="small muted">By selecting Adopt, you agree this is your electronic ${label}.</p>
+    <div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn ghost" data-cancel>Cancel</button><button class="btn" data-ok>Adopt</button></div>
+  </div>`;
+  document.body.append(scrim);
+  let mode = 'draw', dirty = false;
+  const cv = $('canvas', scrim), ctx = cv.getContext('2d');
+  ctx.lineWidth = 5; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#0F2A20';
+  const pos = e => { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * cv.width / r.width, y: (e.clientY - r.top) * cv.height / r.height }; };
+  let drawing = false;
+  cv.onpointerdown = e => { drawing = true; dirty = true; cv.setPointerCapture(e.pointerId); const p = pos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); };
+  cv.onpointermove = e => { if (!drawing) return; const p = pos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); };
+  cv.onpointerup = cv.onpointercancel = () => { drawing = false; };
+  $('[data-clear]', scrim).onclick = () => { ctx.clearRect(0, 0, cv.width, cv.height); dirty = false; };
+  scrim.querySelectorAll('[data-m]').forEach(b => b.onclick = () => {
+    mode = b.dataset.m; scrim.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    $('[data-pane=draw]', scrim).hidden = mode !== 'draw'; $('[data-pane=type]', scrim).hidden = mode !== 'type';
+  });
+  $('[data-typed]', scrim).oninput = e => { $('[data-preview]', scrim).textContent = e.target.value; };
+  const close = () => scrim.remove();
+  $('[data-cancel]', scrim).onclick = close;
+  $('[data-ok]', scrim).onclick = () => {
+    let v = '';
+    if (mode === 'draw') { if (!dirty) return; v = cropped(cv); }
+    else v = $('[data-typed]', scrim).value.trim();
+    if (!v) return;
+    adopted[type] = v;
+    for (const f of S.fields) if (f.type === type) values[f.id] = v;
+    close(); paint();
+  };
+}
+function cropped(cv) {
+  const ctx = cv.getContext('2d'), { width: w, height: h } = cv, d = ctx.getImageData(0, 0, w, h).data;
+  let x0 = w, y0 = h, x1 = 0, y1 = 0;
+  for (let y = 0; y < h; y += 2) for (let x = 0; x < w; x += 2) if (d[(y * w + x) * 4 + 3] > 0) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  if (x1 <= x0) return cv.toDataURL('image/png');
+  const pad = 8, out = document.createElement('canvas');
+  out.width = Math.min(w, x1 - x0 + pad * 2); out.height = Math.min(h, y1 - y0 + pad * 2);
+  out.getContext('2d').drawImage(cv, Math.max(0, x0 - pad), Math.max(0, y0 - pad), out.width, out.height, 0, 0, out.width, out.height);
+  return out.toDataURL('image/png');
+}
+
+async function submit() {
+  const err = $('#sign-err'); err.textContent = '';
+  const miss = missing();
+  if (miss.length) { err.textContent = 'Fill in every highlighted box first.'; document.querySelector(`[data-field="${CSS.escape(miss[0].id)}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+  const deed = S.envelope.kind === 'hmlr_deed', w = S.me.role === 'witness';
+  const addr = w ? $('#waddr').value.trim() : '';
+  if (w && addr.length < 8) { err.textContent = 'Add your full address.'; $('#waddr').focus(); return; }
+  if (deed && !$('#attest').checked) { err.textContent = w ? 'Confirm you were there when they signed.' : 'Confirm your witness is with you.'; return; }
+  if (!$('#consent').checked) { err.textContent = 'Tick the box to agree to sign electronically.'; return; }
+  const btn = $('#submit'); btn.disabled = true; btn.textContent = 'Signing…';
+  try {
+    await call('sign', { values, witness_address: addr || undefined, attestation: deed ? $('#attest').nextElementSibling.textContent : undefined });
+    S.me.status = 'signed'; render(); window.scrollTo(0, 0);
+  } catch (e) {
+    err.textContent = e.message; btn.disabled = false; btn.textContent = 'Sign';
+    if (/code/i.test(e.message)) { S.code_verified = false; setTimeout(render, 1500); }
+  }
+}
+
+async function decline() {
+  const scrim = document.createElement('div'); scrim.className = 'scrim';
+  scrim.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="Decline to sign"><h2>Decline to sign?</h2><p>${esc(S.firm.name)} will be told, and this request will close. If something’s wrong, it’s usually better to contact them first.</p><textarea class="in" data-r placeholder="Tell the firm why (optional)"></textarea><div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn ghost" data-c>Go back</button><button class="btn" data-d style="background:var(--danger)">Decline</button></div></div>`;
+  document.body.append(scrim);
+  $('[data-c]', scrim).onclick = () => scrim.remove();
+  $('[data-d]', scrim).onclick = async () => {
+    try { await call('decline', { reason: $('[data-r]', scrim).value }); scrim.remove(); message('You’ve declined to sign', `<p>We’ve let ${esc(S.firm.name)} know.</p>`); }
+    catch (e) { scrim.remove(); $('#sign-err').textContent = e.message; }
+  };
+}
+
+load();
+</script>
+</body>
+</html>
