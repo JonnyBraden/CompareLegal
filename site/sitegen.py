@@ -1122,7 +1122,7 @@ def build_meta(posts, pages):
     urls += [(u, d, '0.6') for u, ok, d in pages if ok]
     body = ''.join(f'<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>' for u, d, pr in urls)
     (PUBLIC / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
-    (PUBLIC / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /vendor/\n\nSitemap: {BASE}/sitemap.xml\n')
+    (PUBLIC / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /vendor/\nDisallow: /sign/\n\nSitemap: {BASE}/sitemap.xml\n')
     (PUBLIC / 'favicon.svg').write_text(LOGO.replace('width="34" height="34" ', 'xmlns="http://www.w3.org/2000/svg" '))
     assets = PUBLIC / 'assets'
     assets.mkdir(exist_ok=True)
@@ -1168,6 +1168,11 @@ def audit_public(posts):
     for path in html_files:
         text = path.read_text()
         rel = str(path.relative_to(PUBLIC))
+        if rel.startswith('sign/'):
+            # The e-signing page is for people with a link, not for search engines (noindex).
+            if _banned(text):
+                bad.append(f'{rel}: contains a disallowed name')
+            continue
         if _banned(text):
             bad.append(f'{rel}: contains a disallowed name')
         titles = re.findall(r'<title>(.*?)</title>', text, re.S)
