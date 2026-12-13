@@ -52,4 +52,4 @@ Price comparison for UK high-street legal services (conveyancing, wills & attorn
   `insert into public.admins (user_id) select id from auth.users where email = '<your sign-in email>';`
 - Deploy `premium-tools` with JWT verification on: `supabase functions deploy premium-tools`.
 - Tests: `node --experimental-strip-types --test tests/premium-tools.test.ts`, and on a scratch Postgres
-  `psql -v ON_ERROR_STOP=1 -f tests/sql/00_stub.sql -f supabase/migrations/20261215000000_premium_admin.sql -f tests/sql/premium_admin.test.sql`.
+  `psql -v ON_ERROR_STOP=1 -f tests/sql/premium_stub.sql -f supabase/migrations/20261215000000_premium_admin.sql -f tests/sql/premium_admin.test.sql`.

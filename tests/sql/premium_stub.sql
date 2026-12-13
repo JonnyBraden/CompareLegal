@@ -1,6 +1,6 @@
 -- Minimal stand-ins for what Supabase provides, so migrations can be tested on
 -- plain Postgres:
---   psql -v ON_ERROR_STOP=1 -f tests/sql/00_stub.sql -f supabase/migrations/20261215000000_premium_admin.sql -f tests/sql/premium_admin.test.sql
+--   psql -v ON_ERROR_STOP=1 -f tests/sql/premium_stub.sql -f supabase/migrations/20261215000000_premium_admin.sql -f tests/sql/premium_admin.test.sql
 do $$ begin
   if not exists (select 1 from pg_roles where rolname = 'anon') then create role anon; end if;
   if not exists (select 1 from pg_roles where rolname = 'authenticated') then create role authenticated; end if;
