@@ -44,8 +44,8 @@ export async function requireEsignFirm(req: Request, svc: Svc): Promise<FirmGate
   const { data: firm } = await svc.from("firms").select("id, name, email, phone, logo_url, reg_no, sample")
     .eq("owner", u.user.id).maybeSingle();
   if (!firm || firm.sample) return { ok: false, status: 403, error: "No firm is linked to this account." };
-  const { data: tools } = await svc.from("firm_tools").select("esign").eq("firm_id", firm.id).maybeSingle();
-  if (!tools?.esign) return { ok: false, status: 403, error: "E-signing isn't switched on for your firm yet." };
+  const { data: tools } = await svc.from("firm_tools").select("premium").eq("firm_id", firm.id).maybeSingle();
+  if (!tools?.premium) return { ok: false, status: 403, error: "E-signing isn't switched on for your firm yet." };
   return { ok: true, uid: u.user.id, email: u.user.email ?? "", firm };
 }
 

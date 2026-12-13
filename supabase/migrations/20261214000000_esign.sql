@@ -8,8 +8,8 @@
 --   * once everyone has signed, a conveyancer at the firm dates the deed inside
 --     the platform. Only then is it sealed and the audit report produced.
 --
--- E-signing is a Premium tool, switched on per firm in firm_tools (which firms
--- cannot write). Every table is written only by the esign-* edge functions
+-- E-signing is a Premium tool, switched on per firm by firm_tools.premium (the
+-- one Premium flag for every premium tool; firms cannot write it). Every table is written only by the esign-* edge functions
 -- (service role). Firms read their own envelopes through those functions.
 -- Safe to run more than once.
 
@@ -19,7 +19,7 @@ create extension if not exists pgcrypto;
 -- Kept off the firms row because firm owners can update that row themselves.
 create table if not exists public.firm_tools (
   firm_id text primary key references public.firms(id) on delete cascade,
-  esign boolean not null default false,
+  premium boolean not null default false,
   updated_at timestamptz not null default now()
 );
 alter table public.firm_tools enable row level security;

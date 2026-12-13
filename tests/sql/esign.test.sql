@@ -3,7 +3,7 @@
 set search_path = public, extensions;
 insert into auth.users values ('00000000-0000-0000-0000-0000000000a1', 'firm@example.com');
 insert into firms (id, owner, name) values ('acme-law', '00000000-0000-0000-0000-0000000000a1', 'Acme Law');
-insert into firm_tools (firm_id, esign) values ('acme-law', true);
+insert into firm_tools (firm_id, premium) values ('acme-law', true);
 
 -- A deed: seller (signer) + witness, and the conveyancer's date box.
 insert into esign_envelopes (id, firm_id, created_by, kind, title, status)
@@ -104,7 +104,7 @@ end $$;
 -- Firms can't switch e-signing on for themselves, or call the functions.
 set role authenticated;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
-select pg_temp.expect_error($$update firm_tools set esign = true$$, 'permission denied');
+select pg_temp.expect_error($$update firm_tools set premium = true$$, 'permission denied');
 select pg_temp.expect_error($$select esign_date_deed('10000000-0000-0000-0000-000000000001', 'x', 'y', 'z')$$, 'permission denied');
 select pg_temp.expect_error($$select * from esign_envelopes$$, 'permission denied');
 reset role;

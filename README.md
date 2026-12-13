@@ -52,10 +52,10 @@ Firms send PDFs for signature from the portal's **E-signing** tab. Signers open 
 - Standard envelopes (letters, forms, contracts) can also ask for texted codes. Wills, LPAs, Scottish and Northern Irish deeds are out of scope.
 
 Pieces:
-- `supabase/migrations/20261214000000_esign.sql`: `firm_tools` (the Premium switch: `esign`), `esign_*` tables (RLS on, service role only), the private `esign` storage bucket (firms may upload only to `<uid>/uploads/`), and the `esign_append_audit`, `esign_submit_signature`, `esign_date_deed` functions.
+- `supabase/migrations/20261214000000_esign.sql`: `firm_tools` (the Premium switch: `premium`, shared by every premium tool), `esign_*` tables (RLS on, service role only), the private `esign` storage bucket (firms may upload only to `<uid>/uploads/`), and the `esign_append_audit`, `esign_submit_signature`, `esign_date_deed` functions.
 - Edge functions: `esign-create` and `esign-firm` (JWT on), `esign-signer` (deploy with `--no-verify-jwt`; the emailed token is the authorisation). Shared code in `supabase/functions/_shared/esign/`.
 - `public/sign/index.html`: the signer page. `public/vendor/pdfjs-4.10.38/`: PDF.js, self-hosted.
-- Switch a firm on: `insert into firm_tools (firm_id, esign) values ('<firm id>', true) on conflict (firm_id) do update set esign = true;`
+- Switch a firm on: `insert into firm_tools (firm_id, premium) values ('<firm id>', true) on conflict (firm_id) do update set premium = true;`
 - Function secrets: `ESIGN_SECRET` (32+ random characters; encrypts seal keys and links, so don't change it once used), `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and `TWILIO_FROM` (a number or an alphanumeric sender such as `CompareLgl`) or `TWILIO_MESSAGING_SERVICE_SID`. Also uses `RESEND_API_KEY` and `MAIL_FROM`, and optional `APP_URL` (default `https://comparelegal.com`). Without Twilio, deeds can't be sent; standard envelopes without codes still work.
 - Tests: `deno test --allow-env --allow-read supabase/functions/_shared/esign/` and
   `psql -v ON_ERROR_STOP=1 -f tests/sql/00_stub.sql -f supabase/migrations/20261214000000_esign.sql -f tests/sql/esign.test.sql` on an empty Postgres.
