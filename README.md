@@ -44,6 +44,16 @@ Price comparison for UK high-street legal services (conveyancing, wills & attorn
 - Function secrets: `RESEND_API_KEY`, `MAIL_FROM`. Deploy with JWT verification off. Without the secrets, the function does nothing and enquiries still appear in the portal.
 - Tests: `node --experimental-strip-types --test tests/notify-enquiry.test.ts`
 
+## Premium and the admin dashboard
+- One switch per firm, `firm_tools.premium`, unlocks every Premium tool: Matter Pack, Client Intake, Stage Tracker and e-signing. Firms can read their own flag but can't write it. A future Stripe webhook can set it with the service role.
+- The locks are in Supabase, not the page: the Matter Pack and Stage Tracker run in the `premium-tools` edge function, which refuses firms without Premium; Client Intake files go to the private `client-docs` bucket, whose storage policies need Premium; e-signing's functions check the same flag.
+- Admin page: `/#admin`. It only appears for accounts in `public.admins`. Its data comes from `admin_firms()` and the Premium switch calls `admin_set_premium()`; both refuse anyone who isn't an admin. Every change is logged in `premium_log`.
+- `supabase/migrations/20261215000000_premium_admin.sql` adds all of this. Then make yourself an admin in the SQL editor:
+  `insert into public.admins (user_id) select id from auth.users where email = '<your sign-in email>';`
+- Deploy `premium-tools` with JWT verification on: `supabase functions deploy premium-tools`.
+- Tests: `node --experimental-strip-types --test tests/premium-tools.test.ts`, and on a scratch Postgres
+  `psql -v ON_ERROR_STOP=1 -f tests/sql/premium_stub.sql -f supabase/migrations/20261215000000_premium_admin.sql -f tests/sql/premium_admin.test.sql`.
+
 ## E-signing (Premium)
 Firms send PDFs for signature from the portal's **E-signing** tab. Signers open `/sign/#t=<token>` (no account). Ported from Scriptum's signing engine (hash-chained audit trail, sealed PDF, certificate) and extended for HM Land Registry practice guide 82, so firms can e-sign deeds in England and Wales:
 - **Deed envelopes** (`kind = 'hmlr_deed'`): one deed; the firm confirms every party has a conveyancer and enters each signatory's and witness's email and mobile; each signatory needs a witness (except a company signing by two authorised signatories, or an assent of unregistered land); witnesses must have their own email and phone.
