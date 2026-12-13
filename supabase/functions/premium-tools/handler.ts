@@ -1,6 +1,6 @@
 // Premium tools for firms: every request must come from a signed-in firm whose
 // firm_tools.premium flag is on. Free firms only get { premium: false } back.
-import { buildPack } from './pack.ts';
+import { buildPack, type PackInput } from './pack.ts';
 import { classify } from './tracker.ts';
 
 export const cors = {
@@ -41,7 +41,7 @@ export async function handle(req: Request, deps: Deps): Promise<Response> {
 
   switch (body.action) {
     case 'pack':
-      return json({ text: buildPack((body.input ?? {}) as Record<string, unknown>, gate.firm.name) });
+      return json({ text: buildPack((body.input ?? {}) as PackInput, gate.firm.name) });
     case 'classify':
       return json(classify(body.text, body.stage));
     default:
