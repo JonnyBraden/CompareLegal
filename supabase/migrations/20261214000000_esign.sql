@@ -168,6 +168,12 @@ alter table public.esign_recipients enable row level security;
 alter table public.esign_fields enable row level security;
 alter table public.esign_audit_events enable row level security;
 alter table public.esign_seal_keys enable row level security;
+-- And no table rights for browser roles at all (Supabase grants them on new
+-- public tables by default), so a direct read fails rather than returning
+-- nothing. firm_tools stays readable (owners see their own row) but not writable.
+revoke all on public.esign_envelopes, public.esign_documents, public.esign_recipients,
+  public.esign_fields, public.esign_audit_events, public.esign_seal_keys from anon, authenticated;
+revoke insert, update, delete, truncate on public.firm_tools from anon, authenticated;
 
 -- STORAGE ----------------------------------------------------------------------
 -- Private bucket. A firm uploads the PDF to be signed into its own folder

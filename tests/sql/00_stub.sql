@@ -5,6 +5,8 @@ do $$ begin
   if not exists (select 1 from pg_roles where rolname = 'authenticated') then create role authenticated; end if;
   if not exists (select 1 from pg_roles where rolname = 'service_role') then create role service_role; end if;
 end $$;
+-- Like Supabase: browser roles get table rights on new public tables by default.
+alter default privileges in schema public grant all on tables to anon, authenticated;
 create schema if not exists extensions;
 create extension if not exists pgcrypto with schema extensions;
 create schema if not exists auth;
