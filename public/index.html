@@ -27,7 +27,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <script src="/vendor/supabase-2.119.0.js"></script>
 <script src="/consent.js" defer></script>
-<script src="/assets/menu.js?v=20261210" defer></script>
+<script src="/assets/menu.js?v=20261213" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://comparelegal.com/#organization", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "logo": {"@type": "ImageObject", "url": "https://comparelegal.com/logo.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://comparelegal.com/#website", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "inLanguage": "en-GB", "publisher": {"@id": "https://comparelegal.com/#organization"}}]}</script>
 <title>Compare Legal: compare solicitors' fees across the UK</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -322,6 +322,23 @@ tr.tot td{font-weight:700;background:var(--sunk)}
 .status{display:inline-flex;gap:6px;align-items:center;font-size:.8rem;font-weight:600;padding:3px 10px;border-radius:99px}
 .status.live{background:var(--good-soft);color:var(--good)}
 .status.draft{background:var(--warn-soft);color:var(--warn)}
+.status.prem{background:var(--mark);color:var(--mark-ink)}
+.status.off{background:var(--sunk);color:var(--muted)}
+.locked{display:grid;gap:12px;justify-items:start;background:var(--sunk);border-radius:16px;padding:24px}
+/* admin */
+.adm-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+.adm-stats div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.adm-stats b{display:block;font-family:var(--f-display);font-size:1.7rem;line-height:1.1}
+.adm-stats span{font-size:.82rem;color:var(--muted)}
+.adm-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.adm-bar .in{max-width:280px}
+.adm td small{display:block;color:var(--muted);font-size:.78rem;word-break:break-all}
+.switch{position:relative;display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:.85rem;font-weight:600;min-height:44px}
+.switch input{appearance:none;-webkit-appearance:none;width:42px;height:24px;border-radius:99px;background:var(--line);position:relative;cursor:pointer;margin:0;transition:background .15s}
+.switch input::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+.switch input:checked{background:var(--accent)}
+.switch input:checked::after{transform:translateX(18px)}
+.switch input:disabled{opacity:.45;cursor:default}
 .tabs{display:flex;gap:4px;margin-top:20px;overflow-x:auto}
 .tabs button{border:0;background:none;padding:12px 16px;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
 .tabs button:hover{color:var(--ink)}
@@ -398,7 +415,7 @@ html,body{max-width:100%;overflow-x:clip}
 </head>
 <body>
 
-<script>window.CL_GUIDES=[{"t": "How much does a separation agreement cost in the UK?", "u": "/blog/separation-agreement-cost/", "d": "There is no court fee for a separation agreement in England and Wales. Scotland charges £20 to register a minute of agreement, and a solicitor's fee is extra.", "c": "Divorce & family law"}, {"t": "How long does conveyancing take in Scotland?", "u": "/blog/how-long-does-conveyancing-take-scotland/", "d": "How long conveyancing takes in Scotland, from noting interest and missives to the agreed date of entry, and the things that can slow a purchase or sale.", "c": "Conveyancing"}, {"t": "Conveyancing solicitors in Belfast: costs and how to compare", "u": "/blog/conveyancing-solicitors-belfast/", "d": "Compare conveyancing solicitors in Belfast on the total quote, including VAT, Land Registry fees, property searches and Stamp Duty Land Tax on a purchase.", "c": "Conveyancing"}, {"t": "Online conveyancing vs a local solicitor: which is better value?", "u": "/blog/online-conveyancing-vs-local-solicitor/", "d": "Online conveyancing is often cheaper on the headline fee for a simple purchase. A local solicitor can be better value on a harder one. Compare the full total.", "c": "Conveyancing"}, {"t": "How much do solicitors charge for winding up an estate in Scotland?", "u": "/blog/executry-solicitor-fees-scotland/", "d": "Solicitors' fees for winding up an estate in Scotland: hourly, fixed or a percentage, plus VAT, the court fee and outlays, and how to challenge the account.", "c": "Probate & estates"}, {"t": "How much does a change of name deed cost in the UK?", "u": "/blog/change-of-name-deed-cost/", "d": "An enrolled deed poll costs £53.05 in England and Wales. Scotland records a change of name for £40. Northern Ireland charges £35 to record one and £81 to apply.", "c": "Divorce & family law"}];</script>
+<script>window.CL_GUIDES=[{"t": "Do I need a solicitor to sell my house in Scotland?", "u": "/blog/do-i-need-a-solicitor-to-sell-my-house-in-scotland/", "d": "Yes. In Scotland a seller in practice needs a solicitor to conclude missives and deliver a valid disposition. What that work covers, and the other costs.", "c": "Conveyancing"}, {"t": "How much does a separation agreement cost in the UK?", "u": "/blog/separation-agreement-cost/", "d": "There is no court fee for a separation agreement in England and Wales. Scotland charges £20 to register a minute of agreement, and a solicitor's fee is extra.", "c": "Divorce & family law"}, {"t": "How long does conveyancing take in Scotland?", "u": "/blog/how-long-does-conveyancing-take-scotland/", "d": "How long conveyancing takes in Scotland, from noting interest and missives to the agreed date of entry, and the things that can slow a purchase or sale.", "c": "Conveyancing"}, {"t": "Conveyancing solicitors in Belfast: costs and how to compare", "u": "/blog/conveyancing-solicitors-belfast/", "d": "Compare conveyancing solicitors in Belfast on the total quote, including VAT, Land Registry fees, property searches and Stamp Duty Land Tax on a purchase.", "c": "Conveyancing"}, {"t": "Online conveyancing vs a local solicitor: which is better value?", "u": "/blog/online-conveyancing-vs-local-solicitor/", "d": "Online conveyancing is often cheaper on the headline fee for a simple purchase. A local solicitor can be better value on a harder one. Compare the full total.", "c": "Conveyancing"}, {"t": "How much do solicitors charge for winding up an estate in Scotland?", "u": "/blog/executry-solicitor-fees-scotland/", "d": "Solicitors' fees for winding up an estate in Scotland: hourly, fixed or a percentage, plus VAT, the court fee and outlays, and how to challenge the account.", "c": "Probate & estates"}];</script>
 
 <div class="proto" role="note"><div class="wrap">
   <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.5v4.2M8 10.8v.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -417,6 +434,7 @@ html,body{max-width:100%;overflow-x:clip}
     <a href="/blog/" class="navlink">Guides</a>
     <a href="/tools/" class="navlink">Calculators</a>
     <button data-go="firms" id="nav-firm">For law firms</button>
+    <button data-go="admin" id="nav-admin" hidden>Admin</button>
   </nav>
 </div></header>
 
@@ -433,7 +451,7 @@ html,body{max-width:100%;overflow-x:clip}
 <h2>Three legal systems, one search</h2>
 <p>England and Wales: solicitors regulated by the SRA, property registered at HM Land Registry, and Land Transaction Tax for buyers in Wales. Scotland: solicitors regulated by the Law Society of Scotland, confirmation instead of probate, and LBTT for buyers. Northern Ireland: solicitors regulated by the Law Society of Northern Ireland, Stamp Duty Land Tax at England's rates, and enduring powers of attorney.</p>
 <h2>Guides to legal fees</h2>
-<ul><li><a href="/blog/separation-agreement-cost/">How much does a separation agreement cost in the UK?</a></li><li><a href="/blog/how-long-does-conveyancing-take-scotland/">How long does conveyancing take in Scotland?</a></li><li><a href="/blog/conveyancing-solicitors-belfast/">Conveyancing solicitors in Belfast: costs and how to compare</a></li><li><a href="/blog/online-conveyancing-vs-local-solicitor/">Online conveyancing vs a local solicitor: which is better value?</a></li><li><a href="/blog/executry-solicitor-fees-scotland/">How much do solicitors charge for winding up an estate in Scotland?</a></li><li><a href="/blog/change-of-name-deed-cost/">How much does a change of name deed cost in the UK?</a></li><li><a href="/blog/conveyancing-costs-scotland/">How much does conveyancing cost in Scotland?</a></li><li><a href="/blog/probate-fixed-fee-vs-percentage/">Fixed fee probate: what it costs and what it covers</a></li><li><a href="/blog/will-cost-uk/">How much does a will cost in the UK?</a></li><li><a href="/blog/consent-order-cost/">How much does a financial consent order cost?</a></li></ul>
+<ul><li><a href="/blog/do-i-need-a-solicitor-to-sell-my-house-in-scotland/">Do I need a solicitor to sell my house in Scotland?</a></li><li><a href="/blog/separation-agreement-cost/">How much does a separation agreement cost in the UK?</a></li><li><a href="/blog/how-long-does-conveyancing-take-scotland/">How long does conveyancing take in Scotland?</a></li><li><a href="/blog/conveyancing-solicitors-belfast/">Conveyancing solicitors in Belfast: costs and how to compare</a></li><li><a href="/blog/online-conveyancing-vs-local-solicitor/">Online conveyancing vs a local solicitor: which is better value?</a></li><li><a href="/blog/executry-solicitor-fees-scotland/">How much do solicitors charge for winding up an estate in Scotland?</a></li><li><a href="/blog/change-of-name-deed-cost/">How much does a change of name deed cost in the UK?</a></li><li><a href="/blog/conveyancing-costs-scotland/">How much does conveyancing cost in Scotland?</a></li><li><a href="/blog/probate-fixed-fee-vs-percentage/">Fixed fee probate: what it costs and what it covers</a></li><li><a href="/blog/will-cost-uk/">How much does a will cost in the UK?</a></li></ul>
 <h2>Stamp duty and conveyancing cost calculators</h2>
 <ul><li><a href="/tools/stamp-duty-calculator-england/">Stamp Duty calculator for England</a></li><li><a href="/tools/stamp-duty-calculator-scotland/">LBTT calculator for Scotland</a></li><li><a href="/tools/stamp-duty-calculator-wales/">Land Transaction Tax calculator for Wales</a></li><li><a href="/tools/stamp-duty-calculator-northern-ireland/">Stamp Duty calculator for Northern Ireland</a></li><li><a href="/tools/conveyancing-cost-calculator/">Conveyancing cost calculator</a></li><li><a href="/tools/land-registry-fee-calculator/">Land Registry fee calculator</a></li></ul>
 <p><a href="/blog/">All guides</a> · <a href="/tools/">All calculators</a> · <a href="/solicitors/">Find a solicitor by city</a> · <a href="/about/">About Compare Legal and how prices are compared</a></p>
@@ -525,7 +543,18 @@ async function setSession(s){
   if (!s){ SESS = null; ENQ = null; return; }
   let f = FIRMS.find(x=>x.owner===s.user.id);
   if (!f){ await loadFirms(); f = FIRMS.find(x=>x.owner===s.user.id); }
-  SESS = {email:s.user.email, uid:s.user.id, firmId:f?.id||null};
+  SESS = {email:s.user.email, uid:s.user.id, firmId:f?.id||null, admin:false, premium:false};
+  await loadEntitlements();
+}
+/* Premium and admin status come from the server. The UI only uses them to choose what to show:
+   the real locks are in Supabase (RLS, the admin_* functions and the premium-tools edge function). */
+async function loadEntitlements(){
+  const s = SESS; if (!s) return;
+  const [adm, tools] = await Promise.all([
+    sb.rpc('is_admin').then(r=>r, ()=>({data:false})),
+    s.firmId ? sb.from('firm_tools').select('premium').eq('firm_id',s.firmId).maybeSingle().then(r=>r, ()=>({data:null})) : {data:null}
+  ]);
+  s.admin = adm?.data === true; s.premium = tools?.data?.premium === true;
 }
 const incOf = (f,sid) => f.services?.[sid]?.inc || (f.sample ? svcById(sid)?.inc : '') || '';
 const timeOf = (f,sid) => f.services?.[sid]?.time || (f.sample ? TIMES[sid] : '') || '';
@@ -587,7 +616,7 @@ const ICON_TICK = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="
 const state = Object.assign({area:'conveyancing',svc:'purchase',nation:'England',price:325000,city:'',fixedOnly:false,sort:'total',compare:[]}, store.get('search',{}), {compare:[]});
 if (!cityIn(state.nation,state.city)) state.city=''; if (state.sort==='nearest' && !state.city) state.sort='total';
 const saveSearch = () => { const {compare,...rest}=state; store.set('search',rest); };
-const VIEWS = {home:renderHome,how:renderHome,results:renderResults,firms:renderAuth,portal:renderPortal};
+const VIEWS = {home:renderHome,how:renderHome,results:renderResults,firms:renderAuth,portal:renderPortal,admin:renderAdmin};
 function readHash(){
   const [v,q] = (location.hash||'#home').slice(1).split('?');
   if (q && !/access_token|type=/.test(q)){
@@ -606,6 +635,7 @@ let currentView = readHash();
 function go(view, opts={}){
   if (view==='portal' && !session()) view='firms';
   if (view==='firms' && session()) view='portal';
+  if (view==='admin' && !session()?.admin) view = session() ? 'portal' : 'firms';
   currentView = view;
   try{ const h = '#'+view; if (location.hash!==h) history.pushState(null,'',h); }catch(e){}
   route(opts);
@@ -614,9 +644,11 @@ function route(opts={}){
   let v = currentView; if(!VIEWS[v]) v='home';
   if (v==='portal' && !session()) v='firms';
   if (v==='firms' && session()) v='portal';
+  if (v==='admin' && !session()?.admin){ v = session() ? 'portal' : 'firms'; currentView = v; try{ history.replaceState(null,'','#'+v); }catch(e){} }
   $$('.nav button').forEach(b=>b.toggleAttribute('aria-current',false));
   const nb = $(`.nav [data-go="${v==='portal'?'firms':v}"]`); if(nb) nb.setAttribute('aria-current','page');
   $('#nav-firm').textContent = session() ? 'Firm portal' : 'For law firms';
+  $('#nav-admin').hidden = !session()?.admin;
   VIEWS[v](opts);
   if (v==='how') requestAnimationFrame(()=>$('#how')?.scrollIntoView());
   else if (!opts.keepScroll) window.scrollTo(0,0);
@@ -1036,7 +1068,7 @@ function checklist(f){
   ];
 }
 const isLive = f => checklist(f).filter(([l])=>l!=='Logo uploaded').every(([,ok])=>ok);
-async function signOut(){ await sb.auth.signOut(); SESS=null; ENQ=null; tab='details'; try{ await loadFirms(); }catch(e){} toast('Signed out'); go('firms'); }
+async function signOut(){ await sb.auth.signOut(); SESS=null; ENQ=null; ADMIN=null; tab='details'; try{ await loadFirms(); }catch(e){} toast('Signed out'); go('firms'); }
 async function loadEnquiries(){
   const id = session()?.firmId; if(!id) return;
   const {data,error} = await sb.from('enquiries').select('*').eq('firm_id',id).order('created_at',{ascending:false}).limit(500);
@@ -1053,7 +1085,7 @@ function renderPortal(){
   app.innerHTML = `
   <div class="dash-head"><div class="wrap">
     <div class="dash-id">${logo(f0,56)}<div style="min-width:0;flex:1"><h1 style="font-size:1.7rem">${esc(f0.name)}</h1>
-      <p class="muted" style="font-size:.9rem">${esc(sess.email)} · <span class="status ${live?'live':'draft'}">${live?'Live on Compare Legal':'Draft: not yet visible to clients'}</span></p></div>
+      <p class="muted" style="font-size:.9rem">${esc(sess.email)} · <span class="status ${live?'live':'draft'}">${live?'Live on Compare Legal':'Draft: not yet visible to clients'}</span> <span class="status ${sess.premium?'prem':'off'}">${sess.premium?'Premium':'Free plan'}</span></p></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost sm" id="view-live">View listing</button><button class="btn ghost sm" id="signout">Sign out</button></div></div>
     <div class="tabs" role="tablist">${[['details','Firm details'],['prices','Prices'],['enquiries',`Enquiries${enq.length?` (${enq.length})`:''}`],['pack','Matter Pack'],['intake','Client Intake'],['tracker','Stage Tracker']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
   </div></div>
@@ -1088,6 +1120,7 @@ function drawPane(){
   const p = $('#pane');
   if (tab==='details') p.innerHTML = detailsPane();
   else if (tab==='prices') p.innerHTML = pricesPane();
+  else if (PREMIUM_TABS[tab] && !session()?.premium) p.innerHTML = lockedPane(PREMIUM_TABS[tab]);
   else if (tab==='pack') p.innerHTML = packPane();
   else if (tab==='intake') p.innerHTML = intakePane();
   else if (tab==='tracker') p.innerHTML = trackerPane();
@@ -1336,93 +1369,36 @@ function trackerPane(){
     <div id="email-log" class="muted" style="margin-top:12px;font-size:.9rem"></div>
   </div>`;
 }
+/* The tools' logic runs in the premium-tools edge function, which refuses firms without Premium. */
+const PREMIUM_TABS = {pack:'One-Click Matter Pack', intake:'Smart Client Intake', tracker:'Stage Tracker'};
+function lockedPane(name){
+  return `<div class="pane"><div class="locked">
+    <span class="status prem">Premium</span>
+    <h3>${esc(name)} is a Premium tool</h3>
+    <p class="muted">It isn't switched on for your firm yet. Premium tools are being switched on for firms one at a time.</p>
+  </div></div>`;
+}
+async function premiumCall(action, payload){
+  const {data,error} = await sb.functions.invoke('premium-tools',{body:{action,...payload}});
+  if (error){
+    let body = null;
+    try{ body = await error.context?.json(); }catch(_){}
+    if (body?.premium===false && SESS){ SESS.premium=false; renderPortal(); }
+    throw new Error(body?.error || 'Something went wrong. Please try again.');
+  }
+  return data;
+}
 function bindTools(){
   const packf = $('#packf');
-  if (packf) packf.onsubmit = e => {
+  if (packf) packf.onsubmit = async e => {
     e.preventDefault();
-    const name = $('#mp-name').value || 'Client';
-    const pAddr = $('#mp-paddress').value || 'TBC';
-    const sAddr = $('#mp-saddress').value || '—';
-    const purchase = $('#mp-purchase').checked;
-    const sale = $('#mp-sale').checked;
-    const ftb = $('#mp-ftb').checked;
-    const value = $('#mp-value').value || 'TBC';
-    const jur = $('#mp-jur').value;
-    const firm = draft.name || 'the firm';
-    const matterType = [purchase && 'purchase', sale && 'sale'].filter(Boolean).join(' and ') || 'matter';
-
-    const pack = `═══════════════════════════════════════
-MATTER PACK – ${matterType.toUpperCase()}
-Generated for ${firm}
-═══════════════════════════════════════
-
-CLIENT: ${name}
-JURISDICTION: ${jur}
-ESTIMATED VALUE: £${value}
-${purchase ? 'PURCHASE ADDRESS:\n' + pAddr + '\n' : ''}${sale ? 'SALE ADDRESS:\n' + sAddr + '\n' : ''}${ftb ? 'FIRST-TIME BUYER: Yes\n' : ''}
-
-───────────────────────────────────────
-1. CLIENT CARE LETTER
-───────────────────────────────────────
-Dear ${name},
-
-Thank you for instructing ${firm} in connection with your ${matterType}.
-
-We confirm that our fixed fee for this matter is as published on Compare Legal. This fee is exclusive of VAT (currently 20%) and of disbursements (searches, Land Registry fees, stamp duty / LBTT / LTT, etc.).
-
-We will:
-• Keep you informed of progress at each key stage
-• Respond promptly to your queries
-• Act in your best interests at all times
-
-Please complete the client intake form (including identity and source-of-funds documents) so we can open the file and begin work.
-
-Yours sincerely,
-${firm}
-Premium listed on Compare Legal
-
-───────────────────────────────────────
-2. TERMS OF ENGAGEMENT (SUMMARY)
-───────────────────────────────────────
-• Our full terms of business are available on request and will be sent with this pack.
-• We will not begin chargeable work until we have received your signed client care letter and completed AML/KYC checks.
-• Any additional work outside the fixed fee will be agreed in writing before it is undertaken.
-• You may terminate our instructions at any time; we may do so if you fail to provide required information or funds.
-
-───────────────────────────────────────
-3. QUOTE CONFIRMATION
-───────────────────────────────────────
-Legal fee (as listed on Compare Legal): £[enter from your prices]
-VAT at 20%: £[calculated]
-Disbursements (estimated): £[searches + registry + tax]
-───────────────────────────────────────
-TOTAL ESTIMATED: £[sum]
-
-This is an estimate. The final figure will be confirmed once all disbursements are known.
-
-───────────────────────────────────────
-4. INITIAL CHECKLIST
-───────────────────────────────────────
-☐ Client care letter sent and acknowledged
-☐ Identity documents received and verified
-☐ Source of funds confirmed
-☐ Searches ordered (if conveyancing)
-☐ Matter opened on case management system
-☐ Client progress tracker shared
-
-───────────────────────────────────────
-5. NEXT STEPS
-───────────────────────────────────────
-1. Client completes the online intake form and uploads documents.
-2. We run / complete AML/KYC checks.
-3. We open the matter and begin the process.
-4. You will receive updates via the stage tracker and by email.
-
-This pack was generated by the Compare Legal Premium Tools.
-`;
-
-    $('#pack-out').textContent = pack;
-    toast('Full matter pack generated');
+    const btn = $('button[type="submit"]',packf); btn.disabled = true;
+    const input = {name:$('#mp-name').value, purchaseAddress:$('#mp-paddress').value, saleAddress:$('#mp-saddress').value,
+      purchase:$('#mp-purchase').checked, sale:$('#mp-sale').checked, firstTimeBuyer:$('#mp-ftb').checked,
+      value:$('#mp-value').value, jurisdiction:$('#mp-jur').value};
+    try{ const {text} = await premiumCall('pack',{input}); $('#pack-out').textContent = text; toast('Full matter pack generated'); }
+    catch(ex){ toast(errMsg(ex)); }
+    finally{ if (btn.isConnected) btn.disabled = false; }
   };
 
   const intakef = $('#intakef');
@@ -1431,14 +1407,14 @@ This pack was generated by the Compare Legal Premium Tools.
     const name = $('#in-name').value;
     const email = $('#in-email').value;
     const notes = $('#in-notes').value;
-    // Document upload to Supabase storage (bucket 'client-docs' – create in dashboard if needed)
-    const firmId = session()?.firmId || 'unknown';
+    // Private bucket 'client-docs': storage policies only let a Premium firm write to its own <user id>/ folder.
+    const uid = session()?.uid; if (!uid) return;
     const uploads = [];
     for (const [id, label] of [['in-id','ID'],['in-poa','Proof of address'],['in-sof','Source of funds']]) {
       const input = $(`#${id}`);
       if (input && input.files.length) {
         for (const file of input.files) {
-          const path = `${firmId}/${Date.now()}-${file.name}`;
+          const path = `${uid}/${Date.now()}-${file.name.replace(/[^\w.-]+/g,'_')}`;
           const {error} = await sb.storage.from('client-docs').upload(path, file);
           uploads.push(error ? `${label}: failed (${error.message})` : `${label}: uploaded to ${path}`);
         }
@@ -1449,7 +1425,6 @@ This pack was generated by the Compare Legal Premium Tools.
   };
 
   let stageIdx = 0;
-  const stages = ['instruction','searches','enquiries','report','exchange','completion'];
   const updateStages = () => {
     $$('#tracker-stages .stage').forEach((el,i)=>{
       el.style.background = i < stageIdx ? 'var(--good-soft)' : i === stageIdx ? 'var(--accent-soft)' : 'var(--sunk)';
@@ -1457,20 +1432,87 @@ This pack was generated by the Compare Legal Premium Tools.
     });
   };
   const processBtn = $('#process-email');
-  if (processBtn) processBtn.onclick = () => {
-    const body = ($('#email-paste').value || '').toLowerCase();
-    let msg = 'No matching stage keyword found.';
-    if (body.includes('search') && stageIdx < 1) { stageIdx = 1; msg = 'Searches detected – stage advanced.'; }
-    else if ((body.includes('enquir') || body.includes('reply')) && stageIdx < 2) { stageIdx = 2; msg = 'Enquiries detected – stage advanced.'; }
-    else if (body.includes('report') && stageIdx < 3) { stageIdx = 3; msg = 'Report on Title detected – stage advanced.'; }
-    else if (body.includes('exchange') && stageIdx < 4) { stageIdx = 4; msg = 'Exchange detected – stage advanced.'; }
-    else if (body.includes('completion') && stageIdx < 5) { stageIdx = 5; msg = 'Completion detected – stage advanced.'; }
-    updateStages();
-    $('#email-log').textContent = msg;
-    toast(msg);
+  if (processBtn) processBtn.onclick = async () => {
+    processBtn.disabled = true;
+    try{
+      const r = await premiumCall('classify',{text:$('#email-paste').value||'', stage:stageIdx});
+      stageIdx = r.stage; updateStages(); $('#email-log').textContent = r.message; toast(r.message);
+    }catch(ex){ toast(errMsg(ex)); }
+    finally{ if (processBtn.isConnected) processBtn.disabled = false; }
   };
   updateStages();
 }
+
+/* ---------- admin dashboard ----------
+   Admins only. The data comes from admin_firms() and changes go through admin_set_premium();
+   both check the admins table in the database, so hiding this page is not the lock. */
+let ADMIN = null, admQ = '', admFilter = 'all', admSamples = false;
+const fmtDate = d => d ? new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}) : '';
+async function loadAdmin(){
+  const {data,error} = await sb.rpc('admin_firms');
+  if (error) throw error;
+  ADMIN = data;
+}
+function renderAdmin(){
+  app.innerHTML = `<div class="dash-head"><div class="wrap"><div class="dash-id"><div style="min-width:0;flex:1"><h1 style="font-size:1.7rem">Admin</h1>
+    <p class="muted" style="font-size:.9rem">Every firm account, where it is, its enquiries and its plan. Only admins can open this page.</p></div>
+    <button class="btn ghost sm" id="adm-refresh">Refresh</button></div><div style="height:22px"></div></div></div>
+    <div class="wrap" style="padding-block:24px 72px" id="adm-body"><p class="muted">Loading firms…</p></div>`;
+  $('#adm-refresh').onclick = () => { ADMIN = null; renderAdmin(); };
+  if (ADMIN) return drawAdmin();
+  loadAdmin().then(drawAdmin, e => { const b=$('#adm-body'); if(b) b.innerHTML = `<div class="empty"><h3>Couldn't load the admin data</h3><p class="muted">${esc(errMsg(e))}</p></div>`; });
+}
+function admRows(){
+  const q = admQ.trim().toLowerCase();
+  return (ADMIN||[]).filter(f => (admSamples || !f.sample)
+    && (admFilter==='all' || (admFilter==='premium' && f.premium) || (admFilter==='free' && !f.premium) || (admFilter==='hidden' && !f.listed))
+    && (!q || [f.name,f.id,f.town,f.postcode,f.nation,f.jurisdiction,f.account_email].some(v=>String(v||'').toLowerCase().includes(q))));
+}
+function drawAdmin(){
+  const body = $('#adm-body'); if (!body || !ADMIN) return;
+  const real = ADMIN.filter(f=>!f.sample);
+  const sum = k => real.reduce((a,f)=>a+Number(f[k]||0),0);
+  body.innerHTML = `<div class="adm-stats">
+      <div><b class="num">${real.length}</b><span>Firm accounts</span></div>
+      <div><b class="num">${real.filter(f=>f.listed).length}</b><span>Listed now</span></div>
+      <div><b class="num">${real.filter(f=>f.premium).length}</b><span>Premium</span></div>
+      <div><b class="num">${sum('enquiries')}</b><span>Enquiries, all time</span></div>
+      <div><b class="num">${sum('enquiries_30d')}</b><span>Enquiries, last 30 days</span></div>
+    </div>
+    <div class="adm-bar">
+      <input class="in" id="adm-q" type="search" placeholder="Search name, town, postcode, email" value="${esc(admQ)}" aria-label="Search firms">
+      <select class="in" id="adm-f" style="max-width:180px" aria-label="Filter">${[['all','All firms'],['premium','Premium'],['free','Free'],['hidden','Not listed']].map(([v,l])=>`<option value="${v}" ${v===admFilter?'selected':''}>${l}</option>`).join('')}</select>
+      <label class="check" style="align-items:center"><input type="checkbox" id="adm-s" ${admSamples?'checked':''}> Show sample firms</label>
+    </div>
+    <div class="tbl-wrap adm"><table><thead><tr><th>Firm</th><th>Location</th><th>Listing</th><th class="r">Enquiries</th><th>Premium</th></tr></thead>
+      <tbody id="adm-rows"></tbody></table></div>`;
+  const drawRows = () => {
+    const rows = admRows();
+    $('#adm-rows').innerHTML = rows.length ? rows.map(f=>`<tr>
+      <td><b>${esc(f.name)}</b><small>${esc(f.account_email||'No account')}</small><small class="mono">${esc(f.id)} · joined ${fmtDate(f.created_at)}</small></td>
+      <td>${esc([f.town,f.postcode].filter(Boolean).join(', ')||'Not set')}<small>${esc(f.nation)} · ${esc(f.jurisdiction)}</small></td>
+      <td>${f.sample?'<span class="status off">Sample</span>':`<span class="status ${f.listed?'live':'draft'}">${f.listed?'Listed':'Not listed'}</span>`}</td>
+      <td class="r num"><b>${Number(f.enquiries)}</b><small>${Number(f.enquiries_30d)} in 30 days</small>${f.last_enquiry?`<small>Last ${fmtDate(f.last_enquiry)}</small>`:''}</td>
+      <td><label class="switch"><input type="checkbox" data-prem="${esc(f.id)}" ${f.premium?'checked':''} ${f.sample?'disabled':''} aria-label="Premium for ${esc(f.name)}"><span>${f.premium?'On':'Off'}</span></label>${f.premium_changed_at?`<small>Changed ${fmtDate(f.premium_changed_at)}</small>`:''}</td>
+    </tr>`).join('') : `<tr><td colspan="5" class="muted">No firms match.</td></tr>`;
+  };
+  drawRows();
+  $('#adm-q').oninput = e => { admQ = e.target.value; drawRows(); };
+  $('#adm-f').onchange = e => { admFilter = e.target.value; drawRows(); };
+  $('#adm-s').onchange = e => { admSamples = e.target.checked; drawRows(); };
+  $('#adm-rows').onchange = async e => {
+    const cb = e.target.closest('[data-prem]'); if (!cb) return;
+    const f = ADMIN.find(x=>x.id===cb.dataset.prem), on = cb.checked;
+    cb.disabled = true;
+    const {error} = await sb.rpc('admin_set_premium',{p_firm_id:f.id, p_premium:on});
+    if (error){ cb.checked = !on; cb.disabled = false; return toast(errMsg(error)); }
+    f.premium = on; f.premium_changed_at = new Date().toISOString();
+    if (SESS && SESS.firmId===f.id) SESS.premium = on;
+    toast(`Premium ${on?'switched on':'switched off'} for ${f.name}`);
+    drawAdmin();
+  };
+}
+
 // Call bindTools from bindPane if present
 const origBindPane = bindPane;
 bindPane = function(){ origBindPane(); bindTools(); };
