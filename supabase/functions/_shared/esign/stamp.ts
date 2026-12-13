@@ -3,8 +3,11 @@
 // pdf-lib coordinates are PDF user space
 // (origin bottom-left); a field's (x, y) is its bottom-left corner.
 
-import { PDFDocument, StandardFonts, rgb } from "npm:pdf-lib@1.17.1";
+import { PDFDocument, StandardFonts, rgb, type PDFFont } from "npm:pdf-lib@1.17.1";
+import fontkit from "npm:@pdf-lib/fontkit@1.1.1";
 import { saveSealedPdf, sha256Hex, type SealIdentity, type SealOptions } from "./seal.ts";
+import { signatureFontBytes } from "./signature-font.ts";
+import { layoutSignatureImage, layoutSignatureText, SIGNATURE_INK } from "./signature-layout.ts";
 
 export type StampField = {
   type: "signature" | "initials" | "date_signed" | "name" | "text" | "checkbox" | "deed_date";
@@ -81,25 +84,69 @@ function winAnsiSafe(s: string): string {
     .replace(/[^\x09\x0A\x0D\x20-\x7E\u00A0-\u00FF\u20AC]/g, "?");
 }
 
+/** Can the signature font draw every character of `text`? */
+let fontCoverage: ((cp: number) => boolean) | null = null;
+async function signatureFontCovers(text: string): Promise<boolean> {
+  if (!fontCoverage) {
+    const fk = fontkit.create(await signatureFontBytes());
+    fontCoverage = (cp: number) => fk.hasGlyphForCodePoint(cp);
+  }
+  for (const ch of text) {
+    const cp = ch.codePointAt(0)!;
+    if (cp === 0x20) continue;
+    if (!fontCoverage(cp)) return false;
+  }
+  return true;
+}
+
 /** Draw every filled field onto the document (shared by seal + progress). */
 async function applyStamps(doc: PDFDocument, fields: StampField[]): Promise<void> {
   const helv = await doc.embedFont(StandardFonts.Helvetica);
   const oblique = await doc.embedFont(StandardFonts.HelveticaOblique);
   const pages = doc.getPages();
+  // The typed-signature font, embedded only when a typed signature needs it.
+  let script: PDFFont | null = null;
+  const scriptFont = async () => {
+    if (!script) {
+      doc.registerFontkit(fontkit);
+      script = await doc.embedFont(await signatureFontBytes(), { subset: true });
+    }
+    return script;
+  };
 
   for (const f of fields) {
     const page = pages[f.page - 1];
     if (!page || f.value == null || f.value === "") continue;
+    const isSig = f.type === "signature" || f.type === "initials";
 
-    if ((f.type === "signature" || f.type === "initials") && f.value.startsWith("data:image/png")) {
+    if (isSig && f.value.startsWith("data:image/png")) {
       try {
         const png = await doc.embedPng(f.value);
-        // Preserve aspect ratio and anchor to the bottom-left of the field so a
-        // drawn signature sits on the line instead of being stretched to the box.
-        const scale = Math.min(f.w / png.width, f.h / png.height);
-        page.drawImage(png, { x: f.x, y: f.y, width: png.width * scale, height: png.height * scale });
+        // Keep its shape, left-aligned and centred top to bottom: the same as
+        // the signer saw it in the box (shared rules in signature-layout.ts).
+        const at = layoutSignatureImage(f.w, f.h, png.width, png.height);
+        page.drawImage(png, { x: f.x + at.x, y: f.y + at.y, width: at.width, height: at.height });
         continue;
       } catch { /* fall through to text */ }
+    }
+
+    if (isSig) {
+      // Typed: the same font, size and position the signing page showed.
+      const text = f.value.replace(/\s+/g, " ").trim();
+      const ink = rgb(SIGNATURE_INK.r, SIGNATURE_INK.g, SIGNATURE_INK.b);
+      let font: PDFFont | null = null;
+      let drawText = text;
+      try {
+        if (await signatureFontCovers(text)) font = await scriptFont();
+      } catch { /* font unavailable: fall back below */ }
+      if (!font) {
+        // A character the signature font lacks: plain italic, laid out the same way.
+        font = oblique;
+        drawText = winAnsiSafe(text);
+      }
+      const at = layoutSignatureText(f.w, f.h, font.widthOfTextAtSize(drawText, 1));
+      page.drawText(drawText, { x: f.x + at.x, y: f.y + at.baseline, size: at.size, font, color: ink });
+      continue;
     }
 
     if (f.type === "checkbox") {
@@ -109,8 +156,7 @@ async function applyStamps(doc: PDFDocument, fields: StampField[]): Promise<void
       continue;
     }
 
-    const isSig = f.type === "signature" || f.type === "initials";
-    const font = isSig ? oblique : helv;
+    const font = helv;
     const ink = rgb(0.06, 0.09, 0.16);
     const text = winAnsiSafe(f.value);
 
@@ -135,7 +181,7 @@ async function applyStamps(doc: PDFDocument, fields: StampField[]): Promise<void
     // the width so long names never overflow.
     let size = f.type === "text" && f.font_size
       ? Math.max(6, Math.min(Number(f.font_size), 24, f.h))
-      : Math.max(8, Math.min(f.h * 0.8, isSig ? 18 : 12));
+      : Math.max(8, Math.min(f.h * 0.8, 12));
     while (size > 6 && font.widthOfTextAtSize(text, size) > f.w) size -= 0.5;
     page.drawText(text, { x: f.x + 1, y: f.y + Math.max(1, (f.h - size) / 2), size, font, color: ink });
   }
