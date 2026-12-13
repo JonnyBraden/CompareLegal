@@ -27,7 +27,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <script src="/vendor/supabase-2.119.0.js"></script>
 <script src="/consent.js" defer></script>
-<script src="/assets/menu.js?v=20261210" defer></script>
+<script src="/assets/menu.js?v=20261213" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://comparelegal.com/#organization", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "logo": {"@type": "ImageObject", "url": "https://comparelegal.com/logo.png", "width": 512, "height": 512}}, {"@type": "WebSite", "@id": "https://comparelegal.com/#website", "name": "Compare Legal", "url": "https://comparelegal.com/", "description": "Compare Legal is an independent price comparison for solicitors' fees in England, Wales, Scotland and Northern Ireland.", "inLanguage": "en-GB", "publisher": {"@id": "https://comparelegal.com/#organization"}}]}</script>
 <title>Compare Legal: compare solicitors' fees across the UK</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -394,11 +394,51 @@ html,body{max-width:100%;overflow-x:clip}
   footer nav{gap:0 22px}
   .tbl-wrap{-webkit-overflow-scrolling:touch}
 }
+/* e-signing (portal) */
+.chip.prem{background:var(--mark);color:var(--mark-ink)}
+.status.es-date{background:var(--mark);color:var(--mark-ink)}
+.status.es-off{background:var(--sunk);color:var(--muted)}
+.status.es-live{background:var(--good-soft);color:var(--good)}
+.status.es-draft{background:var(--warn-soft);color:var(--warn)}
+.es-row-r .status,.modal .status{flex:none;align-self:center;white-space:nowrap;height:auto;line-height:1.4}
+.err{color:var(--danger);font-size:.9rem;font-weight:600}
+.es-rows{display:grid;gap:8px}
+.es-row{display:flex;justify-content:space-between;gap:12px;align-items:center;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;width:100%}
+.es-row:hover{border-color:var(--accent)}
+.es-row>div:first-child{display:grid;gap:2px}.es-row>div:first-child span{font-size:.85rem}
+.es-row-r{display:flex;gap:10px;align-items:center;font-size:.85rem;flex:none}
+.es-kind{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:620px){.es-kind{grid-template-columns:1fr}}
+.es-opt{display:grid;gap:4px;border:1.5px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;font-size:.88rem}
+.es-opt span{color:var(--muted)} .es-opt input{position:absolute;opacity:0}
+.es-opt.on{border-color:var(--accent);background:var(--accent-soft)}
+.es-card{border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:14px;display:grid;gap:10px}
+.es-witness{border-left:4px solid var(--accent);padding-left:12px;display:grid;gap:8px}
+.es-3{display:grid;grid-template-columns:1.1fr 1.3fr 1fr;gap:10px}
+@media (max-width:760px){.es-3{grid-template-columns:1fr}}
+.es-tools{display:grid;gap:10px;position:sticky;top:70px;z-index:3;background:var(--surface);padding:8px 0}
+.es-who,.es-what{display:flex;flex-wrap:wrap;gap:6px}
+.es-who button,.es-what button{border:1.5px solid var(--line);background:var(--surface);border-radius:99px;padding:6px 12px;font-size:.84rem;font-weight:600;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.es-who i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.es-who button[aria-pressed=true]{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+.es-what button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.es-page{position:relative;margin:0 auto 14px;box-shadow:var(--shadow);background:#fff;cursor:crosshair;border-radius:4px;overflow:hidden}
+.es-page canvas{display:block;width:100%;height:auto}
+.es-pno{position:absolute;right:8px;bottom:6px;font-size:.72rem;color:var(--muted);background:rgba(255,255,255,.85);padding:1px 6px;border-radius:6px}
+.es-box{position:absolute;border:2px solid var(--c);background:color-mix(in srgb,var(--c) 16%,transparent);border-radius:4px;cursor:move;display:flex;align-items:center;font-size:10px;font-weight:700;color:var(--c);overflow:visible;touch-action:none;min-height:12px}
+.es-box span{padding:0 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.es-box button{position:absolute;right:-9px;top:-9px;width:18px;height:18px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:12px;line-height:1;cursor:pointer;padding:0}
+.es-people{display:grid;gap:8px}
+.es-person{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:12px;padding:12px}
+.es-rstat{display:grid;justify-items:end;gap:4px;flex:none}
+.es-files{display:flex;flex-wrap:wrap;gap:8px}
+.es-date{background:var(--warn-soft);border-radius:16px;padding:18px;display:grid;gap:12px}
+.es-audit{margin:10px 0 0;padding-left:20px;font-size:.84rem;display:grid;gap:4px;max-height:260px;overflow:auto}
 </style>
 </head>
 <body>
 
-<script>window.CL_GUIDES=[{"t": "How much does a separation agreement cost in the UK?", "u": "/blog/separation-agreement-cost/", "d": "There is no court fee for a separation agreement in England and Wales. Scotland charges £20 to register a minute of agreement, and a solicitor's fee is extra.", "c": "Divorce & family law"}, {"t": "How long does conveyancing take in Scotland?", "u": "/blog/how-long-does-conveyancing-take-scotland/", "d": "How long conveyancing takes in Scotland, from noting interest and missives to the agreed date of entry, and the things that can slow a purchase or sale.", "c": "Conveyancing"}, {"t": "Conveyancing solicitors in Belfast: costs and how to compare", "u": "/blog/conveyancing-solicitors-belfast/", "d": "Compare conveyancing solicitors in Belfast on the total quote, including VAT, Land Registry fees, property searches and Stamp Duty Land Tax on a purchase.", "c": "Conveyancing"}, {"t": "Online conveyancing vs a local solicitor: which is better value?", "u": "/blog/online-conveyancing-vs-local-solicitor/", "d": "Online conveyancing is often cheaper on the headline fee for a simple purchase. A local solicitor can be better value on a harder one. Compare the full total.", "c": "Conveyancing"}, {"t": "How much do solicitors charge for winding up an estate in Scotland?", "u": "/blog/executry-solicitor-fees-scotland/", "d": "Solicitors' fees for winding up an estate in Scotland: hourly, fixed or a percentage, plus VAT, the court fee and outlays, and how to challenge the account.", "c": "Probate & estates"}, {"t": "How much does a change of name deed cost in the UK?", "u": "/blog/change-of-name-deed-cost/", "d": "An enrolled deed poll costs £53.05 in England and Wales. Scotland records a change of name for £40. Northern Ireland charges £35 to record one and £81 to apply.", "c": "Divorce & family law"}];</script>
+<script>window.CL_GUIDES=[{"t": "Do I need a solicitor to sell my house in Scotland?", "u": "/blog/do-i-need-a-solicitor-to-sell-my-house-in-scotland/", "d": "Yes. In Scotland a seller in practice needs a solicitor to conclude missives and deliver a valid disposition. What that work covers, and the other costs.", "c": "Conveyancing"}, {"t": "How much does a separation agreement cost in the UK?", "u": "/blog/separation-agreement-cost/", "d": "There is no court fee for a separation agreement in England and Wales. Scotland charges £20 to register a minute of agreement, and a solicitor's fee is extra.", "c": "Divorce & family law"}, {"t": "How long does conveyancing take in Scotland?", "u": "/blog/how-long-does-conveyancing-take-scotland/", "d": "How long conveyancing takes in Scotland, from noting interest and missives to the agreed date of entry, and the things that can slow a purchase or sale.", "c": "Conveyancing"}, {"t": "Conveyancing solicitors in Belfast: costs and how to compare", "u": "/blog/conveyancing-solicitors-belfast/", "d": "Compare conveyancing solicitors in Belfast on the total quote, including VAT, Land Registry fees, property searches and Stamp Duty Land Tax on a purchase.", "c": "Conveyancing"}, {"t": "Online conveyancing vs a local solicitor: which is better value?", "u": "/blog/online-conveyancing-vs-local-solicitor/", "d": "Online conveyancing is often cheaper on the headline fee for a simple purchase. A local solicitor can be better value on a harder one. Compare the full total.", "c": "Conveyancing"}, {"t": "How much do solicitors charge for winding up an estate in Scotland?", "u": "/blog/executry-solicitor-fees-scotland/", "d": "Solicitors' fees for winding up an estate in Scotland: hourly, fixed or a percentage, plus VAT, the court fee and outlays, and how to challenge the account.", "c": "Probate & estates"}];</script>
 
 <div class="proto" role="note"><div class="wrap">
   <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.5v4.2M8 10.8v.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -433,7 +473,7 @@ html,body{max-width:100%;overflow-x:clip}
 <h2>Three legal systems, one search</h2>
 <p>England and Wales: solicitors regulated by the SRA, property registered at HM Land Registry, and Land Transaction Tax for buyers in Wales. Scotland: solicitors regulated by the Law Society of Scotland, confirmation instead of probate, and LBTT for buyers. Northern Ireland: solicitors regulated by the Law Society of Northern Ireland, Stamp Duty Land Tax at England's rates, and enduring powers of attorney.</p>
 <h2>Guides to legal fees</h2>
-<ul><li><a href="/blog/separation-agreement-cost/">How much does a separation agreement cost in the UK?</a></li><li><a href="/blog/how-long-does-conveyancing-take-scotland/">How long does conveyancing take in Scotland?</a></li><li><a href="/blog/conveyancing-solicitors-belfast/">Conveyancing solicitors in Belfast: costs and how to compare</a></li><li><a href="/blog/online-conveyancing-vs-local-solicitor/">Online conveyancing vs a local solicitor: which is better value?</a></li><li><a href="/blog/executry-solicitor-fees-scotland/">How much do solicitors charge for winding up an estate in Scotland?</a></li><li><a href="/blog/change-of-name-deed-cost/">How much does a change of name deed cost in the UK?</a></li><li><a href="/blog/conveyancing-costs-scotland/">How much does conveyancing cost in Scotland?</a></li><li><a href="/blog/probate-fixed-fee-vs-percentage/">Fixed fee probate: what it costs and what it covers</a></li><li><a href="/blog/will-cost-uk/">How much does a will cost in the UK?</a></li><li><a href="/blog/consent-order-cost/">How much does a financial consent order cost?</a></li></ul>
+<ul><li><a href="/blog/do-i-need-a-solicitor-to-sell-my-house-in-scotland/">Do I need a solicitor to sell my house in Scotland?</a></li><li><a href="/blog/separation-agreement-cost/">How much does a separation agreement cost in the UK?</a></li><li><a href="/blog/how-long-does-conveyancing-take-scotland/">How long does conveyancing take in Scotland?</a></li><li><a href="/blog/conveyancing-solicitors-belfast/">Conveyancing solicitors in Belfast: costs and how to compare</a></li><li><a href="/blog/online-conveyancing-vs-local-solicitor/">Online conveyancing vs a local solicitor: which is better value?</a></li><li><a href="/blog/executry-solicitor-fees-scotland/">How much do solicitors charge for winding up an estate in Scotland?</a></li><li><a href="/blog/change-of-name-deed-cost/">How much does a change of name deed cost in the UK?</a></li><li><a href="/blog/conveyancing-costs-scotland/">How much does conveyancing cost in Scotland?</a></li><li><a href="/blog/probate-fixed-fee-vs-percentage/">Fixed fee probate: what it costs and what it covers</a></li><li><a href="/blog/will-cost-uk/">How much does a will cost in the UK?</a></li></ul>
 <h2>Stamp duty and conveyancing cost calculators</h2>
 <ul><li><a href="/tools/stamp-duty-calculator-england/">Stamp Duty calculator for England</a></li><li><a href="/tools/stamp-duty-calculator-scotland/">LBTT calculator for Scotland</a></li><li><a href="/tools/stamp-duty-calculator-wales/">Land Transaction Tax calculator for Wales</a></li><li><a href="/tools/stamp-duty-calculator-northern-ireland/">Stamp Duty calculator for Northern Ireland</a></li><li><a href="/tools/conveyancing-cost-calculator/">Conveyancing cost calculator</a></li><li><a href="/tools/land-registry-fee-calculator/">Land Registry fee calculator</a></li></ul>
 <p><a href="/blog/">All guides</a> · <a href="/tools/">All calculators</a> · <a href="/solicitors/">Find a solicitor by city</a> · <a href="/about/">About Compare Legal and how prices are compared</a></p>
@@ -1055,7 +1095,7 @@ function renderPortal(){
     <div class="dash-id">${logo(f0,56)}<div style="min-width:0;flex:1"><h1 style="font-size:1.7rem">${esc(f0.name)}</h1>
       <p class="muted" style="font-size:.9rem">${esc(sess.email)} · <span class="status ${live?'live':'draft'}">${live?'Live on Compare Legal':'Draft: not yet visible to clients'}</span></p></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost sm" id="view-live">View listing</button><button class="btn ghost sm" id="signout">Sign out</button></div></div>
-    <div class="tabs" role="tablist">${[['details','Firm details'],['prices','Prices'],['enquiries',`Enquiries${enq.length?` (${enq.length})`:''}`],['pack','Matter Pack'],['intake','Client Intake'],['tracker','Stage Tracker']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
+    <div class="tabs" role="tablist">${[['details','Firm details'],['prices','Prices'],['enquiries',`Enquiries${enq.length?` (${enq.length})`:''}`],['esign','E-signing'],['pack','Matter Pack'],['intake','Client Intake'],['tracker','Stage Tracker']].map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}</button>`).join('')}</div>
   </div></div>
   <div class="wrap dash-body"><div id="pane" style="min-width:0"></div>
     <aside class="side">
@@ -1091,6 +1131,7 @@ function drawPane(){
   else if (tab==='pack') p.innerHTML = packPane();
   else if (tab==='intake') p.innerHTML = intakePane();
   else if (tab==='tracker') p.innerHTML = trackerPane();
+  else if (tab==='esign'){ p.innerHTML = esignPane(); bindPane(); esignInit(); return; }
   else p.innerHTML = enquiriesPane();
   bindPane();
 }
@@ -1474,6 +1515,246 @@ This pack was generated by the Compare Legal Premium Tools.
 // Call bindTools from bindPane if present
 const origBindPane = bindPane;
 bindPane = function(){ origBindPane(); bindTools(); };
+
+/* ---------- E-signing (Premium): send documents and deeds for signature ---------- */
+// Server: supabase/functions/esign-create, esign-firm, esign-signer. Signers use /sign/.
+// Deeds follow HM Land Registry practice guide 82: texted codes for signatory and
+// witness, witness after signatory, and the conveyancer dates the deed here.
+const ES = {view:'list', status:null, list:null, detail:null, form:null, pdf:null, busy:false};
+const ES_PDFJS = '/vendor/pdfjs-4.10.38/';
+const ES_STATUS = {draft:['Draft','draft'], sent:['Out for signature','draft'], partially_signed:['Partly signed','draft'], awaiting_date:['Ready to date','date'], completed:['Completed','live'], declined:['Declined','off'], voided:['Cancelled','off']};
+const ES_COLORS = ['#0E6B4F','#B45309','#1D4ED8','#9D174D','#4D7C0F','#6D28D9','#0E7490','#B91C1C'];
+const ES_TYPES = {signature:'Signature', initials:'Initials', name:'Full name', date_signed:'Date signed', text:'Text', checkbox:'Tick box', deed_date:'Deed date (you)'};
+const ES_SIZE = {signature:[170,40], initials:[60,30], name:[170,20], date_signed:[110,18], text:[170,20], checkbox:[16,16], deed_date:[130,18]};
+const esStatus = s => { const [l,c] = ES_STATUS[s]||[s,'draft']; return `<span class="status es-${c}">${esc(l)}</span>`; };
+const esDate = iso => iso ? new Date(iso).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}) : '';
+async function esCall(fn, body){
+  const {data,error} = await sb.functions.invoke(fn,{body});
+  if (error){ let m = error.message; try{ const j = await error.context.json(); m = j.error || m; }catch(e){} throw new Error(m); }
+  return data;
+}
+function esNewForm(){ return {kind:'standard', title:'', matter_ref:'', message:'', require_code:false, signing_order:'any', represented:false, exempt:'', file:null, path:null,
+  people:[{key:'p1', name:'', email:'', mobile:'', witness:{key:'p1w', name:'', email:'', mobile:''}}], cc:[], fields:[], deedDate:null, active:'p1', tool:'signature'}; }
+
+function esignPane(){
+  return `<div class="pane" id="es-pane"><div style="text-align:center;padding:30px"><p class="muted">Loading e-signing…</p></div></div>`;
+}
+async function esignInit(){
+  if (ES.uid!==session()?.uid){ Object.assign(ES,{uid:session()?.uid, status:null, list:null, view:'list', form:null, pdf:null}); }
+  if (!ES.status){ try{ ES.status = await esCall('esign-firm',{action:'status'}); }catch(e){ ES.status = {enabled:false, reason:errMsg(e)}; } }
+  if (tab!=='esign') return;
+  if (!ES.status.enabled) return esOff();
+  if (ES.view==='new') return esFormDraw();
+  esList();
+}
+function esOff(){
+  $('#es-pane').innerHTML = `<div><span class="chip prem">Premium tool</span></div><h3>E-signing for client documents and deeds</h3>
+    <p class="muted">Send client care letters, TA forms, contracts, TR1 transfers and mortgage deeds for signature from your portal. Clients sign on their phone with no account. For deeds, it follows HM Land Registry's practice guide 82: each signatory and witness enters a code we text them, the witness signs after the signatory, and you date the deed here once everyone has signed.</p>
+    <ul class="todo">${['A sealed, tamper-evident PDF and an audit report for your file','Witnesses, signing order, reminders and cancelling','Your firm’s name on every email and on the signing page'].map(t=>`<li class="done"><span class="dot">✓</span><span>${t}</span></li>`).join('')}</ul>
+    <div class="notice"><b>E-signing isn't switched on for your firm yet.</b><span>Contact Compare Legal to add it to your account.</span></div>`;
+}
+async function esList(){
+  const pane = $('#es-pane'); if(!pane) return;
+  pane.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><div><h3>E-signing</h3><p class="muted" style="font-size:.9rem">Documents you've sent for signature.</p></div><button class="btn sm" id="es-new">New signing request</button></div>
+    ${ES.status.sms_ready?'':'<div class="notice"><b>Text message codes aren’t set up yet.</b><span>You can send letters and forms, but deeds need texted codes, so they can’t be sent until Compare Legal finishes setting this up.</span></div>'}
+    <div id="es-list"><p class="muted">Loading…</p></div>`;
+  $('#es-new').onclick = ()=>{ ES.view='new'; ES.form = esNewForm(); ES.pdf=null; esFormDraw(); };
+  try{ ES.list = (await esCall('esign-firm',{action:'list'})).envelopes; }catch(e){ $('#es-list').innerHTML = `<p class="err">${esc(errMsg(e))}</p>`; return; }
+  if (!$('#es-list')) return;
+  $('#es-list').innerHTML = ES.list.length ? `<div class="es-rows">${ES.list.map(e=>{
+      const people = (e.esign_recipients||[]).filter(r=>r.role!=='cc'); const done = people.filter(r=>r.status==='signed').length;
+      return `<button class="es-row" data-env="${esc(e.id)}"><div style="min-width:0"><b>${esc(e.title)}</b><span class="muted">${e.kind==='hmlr_deed'?'Deed · ':''}${e.matter_ref?esc(e.matter_ref)+' · ':''}${esc(esDate(e.created_at))}</span></div><div class="es-row-r"><span class="muted">${done}/${people.length} signed</span>${esStatus(e.status)}</div></button>`; }).join('')}</div>`
+    : `<div class="empty"><h3>Nothing sent yet</h3><p class="muted">Upload a PDF, add who needs to sign and where, and we'll email them a secure link.</p></div>`;
+  $$('[data-env]').forEach(b=>b.onclick=()=>esOpen(b.dataset.env));
+}
+
+/* -- detail -- */
+async function esOpen(id){
+  modal(`<div style="padding:28px"><p class="muted">Loading…</p></div>`, true);
+  let d; try{ d = await esCall('esign-firm',{action:'detail', envelope_id:id}); }catch(e){ closeModal(); toast(errMsg(e)); return; }
+  const e = d.envelope, deed = e.kind==='hmlr_deed', open = ['sent','partially_signed'].includes(e.status);
+  const byId = Object.fromEntries(d.recipients.map(r=>[r.id,r]));
+  const today = new Date().toISOString().slice(0,10);
+  const html = `<div style="padding:26px;display:grid;gap:18px">
+    <div style="display:flex;justify-content:space-between;gap:12px;align-items:start"><div><p class="eyebrow">${deed?'Deed · practice guide 82':'Signing request'}</p><h2 style="font-size:1.5rem">${esc(e.title)}</h2><p class="muted" style="font-size:.9rem">${e.matter_ref?'Ref '+esc(e.matter_ref)+' · ':''}Sent ${esc(esDate(e.sent_at))}</p></div><div style="display:flex;gap:8px;align-items:center">${esStatus(e.status)}<button class="btn ghost sm" data-close>Close</button></div></div>
+    ${e.status==='awaiting_date'?`<form class="es-date" id="es-date">
+      <h3>Date the deed</h3>
+      <p style="font-size:.92rem">Every signatory and witness has signed. Under practice guide 82 (step 6), a conveyancer now dates the deed here. Don't print it or date a saved copy.</p>
+      <div class="row2"><label class="f">Date of the deed<input class="in" type="date" id="es-d" value="${today}" required></label>
+      <label class="f">Your full name<input class="in" id="es-by" autocomplete="name" required></label></div>
+      <label class="check"><input type="checkbox" id="es-conf" required><span>I'm a conveyancer acting in this transaction, and I'm dating this deed now that it has been signed and witnessed.</span></label>
+      <div><button class="btn" type="submit">Date and complete the deed</button></div></form>`:''}
+    ${d.files.length?`<div class="es-files">${d.files.map(f=>`<a class="btn ghost sm" href="${esc(f.url)}" target="_blank" rel="noopener">Download ${esc(f.title)}</a>`).join('')}</div>`:''}
+    ${deed && e.status==='completed'?`<div class="notice"><b>To register it</b><span>Lodge the deed with HM Land Registry by portal or business e-services, with a PDF certified as a true copy and your conveyancer's certificate in the wording of practice guide 82, appendix 2. Keep the audit report on your file. Don't lodge it.</span></div>`:''}
+    <div><h3 style="margin-bottom:8px">${deed?'Signatories and witnesses':'Recipients'}</h3><div class="es-people">${d.recipients.map(r=>`<div class="es-person"><div><b>${esc(r.name)}</b> <span class="muted">${r.role==='witness'?`witness for ${esc(byId[r.witness_for_recipient_id]?.name||'')}`:r.role==='cc'?'copy only':'signatory'}</span><div class="muted" style="font-size:.85rem">${esc(r.email)}${r.mobile?' · '+esc(r.mobile):''}</div>${r.witness_address?`<div class="muted" style="font-size:.85rem">Address: ${esc(r.witness_address)}</div>`:''}${r.decline_reason?`<div class="err" style="font-size:.85rem">Declined: ${esc(r.decline_reason)}</div>`:''}</div><div class="es-rstat">${r.status==='signed'?`<span class="status live">Signed ${esc(esDate(r.signed_at))}</span>`:`<span class="status draft">${esc({pending:'Waiting their turn',sent:'Email sent',viewed:'Opened',declined:'Declined'}[r.status]||r.status)}</span>`}${r.otp_verified_at?'<span class="muted" style="font-size:.78rem">Code confirmed</span>':''}</div></div>`).join('')}</div></div>
+    ${open?`<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost sm" id="es-remind">Send a reminder</button><button class="btn ghost sm" id="es-void">Cancel this request</button></div>`:''}
+    <details><summary style="cursor:pointer;font-weight:600">Audit trail (${d.events.length} events)</summary><ol class="es-audit">${d.events.map(ev=>`<li><span class="mono">${esc(esDate(ev.occurred_at))}</span> ${esc(ev.type.replace(/_/g,' '))}${ev.actor_email?` · ${esc(ev.actor_email)}`:''}${ev.ip_address?` · IP ${esc(ev.ip_address)}`:''}</li>`).join('')}</ol><p class="muted" style="font-size:.8rem">Each event is chained to the one before it by a SHA-256 hash, so a change to any event shows.</p></details>
+  </div>`;
+  $('.modal').innerHTML = html;
+  $('[data-close]').onclick = closeModal;
+  $('#es-remind')?.addEventListener('click', async ev=>{ ev.target.disabled=true; try{ const r = await esCall('esign-firm',{action:'remind', envelope_id:id}); toast(r.reminded?`Reminder sent to ${r.reminded}`:'Nobody to remind'); }catch(err){ toast(errMsg(err)); ev.target.disabled=false; } });
+  $('#es-void')?.addEventListener('click', async ev=>{
+    const b = ev.target; if (b.dataset.sure!=='1'){ b.dataset.sure='1'; b.textContent='Click again to cancel it'; return; }
+    b.disabled=true; try{ await esCall('esign-firm',{action:'void', envelope_id:id}); toast('Cancelled. Anyone already sent it has been told.'); esOpen(id); esList(); }catch(err){ toast(errMsg(err)); b.disabled=false; }
+  });
+  $('#es-date')?.addEventListener('submit', async ev=>{
+    ev.preventDefault(); const btn = ev.target.querySelector('button'); btn.disabled = true; btn.textContent='Sealing…';
+    const dt = new Date($('#es-d').value+'T12:00:00');
+    const date_text = dt.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+    try{ await esCall('esign-firm',{action:'date', envelope_id:id, date_text, by_name:$('#es-by').value.trim(), confirm:$('#es-conf').checked}); toast('Deed dated and sealed'); esOpen(id); esList(); }
+    catch(err){ toast(errMsg(err)); btn.disabled=false; btn.textContent='Date and complete the deed'; }
+  });
+}
+
+/* -- new request -- */
+function esPeopleFlat(f){
+  const out = [];
+  f.people.forEach((p,i)=>{ out.push({...p, role:'signer', label:p.name||`Signatory ${i+1}`}); if (f.kind==='hmlr_deed' && !f.exempt) out.push({...p.witness, role:'witness', witness_for:p.key, label:p.witness.name||`Witness for ${p.name||'signatory '+(i+1)}`}); });
+  return out;
+}
+const esColor = (f,key) => { const i = esPeopleFlat(f).findIndex(p=>p.key===key); return ES_COLORS[(i<0?0:i)%ES_COLORS.length]; };
+function esFormDraw(){
+  const f = ES.form, deed = f.kind==='hmlr_deed', pane = $('#es-pane'); if(!pane) return;
+  const mob = (o,k) => `<label class="f">Mobile${deed||f.require_code?'':' <small>optional</small>'}<input class="in" data-k="${k}" data-p="mobile" value="${esc(o.mobile)}" inputmode="tel" autocomplete="off" placeholder="07…"></label>`;
+  pane.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h3>New signing request</h3><button class="btn ghost sm" id="es-back">Back to list</button></div>
+  <div class="es-kind" role="radiogroup" aria-label="What are you sending?">
+    <label class="es-opt ${!deed?'on':''}"><input type="radio" name="es-kind" value="standard" ${!deed?'checked':''}><b>Letter, form or contract</b><span>Client care letters, engagement letters, TA forms, contracts, consent orders.</span></label>
+    <label class="es-opt ${deed?'on':''}"><input type="radio" name="es-kind" value="hmlr_deed" ${deed?'checked':''}><b>Deed for HM Land Registry</b><span>TR1, TP1, TR4, mortgage deeds and other deeds in England and Wales, under practice guide 82.</span></label>
+  </div>
+  ${deed?`<div class="notice"><b>Practice guide 82 checklist</b><span>Every party must be represented by a conveyancer. Each signatory and witness needs their own email and mobile number. Witnesses must be physically present and sign after their signatory. You'll date the deed here once everyone has signed. Not for first registrations' paper applications, wills, or Scottish and Northern Irish deeds.</span></div>`:''}
+  <div class="row2"><label class="f">Title <small>Shown to signers</small><input class="in" id="es-title" value="${esc(f.title)}" maxlength="200" placeholder="${deed?'TR1 for 1 Acacia Avenue':'Client care letter'}"></label>
+    <label class="f">Your reference <small>optional</small><input class="in" id="es-ref" value="${esc(f.matter_ref)}" maxlength="80"></label></div>
+  <label class="f">Message to signers <small>optional</small><textarea class="in" id="es-msg" maxlength="2000" style="min-height:70px">${esc(f.message)}</textarea></label>
+  <label class="f">PDF to be signed<input type="file" class="in" id="es-file" accept="application/pdf"></label>
+  ${f.file?`<p class="muted" style="font-size:.88rem;margin-top:-10px">Chosen: ${esc(f.file.name)}</p>`:''}
+  <h3 style="margin-top:4px">${deed?'Signatories and their witnesses':'Who needs to sign'}</h3>
+  ${f.people.map((p,i)=>`<div class="es-card" style="border-left-color:${esColor(f,p.key)}">
+     <div style="display:flex;justify-content:space-between;align-items:center"><b>Signatory ${i+1}</b>${f.people.length>1?`<button class="btn link" data-rm="${i}">Remove</button>`:''}</div>
+     <div class="es-3"><label class="f">Full name<input class="in" data-k="${p.key}" data-p="name" value="${esc(p.name)}"></label><label class="f">Email<input class="in" type="email" data-k="${p.key}" data-p="email" value="${esc(p.email)}"></label>${mob(p,p.key)}</div>
+     ${deed && !f.exempt?`<div class="es-witness" style="border-left-color:${esColor(f,p.witness.key)}"><b style="font-size:.9rem">Their witness</b> <span class="muted" style="font-size:.85rem">Not a party to the deed, and ideally not family or a partner</span>
+       <div class="es-3"><label class="f">Full name<input class="in" data-k="${p.witness.key}" data-p="name" value="${esc(p.witness.name)}"></label><label class="f">Email<input class="in" type="email" data-k="${p.witness.key}" data-p="email" value="${esc(p.witness.email)}"></label>${mob(p.witness,p.witness.key)}</div></div>`:''}
+   </div>`).join('')}
+  <div><button class="btn ghost sm" id="es-add">Add another signatory</button></div>
+  ${deed?`<label class="f">Witnesses<select class="in" id="es-exempt"><option value="">Each signatory has a witness</option><option value="company_two_signatories" ${f.exempt==='company_two_signatories'?'selected':''}>No witness: a company signing by two authorised signatories</option><option value="unregistered_assent" ${f.exempt==='unregistered_assent'?'selected':''}>No witness: an assent of unregistered land</option></select></label>
+    <label class="check"><input type="checkbox" id="es-rep" ${f.represented?'checked':''}><span>Every party to this deed is represented by a conveyancer (lenders, personal representatives in an assent, and donors of a power of attorney excepted).</span></label>`
+   :`<div class="row2"><label class="check"><input type="checkbox" id="es-code" ${f.require_code?'checked':''}><span>Text each signer a code to confirm it's them</span></label><label class="check"><input type="checkbox" id="es-seq" ${f.signing_order==='sequential'?'checked':''}><span>Sign one after another, in this order</span></label></div>`}
+  <h3 style="margin-top:4px">Place the boxes</h3>
+  <div id="es-editor">${f.file?'':'<p class="muted">Choose the PDF above, then click on the pages to place each person’s boxes.</p>'}</div>
+  <p class="err" id="es-err" role="alert"></p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="es-send">Send for signature</button><button class="btn ghost" id="es-cancel">Cancel</button></div>`;
+  $('#es-back').onclick = $('#es-cancel').onclick = ()=>{ ES.view='list'; esList(); };
+  $$('[name=es-kind]').forEach(r=>r.onchange=()=>{ esCapture(); f.kind=r.value; f.fields=[]; f.deedDate=null; f.tool='signature'; esFormDraw(); });
+  $('#es-exempt')?.addEventListener('change', e=>{ esCapture(); f.exempt=e.target.value; f.fields = f.fields.filter(x=>!x.key.endsWith('w')); esFormDraw(); });
+  $('#es-add').onclick = ()=>{ esCapture(); const n = Date.now().toString(36); f.people.push({key:'p'+n, name:'', email:'', mobile:'', witness:{key:'p'+n+'w', name:'', email:'', mobile:''}}); esFormDraw(); };
+  $$('[data-rm]').forEach(b=>b.onclick=()=>{ esCapture(); const p = f.people.splice(+b.dataset.rm,1)[0]; f.fields = f.fields.filter(x=>x.key!==p.key && x.key!==p.witness.key); if(f.active===p.key||f.active===p.witness.key) f.active=f.people[0].key; esFormDraw(); });
+  $('#es-file').onchange = async e=>{ const file = e.target.files[0]; if(!file) return;
+    if (file.size>20*1024*1024){ toast('That PDF is over 20 MB.'); return; }
+    if (!/\.pdf$/i.test(file.name) && file.type!=='application/pdf'){ toast('Choose a PDF.'); return; }
+    esCapture(); f.file = file; f.path = null; f.fields = []; f.deedDate = null; ES.pdf = null; esFormDraw(); };
+  $('#es-send').onclick = esSend;
+  if (f.file) esEditor();
+}
+function esCapture(){
+  const f = ES.form; if (!f || !$('#es-title')) return;
+  f.title = $('#es-title').value; f.matter_ref = $('#es-ref').value; f.message = $('#es-msg').value;
+  if ($('#es-rep')) f.represented = $('#es-rep').checked;
+  if ($('#es-code')) f.require_code = $('#es-code').checked;
+  if ($('#es-seq')) f.signing_order = $('#es-seq').checked ? 'sequential' : 'any';
+  const all = Object.fromEntries(f.people.flatMap(p=>[[p.key,p],[p.witness.key,p.witness]]));
+  $$('[data-k][data-p]').forEach(i=>{ const o = all[i.dataset.k]; if (o) o[i.dataset.p] = i.value.trim(); });
+}
+async function esEditor(){
+  const f = ES.form, deed = f.kind==='hmlr_deed', box = $('#es-editor');
+  const people = esPeopleFlat(f);
+  if (!people.some(p=>p.key===f.active)) f.active = people[0].key;
+  const tools = deed ? ['signature','initials','name','text','checkbox'] : ['signature','initials','name','date_signed','text','checkbox'];
+  box.innerHTML = `<div class="es-tools">
+     <div class="es-who">${people.map(p=>`<button type="button" data-who="${esc(p.key)}" aria-pressed="${f.active===p.key&&f.tool!=='deed_date'}" style="--c:${esColor(f,p.key)}"><i></i>${esc(p.label)}</button>`).join('')}${deed?`<button type="button" data-who="__date" aria-pressed="${f.tool==='deed_date'}" style="--c:var(--mark)"><i></i>Deed date (you, after signing)</button>`:''}</div>
+     <div class="es-what" ${f.tool==='deed_date'?'hidden':''}>${tools.map(t=>`<button type="button" data-tool="${t}" aria-pressed="${f.tool===t}">${ES_TYPES[t]}</button>`).join('')}</div>
+     <p class="muted" style="font-size:.85rem">Pick a person and a box type, then click the page where it goes. Drag a box to move it. Each signatory and witness needs a signature box${deed?', and the deed needs one date box':''}.</p></div>
+   <div id="es-pages"><p class="muted">Loading the PDF…</p></div>`;
+  const pick = ()=>{ $$('[data-who]').forEach(x=>x.setAttribute('aria-pressed', x.dataset.who==='__date' ? f.tool==='deed_date' : (f.tool!=='deed_date' && x.dataset.who===f.active)));
+    $('.es-what').hidden = f.tool==='deed_date'; $$('[data-tool]').forEach(x=>x.setAttribute('aria-pressed', x.dataset.tool===f.tool)); };
+  $$('[data-who]').forEach(b=>b.onclick=()=>{ if (b.dataset.who==='__date') f.tool='deed_date'; else { f.active=b.dataset.who; if(f.tool==='deed_date') f.tool='signature'; } pick(); });
+  $$('[data-tool]').forEach(b=>b.onclick=()=>{ f.tool=b.dataset.tool; $$('[data-tool]').forEach(x=>x.setAttribute('aria-pressed',x===b)); });
+  try{
+    if (!ES.pdf){
+      const lib = await import(ES_PDFJS+'pdf.min.mjs'); lib.GlobalWorkerOptions.workerSrc = ES_PDFJS+'pdf.worker.min.mjs';
+      ES.pdf = await lib.getDocument({data:new Uint8Array(await f.file.arrayBuffer())}).promise;
+    }
+  }catch(e){ $('#es-pages').innerHTML = '<p class="err">That PDF couldn’t be opened. If it has a password, remove it and try again.</p>'; return; }
+  const host = $('#es-pages'); host.innerHTML = '';
+  for (let n=1; n<=ES.pdf.numPages; n++){
+    const page = await ES.pdf.getPage(n); const [x0,y0,x1,y1] = page.view, pw=x1-x0, ph=y1-y0;
+    const width = Math.min(host.clientWidth||700, 760);
+    const vp = page.getViewport({scale:(width/pw)*(window.devicePixelRatio||1)});
+    const wrap = document.createElement('div'); wrap.className='es-page'; wrap.style.maxWidth=width+'px'; wrap.dataset.page=n;
+    const c = document.createElement('canvas'); c.width=vp.width; c.height=vp.height; wrap.append(c);
+    const lab = document.createElement('span'); lab.className='es-pno'; lab.textContent=`Page ${n} of ${ES.pdf.numPages}`; wrap.append(lab);
+    host.append(wrap);
+    wrap._dims = {x0,y0,pw,ph};
+    wrap.onclick = ev=>{
+      if (ev.target.closest('.es-box')) return;
+      const r = wrap.getBoundingClientRect(); const px = (ev.clientX-r.left)/r.width*pw + x0, py = ph-(ev.clientY-r.top)/r.height*ph + y0;
+      const [w,h] = ES_SIZE[f.tool]; const b = {page:n, x:Math.max(x0,Math.min(px, x1-w)), y:Math.max(y0,Math.min(py-h, y1-h)), w, h};
+      if (f.tool==='deed_date') f.deedDate = b; else f.fields.push({...b, key:f.active, type:f.tool});
+      esBoxes();
+    };
+    await page.render({canvasContext:c.getContext('2d'), viewport:vp}).promise;
+  }
+  esBoxes();
+}
+function esBoxes(){
+  const f = ES.form; const people = Object.fromEntries(esPeopleFlat(f).map(p=>[p.key,p]));
+  $$('.es-page').forEach(wrap=>{
+    wrap.querySelectorAll('.es-box').forEach(b=>b.remove());
+    const n = +wrap.dataset.page, {x0,y0,pw,ph} = wrap._dims;
+    const all = f.fields.map((b,i)=>({...b,i})).filter(b=>b.page===n);
+    if (f.deedDate && f.deedDate.page===n) all.push({...f.deedDate, type:'deed_date', i:-1});
+    for (const b of all){
+      const el = document.createElement('div'); el.className='es-box';
+      el.style.cssText = `left:${(b.x-x0)/pw*100}%;top:${(ph-(b.y-y0)-b.h)/ph*100}%;width:${b.w/pw*100}%;height:${b.h/ph*100}%;--c:${b.type==='deed_date'?'#C98A00':esColor(f,b.key)}`;
+      el.innerHTML = `<span>${esc(b.type==='deed_date'?'Deed date':(people[b.key]?.label||'?').split(' ')[0]+': '+ES_TYPES[b.type])}</span><button type="button" aria-label="Remove box">×</button>`;
+      el.querySelector('button').onclick = ev=>{ ev.stopPropagation(); if (b.i<0) f.deedDate=null; else f.fields.splice(b.i,1); esBoxes(); };
+      el.onpointerdown = ev=>{
+        if (ev.target.tagName==='BUTTON') return; ev.preventDefault(); el.setPointerCapture(ev.pointerId);
+        const r = wrap.getBoundingClientRect(), sx = ev.clientX, sy = ev.clientY, ox = b.x, oy = b.y;
+        el.onpointermove = m=>{ const nx = ox+(m.clientX-sx)/r.width*pw, ny = oy-(m.clientY-sy)/r.height*ph;
+          const t = b.i<0 ? f.deedDate : f.fields[b.i]; t.x = Math.max(x0,Math.min(nx,x0+pw-b.w)); t.y = Math.max(y0,Math.min(ny,y0+ph-b.h));
+          el.style.left = (t.x-x0)/pw*100+'%'; el.style.top = (ph-(t.y-y0)-b.h)/ph*100+'%'; };
+        el.onpointerup = ()=>{ el.onpointermove = null; };
+      };
+      wrap.append(el);
+    }
+  });
+}
+async function esSend(){
+  esCapture(); const f = ES.form, deed = f.kind==='hmlr_deed', err = $('#es-err'); err.textContent='';
+  if (!f.file){ err.textContent='Choose the PDF to be signed.'; return; }
+  if (deed && !f.represented){ err.textContent='Confirm that every party to the deed is represented by a conveyancer.'; return; }
+  const noSig = esPeopleFlat(f).find(x=>!f.fields.some(b=>b.key===x.key && b.type==='signature'));
+  if (noSig){ err.textContent=`Place a signature box for ${noSig.label}.`; return; }
+  if (deed && !f.deedDate){ err.textContent='Place the deed date box. You fill it in when you date the deed, after everyone has signed.'; return; }
+  const people = esPeopleFlat(f);
+  const recipients = people.map(p=>({key:p.key, name:p.name, email:p.email, mobile:p.mobile, role:p.role, witness_for:p.witness_for||undefined,
+    fields:f.fields.filter(b=>b.key===p.key).map(b=>({document:0, type:b.type, page:b.page, x:+b.x.toFixed(2), y:+b.y.toFixed(2), w:b.w, h:b.h}))}));
+  const btn = $('#es-send'); btn.disabled = true; btn.textContent='Uploading…';
+  try{
+    if (!f.path){
+      const path = `${session().uid}/uploads/${Date.now()}-${Math.random().toString(36).slice(2,8)}.pdf`;
+      const up = await sb.storage.from('esign').upload(path, f.file, {contentType:'application/pdf'});
+      if (up.error) throw up.error;
+      f.path = path;
+    }
+    btn.textContent='Sending…';
+    const body = {kind:f.kind, title:f.title, matter_ref:f.matter_ref, message:f.message, signing_order:f.signing_order, require_code:f.require_code,
+      witness_exempt:f.exempt||undefined, represented_confirmed:f.represented, documents:[{title:f.title||f.file.name.replace(/\.pdf$/i,''), path:f.path}], recipients,
+      deed_date_field: deed && f.deedDate ? {document:0, page:f.deedDate.page, x:+f.deedDate.x.toFixed(2), y:+f.deedDate.y.toFixed(2), w:f.deedDate.w, h:f.deedDate.h} : undefined};
+    const r = await esCall('esign-create', body);
+    toast(r.email_failures?.length ? `Sent, but we couldn't email ${r.email_failures.join(', ')}. Use Send a reminder.` : 'Sent for signature');
+    ES.view='list'; ES.form=null; ES.pdf=null; esList();
+  }catch(e){ err.textContent = errMsg(e); btn.disabled=false; btn.textContent='Send for signature'; }
+}
 
 /* ---------- boot ---------- */
 app.innerHTML = '<div class="wrap" style="padding:80px 0;text-align:center"><p class="muted">Loading fees…</p></div>';

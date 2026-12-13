@@ -43,3 +43,20 @@ Price comparison for UK high-street legal services (conveyancing, wills & attorn
 - `supabase/migrations/20261113150000_enquiry_emails.sql` adds `emailed_at` and a trigger that calls the function after each insert (pg_net).
 - Function secrets: `RESEND_API_KEY`, `MAIL_FROM`. Deploy with JWT verification off. Without the secrets, the function does nothing and enquiries still appear in the portal.
 - Tests: `node --experimental-strip-types --test tests/notify-enquiry.test.ts`
+
+## E-signing (Premium)
+Firms send PDFs for signature from the portal's **E-signing** tab. Signers open `/sign/#t=<token>` (no account). Ported from Scriptum's signing engine (hash-chained audit trail, sealed PDF, certificate) and extended for HM Land Registry practice guide 82, so firms can e-sign deeds in England and Wales:
+- **Deed envelopes** (`kind = 'hmlr_deed'`): one deed; the firm confirms every party has a conveyancer and enters each signatory's and witness's email and mobile; each signatory needs a witness (except a company signing by two authorised signatories, or an assent of unregistered land); witnesses must have their own email and phone.
+- Signatory and witness each enter a **six-digit code texted** to that mobile (Twilio) before they can sign. The witness's turn starts only after their signatory has signed; both confirm the witness was physically present, and the witness gives their address.
+- When everyone has signed, the envelope waits as **Ready to date**. A conveyancer dates it in the portal (PG82 step 6), and only then is it stamped, sealed and the audit report made. The firm is emailed both. The audit report is for the file, not for lodging.
+- Standard envelopes (letters, forms, contracts) can also ask for texted codes. Wills, LPAs, Scottish and Northern Irish deeds are out of scope.
+
+Pieces:
+- `supabase/migrations/20261214000000_esign.sql`: `firm_tools` (the Premium switch: `esign`), `esign_*` tables (RLS on, service role only), the private `esign` storage bucket (firms may upload only to `<uid>/uploads/`), and the `esign_append_audit`, `esign_submit_signature`, `esign_date_deed` functions.
+- Edge functions: `esign-create` and `esign-firm` (JWT on), `esign-signer` (deploy with `--no-verify-jwt`; the emailed token is the authorisation). Shared code in `supabase/functions/_shared/esign/`.
+- `public/sign/index.html`: the signer page. `public/vendor/pdfjs-4.10.38/`: PDF.js, self-hosted.
+- Switch a firm on: `insert into firm_tools (firm_id, esign) values ('<firm id>', true) on conflict (firm_id) do update set esign = true;`
+- Function secrets: `ESIGN_SECRET` (32+ random characters; encrypts seal keys and links, so don't change it once used), `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and `TWILIO_FROM` (a number or an alphanumeric sender such as `CompareLgl`) or `TWILIO_MESSAGING_SERVICE_SID`. Also uses `RESEND_API_KEY` and `MAIL_FROM`, and optional `APP_URL` (default `https://comparelegal.com`). Without Twilio, deeds can't be sent; standard envelopes without codes still work.
+- Tests: `deno test --allow-env --allow-read supabase/functions/_shared/esign/` and
+  `psql -v ON_ERROR_STOP=1 -f tests/sql/00_stub.sql -f supabase/migrations/20261214000000_esign.sql -f tests/sql/esign.test.sql` on an empty Postgres.
+- The seal is self-signed per firm: PDF readers show the document as unchanged since sealing, with the signer as "unknown". A trusted (AATL) certificate can be added later.
