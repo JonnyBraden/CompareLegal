@@ -10,6 +10,10 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
+/* Typed signatures: a renamed Latin subset of Dancing Script (SIL OFL 1.1,
+   /fonts/LICENSE-Signature.txt). The sealed PDF uses the same glyphs
+   (supabase/functions/_shared/esign/signature-font.ts). */
+@font-face{font-family:'Compare Legal Signature';src:url('/fonts/signature.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
 :root{
   --paper:#F3F6F1; --surface:#FFFFFF; --sunk:#E6ECE4; --ink:#0F2A20; --muted:#54665C; --line:#D6DED4;
   --accent:#0E6B4F; --accent-ink:#FFFFFF; --accent-soft:#DDEFE6; --mark:#FFC94A; --mark-ink:#0F2A20;
@@ -62,7 +66,9 @@ textarea.in{min-height:84px;resize:vertical}
 .page canvas{display:block;width:100%;height:auto}
 .box{position:absolute;border:2px dashed var(--accent);background:rgba(255,201,74,.28);border-radius:4px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:.72rem;font-weight:700;color:var(--ink);padding:0;overflow:hidden;min-height:18px}
 .box.filled{border-style:solid;background:rgba(221,239,230,.55)}
-.box img{max-width:100%;max-height:100%}
+.box img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+.box.sig.filled{justify-content:flex-start}
+.box svg{display:block;width:100%;height:100%}
 .box input[type=text]{width:100%;height:100%;border:0;background:transparent;font-size:12px;padding:0 3px}
 .box input[type=checkbox]{width:70%;height:70%;accent-color:var(--accent)}
 .box.auto{cursor:default;border-style:dotted;background:rgba(230,236,228,.7);color:var(--muted);font-weight:600}
@@ -78,7 +84,7 @@ textarea.in{min-height:84px;resize:vertical}
 .pad{position:relative;border:1.5px solid var(--line);border-radius:12px;background:#fff;touch-action:none}
 .pad canvas{display:block;width:100%;height:170px;touch-action:none}
 .pad .line{position:absolute;left:18px;right:18px;bottom:36px;border-bottom:1.5px dashed var(--line);pointer-events:none}
-.typed{font-family:"Segoe Script","Brush Script MT","Snell Roundhand",cursive;font-size:2rem;padding:20px;border:1.5px solid var(--line);border-radius:12px;min-height:90px;background:#fff;overflow:hidden;white-space:nowrap}
+.typed{font-family:'Compare Legal Signature',"Segoe Script",cursive;font-size:2rem;padding:20px;border:1.5px solid var(--line);border-radius:12px;min-height:90px;background:#fff;overflow:hidden;white-space:nowrap}
 .spin{width:28px;height:28px;border:3px solid var(--sunk);border-top-color:var(--accent);border-radius:50%;animation:s 0.8s linear infinite;margin:40px auto}
 @keyframes s{to{transform:rotate(360deg)}}
 footer{color:var(--muted);font-size:.8rem;text-align:center;padding:10px 16px 30px}
@@ -256,7 +262,7 @@ function boxEl(f, x0, y0, pw, ph) {
   Object.assign(b.style, { left: ((f.x - x0) / pw * 100) + '%', top: ((ph - (f.y - y0) - f.h) / ph * 100) + '%', width: (f.w / pw * 100) + '%', height: (f.h / ph * 100) + '%' });
   if (f.type === 'date_signed') { b.classList.add('auto'); b.textContent = 'Date: added when you sign'; b.disabled = true; b.type = 'button'; return b; }
   if (f.type === 'signature' || f.type === 'initials') {
-    b.type = 'button'; b.setAttribute('aria-label', f.type === 'signature' ? 'Add your signature' : 'Add your initials');
+    b.classList.add('sig'); b.type = 'button'; b.setAttribute('aria-label', f.type === 'signature' ? 'Add your signature' : 'Add your initials');
     b.onclick = () => adopt(f.type);
   } else if (f.type === 'checkbox') {
     const i = document.createElement('input'); i.type = 'checkbox'; i.checked = values[f.id] === 'true'; i.setAttribute('aria-label', f.label || 'Tick box');
@@ -275,11 +281,40 @@ function paint() {
     const v = values[f.id];
     el.classList.toggle('filled', !!v);
     if (f.type === 'signature' || f.type === 'initials') {
-      el.innerHTML = v ? (v.startsWith('data:image') ? `<img src="${v}" alt="Your ${f.type}">` : `<span style="font-family:cursive;font-size:14px">${esc(v)}</span>`) : (f.type === 'signature' ? 'Sign here' : 'Initials');
+      el.innerHTML = v ? (v.startsWith('data:image') ? `<img src="${v}" alt="Your ${f.type}">` : typedSvg(v, Number(f.w), Number(f.h))) : (f.type === 'signature' ? 'Sign here' : 'Initials');
     }
   }
   updateTodo();
 }
+// A typed signature, drawn exactly as the sealed PDF will draw it: same font,
+// size and baseline. The numbers match supabase/functions/_shared/esign/
+// signature-layout.ts; keep the two in step. The SVG works in the box's own
+// PDF points, so it scales with the page.
+const SIG_FONT = "'Compare Legal Signature', 'Segoe Script', cursive";
+const SIG = { ascent: 0.92, descent: 0.28, padX: 2, sizeOfHeight: 0.7, minSize: 6 };
+let measureCtx = null;
+function sigWidthAtOne(text) {
+  measureCtx = measureCtx || document.createElement('canvas').getContext('2d');
+  if (!measureCtx) return 0;
+  measureCtx.font = `100px ${SIG_FONT}`;
+  return measureCtx.measureText(text).width / 100;
+}
+function sigLayout(w, h, widthAtOne) {
+  const room = Math.max(1, w - 2 * SIG.padX);
+  let size = h * SIG.sizeOfHeight;
+  if (widthAtOne > 0 && widthAtOne * size > room) size = room / widthAtOne;
+  size = Math.max(SIG.minSize, size);
+  const baseline = (h - (SIG.ascent + SIG.descent) * size) / 2 + SIG.descent * size;
+  return { size, x: SIG.padX, baseline };
+}
+function typedSvg(text, w, h) {
+  const clean = String(text).replace(/\s+/g, ' ').trim();
+  const at = sigLayout(w, h, sigWidthAtOne(clean));
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="${esc(clean)}"><text x="${at.x}" y="${h - at.baseline}" font-size="${at.size}" font-family="${esc(SIG_FONT)}" fill="#0f172a">${esc(clean)}</text></svg>`;
+}
+// Measure again once the font has loaded, so typed signatures fit their boxes.
+document.fonts?.load("100px 'Compare Legal Signature'", 'Signature').then(() => { if (S) paint(); }).catch(() => {});
+
 function missing() {
   return S.fields.filter(f => f.required && f.type !== 'date_signed' && !(f.type === 'checkbox' ? values[f.id] === 'true' : String(values[f.id] || '').trim()));
 }
