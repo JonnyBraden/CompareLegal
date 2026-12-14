@@ -40,7 +40,7 @@ A solicitor represents one parent. The first meeting is often a fixed fee, and t
 
 Scotland uses a residence order and a contact order, under section 11 of the Children (Scotland) Act 1995. The court treats the child's welfare as its paramount consideration.
 
-Most of these applications start in the sheriff court. The fee for the initial writ is **£176** from 1 April 2026, under the Sheriff Court Fees Order 2026. If the other person opposes the application, the fee for them to state a defence is £160. Later steps, such as a written motion, have further fees. The Scottish Courts and Tribunals Service publishes the full table.
+Most of these applications start in the sheriff court. The fee for the initial writ is **£176** from 1 April 2026, under the Sheriff Court Fees Order 2026. If the other person opposes the application, the fee for them to state a defence is £160. Later steps, such as a written motion, have further fees. The Scottish Courts and Tribunals Service publishes the full table. Each of those steps, the outlays and legal aid are set out in [contact order costs in Scotland](/blog/contact-order-cost-scotland/).
 
 You may pay none of those sheriff court fees if you are receiving civil legal aid for the case, or if you receive certain benefits, including Universal Credit. The Scottish Legal Aid Board explains advice and assistance, which can help with a solicitor's initial work, and full civil legal aid. You can [compare family law fees in Scotland](/family-law/scotland/).
 
