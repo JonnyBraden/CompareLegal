@@ -19,12 +19,16 @@ import { recipientsToNotify, type RoutingRecipient } from "../_shared/esign/rout
 import { sha256Hex } from "../_shared/esign/seal.ts";
 import { firmSender, issueToken, sendInvite } from "../_shared/esign/mail.ts";
 import { validateEnvelope, type PageBox } from "../_shared/esign/validate.ts";
+import { esignSecret } from "../_shared/esign/seal-identity.ts";
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
   if (req.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  // Set once the draft envelope exists; cleared once it's sent. A failure in
+  // between deletes the draft so the firm isn't left with a stuck envelope.
+  let draftId: string | null = null;
+  const svc = serviceClient();
   try {
-    const svc = serviceClient();
     const gate = await requireEsignFirm(req, svc);
     if (!gate.ok) return json({ error: gate.error }, gate.status);
     const body = await req.json().catch(() => null);
@@ -60,6 +64,10 @@ Deno.serve(async (req) => {
     if (e.needsCodes && !smsConfigured()) {
       return json({ error: "Text message codes aren't set up yet, so this can't be sent. Contact Compare Legal." }, 503);
     }
+    try { esignSecret(); } catch (err) {
+      console.error("esign-create: setup incomplete", err);
+      return json({ error: "E-signing isn't fully set up yet, so this can't be sent. Contact Compare Legal." }, 503);
+    }
     const { ip, ua } = clientMeta(req);
 
     const { data: env, error: envErr } = await svc.from("esign_envelopes").insert({
@@ -69,6 +77,7 @@ Deno.serve(async (req) => {
     }).select("id").single();
     if (envErr || !env) return json({ error: "Could not create the envelope.", detail: envErr?.message }, 500);
     const envelopeId: string = env.id;
+    draftId = envelopeId;
     const fail = async (msg: string, detail?: string) => {
       await svc.from("esign_envelopes").delete().eq("id", envelopeId);
       return json({ error: msg, detail }, 500);
@@ -128,13 +137,16 @@ Deno.serve(async (req) => {
       const token = await issueToken(svc, { id: n.id }, false);
       await svc.from("esign_recipients").update({ status: "sent", last_sent_at: new Date().toISOString() }).eq("id", n.id);
       await audit(svc, envelopeId, "invited", { recipientId: n.id, actorEmail: r.email });
+      draftId = null; // someone may now have a link: keep the envelope from here on
       try { await sendInvite("invite", mailEnv, sender, r, token); } catch (err) { console.error("esign: invite email failed", err); emailFailures.push(r.email); }
     }
+    draftId = null;
     await svc.from("esign_envelopes").update({ status: "sent", sent_at: new Date().toISOString(), updated_at: new Date().toISOString() }).eq("id", envelopeId);
     await audit(svc, envelopeId, "sent", { actorEmail: gate.email, ip, ua });
     return json({ envelope_id: envelopeId, status: "sent", email_failures: emailFailures });
   } catch (err) {
     console.error("esign-create", err);
+    if (draftId) await svc.from("esign_envelopes").delete().eq("id", draftId).eq("status", "draft");
     return json({ error: "Something went wrong. Please try again." }, 500);
   }
 });
