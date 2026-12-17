@@ -29,7 +29,7 @@ Each figure below is copied from that firm's page.
 
 Checked December 2026.
 
-Martin Gaffney Solicitors head the £900 as the grant only, and the list under it also says they collect and distribute the assets, so ask what that fee includes. One answer on the Lyons Bowe page still says the court fee is £300. Their cost breakdown says £526, which matches GOV.UK.
+Martin Gaffney Solicitors head the £900 as the grant only, and the list under it also says they collect and distribute the assets, so ask what that fee includes.
 
 ## What does a grant-only quote add up to?
 
