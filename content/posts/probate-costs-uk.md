@@ -55,7 +55,7 @@ A small estate is £36,000 or less before debts, and the sheriff clerk can help 
 
 ## What does probate cost in Northern Ireland?
 
-The Probate Office in Belfast issues grants for Northern Ireland. nidirect says a fee is due where the assets are worth more than £10,000, based on the net value. The Courts and Tribunals Service schedule from 1 April 2026 charges nothing if the assessed value does not exceed £10,000, and £326 if it does, plus £81 for a personal applicant. You can apply yourself. Help with the fee may be available, and nidirect says some of that help is under review, so ask the office first. A solicitor's fee is extra.
+The Probate Office in Belfast issues grants for Northern Ireland. nidirect says a fee is due where the assets are worth more than £10,000, based on the net value. The Courts and Tribunals Service schedule from 1 April 2026 charges nothing if the assessed value does not exceed £10,000, and £326 if it does, plus £81 for a personal applicant. You can apply yourself. Help with the fee may be available, and nidirect says some of that help is under review, so ask the office first. A solicitor's fee is extra. [Probate costs in Northern Ireland](/blog/probate-costs-northern-ireland/) sets out the other court fees, the outlays, and how solicitors there charge.
 
 ## Does HMRC charge a probate fee?
 
