@@ -5,7 +5,7 @@ short: "Conveyancing solicitors in Belfast"
 description: "Compare conveyancing solicitors in Belfast on the total quote, including VAT, Land Registry fees, property searches and Stamp Duty Land Tax on a purchase."
 summary: "A conveyancing solicitor in Belfast checks the title, the searches and registration at Land Registry NI, and the figure to compare is the total of the legal fee, VAT and outlays, because firms set their own fees."
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-20
 category: conveyancing
 nations: [Northern Ireland]
 service: purchase
@@ -13,7 +13,7 @@ service: purchase
 
 A conveyancing solicitor in Belfast investigates the title, raises enquiries, reports to you and your lender, completes the purchase and registers it at Land Registry NI. What you pay is driven by that firm's legal fee, VAT on the fee, and outlays such as searches and registration, with Stamp Duty Land Tax on top, so compare each firm's total quote, including VAT and outlays, before you instruct anyone.
 
-There is no official scale. [Compare conveyancing fees in Belfast](/conveyancing/northern-ireland/belfast/), or read [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/).
+There is no official scale. Work out Stamp Duty Land Tax in the [Stamp Duty calculator for Northern Ireland](/tools/stamp-duty-calculator-northern-ireland/), add your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees in Belfast](/conveyancing/northern-ireland/belfast/), or read [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/).
 
 ## How much do conveyancing solicitors in Belfast charge?
 
@@ -46,7 +46,7 @@ The same order, checked December 2026, also charges £110 to register a charge (
 
 A regional property certificate for one property is £88 including VAT ([nidirect](https://www.nidirect.gov.uk/articles/regional-property-certificates), checked December 2026). Belfast uses it. Mid Ulster issues its own. Building control, licensing, environmental health and postal numbering are a council certificate: Belfast City Council for a Belfast home, on its own line. From 1 April 2026, [Ards and North Down](https://www.ardsandnorthdown.gov.uk/article/1372/Property-Certificate-Applications) and [Causeway Coast and Glens](https://causewaycoastandglens.gov.uk/live/health-and-built-environment/building-control/allied-services/property-certificates) publish £100 for a standard 10-year search, £135 back to 1973 and £43 for a follow-up. Causeway calls this the scale agreed with the Law Society of Northern Ireland. Ask for Belfast City Council's figure.
 
-Northern Ireland pays Stamp Duty Land Tax on England's bands. Wales uses Land Transaction Tax and Scotland uses Land and Buildings Transaction Tax. [The three taxes](/blog/stamp-duty-sdlt-ltt-lbtt-compared/).
+Northern Ireland pays Stamp Duty Land Tax on England's bands. Wales uses Land Transaction Tax and Scotland uses Land and Buildings Transaction Tax. Look up the Land Registry NI fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/). [The three taxes](/blog/stamp-duty-sdlt-ltt-lbtt-compared/).
 
 Where the home will be your only residential property, [GOV.UK](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates) gives these rates, checked December 2026.
 

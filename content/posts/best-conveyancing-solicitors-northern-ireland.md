@@ -5,7 +5,7 @@ short: Top-rated NI conveyancers
 description: "Best-reviewed conveyancing solicitors in Belfast, Derry, Lisburn and Newry, with Google ratings and what clients praise. Ratings checked in November 2026."
 summary: "The best-reviewed conveyancing solicitors in Northern Ireland, on Google ratings checked in November 2026, include Boyd Rice, O'Hare and MKB Law in Belfast, Hasson & Company and Dickson & McNulty in Derry~Londonderry, Skelton Callender, Donaldson McConnell and Reid & Co in Lisburn, and Luke Curran & Co. and McShanes in Newry. Compare the full quote, including VAT and disbursements, before you instruct."
 date: 2026-11-16
-updated: 2026-12-03
+updated: 2026-12-20
 category: conveyancing
 nations: [Northern Ireland]
 service: purchase
@@ -151,7 +151,7 @@ A quote for a purchase in Northern Ireland should show the full bill. Ask the so
 - Stamp Duty Land Tax, paid to HMRC
 - extras, such as an older title still in the Registry of Deeds, a mortgage, or a new build
 
-Solicitors in Northern Ireland are regulated by the Law Society of Northern Ireland. A firm qualified only in England and Wales cannot act on a purchase there. Most titles are at Land Registry NI, through Land & Property Services, and some older titles are still in the Registry of Deeds. Buyers in Northern Ireland pay Stamp Duty Land Tax to HMRC, as buyers in England do. [Conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/) explains a quote, and [Stamp Duty, Land Transaction Tax and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) sets the three UK property taxes side by side. [Compare conveyancing fees in Northern Ireland](/conveyancing/northern-ireland/) before you choose.
+Solicitors in Northern Ireland are regulated by the Law Society of Northern Ireland. A firm qualified only in England and Wales cannot act on a purchase there. Most titles are at Land Registry NI, through Land & Property Services, and some older titles are still in the Registry of Deeds. Buyers in Northern Ireland pay Stamp Duty Land Tax to HMRC, as buyers in England do. Work out that tax in the [Stamp Duty calculator for Northern Ireland](/tools/stamp-duty-calculator-northern-ireland/), the registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), and the total in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/). [Conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/) explains a quote, and [Stamp Duty, Land Transaction Tax and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) sets the three UK property taxes side by side. [Compare conveyancing fees in Northern Ireland](/conveyancing/northern-ireland/) before you choose.
 
 ## How did we choose these firms?
 

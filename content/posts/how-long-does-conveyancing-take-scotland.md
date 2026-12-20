@@ -5,14 +5,14 @@ short: Conveyancing times in Scotland
 description: "How long conveyancing takes in Scotland, from noting interest and missives to the agreed date of entry, and the things that can slow a purchase or sale."
 summary: Scotland publishes no single average for how long conveyancing takes. The date you get the keys is the date of entry agreed in the missives, and the contract becomes binding when those missives are concluded, which can be before you move.
 date: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-20
 category: conveyancing
 nations: [Scotland]
 service: purchase
 ---
 Scotland has no single official average for how long conveyancing takes. Timing is driven by noting interest and any closing date, the offer, the missives, and the date of entry agreed in the missives. This applies to homes in Scotland.
 
-You take possession at settlement, usually on that date of entry ([offers](https://www.mygov.scot/buy-home/make-offer) and [settlement](https://www.mygov.scot/buy-home/settlement)). Missives bind you earlier. [Buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/) sets out the steps, and [conveyancing costs in Scotland](/blog/conveyancing-costs-scotland/) the official charges.
+You take possession at settlement, usually on that date of entry ([offers](https://www.mygov.scot/buy-home/make-offer) and [settlement](https://www.mygov.scot/buy-home/settlement)). Missives bind you earlier. [Buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/) sets out the steps, and [conveyancing costs in Scotland](/blog/conveyancing-costs-scotland/) the official charges. Work out LBTT in the [LBTT calculator for Scotland](/tools/stamp-duty-calculator-scotland/), and add your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/).
 
 ## How long do missives take to conclude?
 

@@ -5,14 +5,14 @@ short: Conveyancing quotes explained
 description: "What a conveyancing quote in England and Wales should show: the legal fee, supplements, disbursements, VAT, and Stamp Duty or Welsh Land Transaction Tax."
 summary: "A conveyancing quote in England or Wales should show the legal fee, any supplements, the disbursements, VAT, and the property tax. Stamp Duty Land Tax applies in England and Land Transaction Tax in Wales, and the tax does not change with the firm. The contract rate is separate: it is the interest rate in the sale contract if completion is late. The Law Society rate is 8% from 5 November 2026."
 date: 2026-11-13
-updated: 2026-12-15
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales]
 service: purchase
 ---
 A conveyancing quote in England or Wales should show the legal fee, any supplements, the disbursements, VAT, and the property tax. The tax is Stamp Duty Land Tax in England and Land Transaction Tax in Wales, and it is the same whichever firm you instruct.
 
-The legal fee is the part that differs. You can [compare conveyancing fees](/conveyancing/) with VAT and the disbursements each firm has listed. Figures below were checked in December 2026.
+The legal fee is the part that differs. Add your quote to the official tax and Land Registry fee in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees](/conveyancing/) with VAT and the disbursements each firm has listed. Figures below were checked in December 2026.
 
 ## What is included in a conveyancing quote?
 
@@ -34,9 +34,9 @@ Under the [SRA Transparency Rules](https://www.sra.org.uk/solicitors/standards-r
 
 Scale 1 of the [Land Registration Fee Order 2024](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees), in force since 9 December 2024, is shared by England and Wales. An electronic transfer of a whole registered title is £150 at £200,001 to £500,000, and £330 by post. Other bands are on that page. A new lease, or a transfer of part, pays the postal rate even if filed online. A mortgage sent with the transfer, or before that application is completed, has no separate fee. [HM Land Registry](https://www.gov.uk/guidance/hm-land-registry-information-services-fees) says its statutory fees are not subject to VAT, which covers that registration fee and the copy, search and [£15 local land charges](https://www.gov.uk/guidance/hm-land-registry-local-land-charges-fees) lines above. VAT on the legal fee is 20%. A council that still keeps its own register charges its own search fee.
 
-In England, [Stamp Duty Land Tax](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates) on your only home is 0% to £125,000, 2% to £250,000, 5% to £925,000, 10% to £1.5 million and 12% above that. GOV.UK's £295,000 example is £4,750. First-time buyers pay nothing to £300,000 and 5% to £500,000. Above £500,000 the relief is lost, and the £500,000 example is £10,000. Another home usually adds 5 percentage points. See [first-time buyer conveyancing costs](/blog/first-time-buyer-conveyancing-costs/).
+In England, [Stamp Duty Land Tax](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates) on your only home is 0% to £125,000, 2% to £250,000, 5% to £925,000, 10% to £1.5 million and 12% above that. GOV.UK's £295,000 example is £4,750. First-time buyers pay nothing to £300,000 and 5% to £500,000. Above £500,000 the relief is lost, and the £500,000 example is £10,000. Another home usually adds 5 percentage points. Work out the tax in the [Stamp Duty calculator for England](/tools/stamp-duty-calculator-england/). See [first-time buyer conveyancing costs](/blog/first-time-buyer-conveyancing-costs/).
 
-Wales charges [Land Transaction Tax](https://www.gov.wales/land-transaction-tax-rates-and-bands). From 10 October 2022 a main home is 0% to £225,000, 6% to £400,000, 7.5% to £750,000, 10% to £1.5 million and 12% above that. GOV.WALES puts a £280,000 house at £3,300. That page has no separate first-time buyer table. Higher rates can apply from 11 December 2024 if you already own a home. Use the [stamp duty calculator](/tools/stamp-duty-calculator/) and [SDLT, LTT and LBTT compared](/blog/stamp-duty-sdlt-ltt-lbtt-compared/).
+Wales charges [Land Transaction Tax](https://www.gov.wales/land-transaction-tax-rates-and-bands). From 10 October 2022 a main home is 0% to £225,000, 6% to £400,000, 7.5% to £750,000, 10% to £1.5 million and 12% above that. GOV.WALES puts a £280,000 house at £3,300. That page has no separate first-time buyer table. Higher rates can apply from 11 December 2024 if you already own a home. Use the [Land Transaction Tax calculator for Wales](/tools/stamp-duty-calculator-wales/) and [SDLT, LTT and LBTT compared](/blog/stamp-duty-sdlt-ltt-lbtt-compared/). Look up the registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
 
 ## What is the contract rate in conveyancing?
 

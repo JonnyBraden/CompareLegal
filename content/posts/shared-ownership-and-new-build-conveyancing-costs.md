@@ -5,7 +5,7 @@ short: Shared ownership and new builds
 description: "Why shared-ownership and new-build conveyancing quotes are higher, and which Land Registry fees and SDLT or LTT choices are listed with the legal fee."
 summary: Shared-ownership and new-build quotes are higher because the legal work is heavier, not because of an official surcharge. A shared-ownership purchase is usually a lease, with a landlord and a tax choice. A new build adds a developer contract and a new title. Compare the total, including VAT and disbursements.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
@@ -25,7 +25,7 @@ Checked 21 November 2026. The legal fee is set by the firm. The lines below are 
 | Property tax | SDLT in England and Northern Ireland, with a choice of paying on the share or on the market value. LTT in Wales has its own election. LBTT in Scotland. | The normal tax on the price you pay. No special new-build rate. |
 | Searches and identity checks | As on any purchase, and they should be itemised. | As on any purchase. A new site can need extra searches, such as planning or mining. |
 
-The HM Land Registry bands are in the [registration services fees](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees) under the Land Registration Fee Order 2024, in force since 9 December 2024. For a lease, or any application that does not get the electronic reduction, the fee in the £200,001 to £500,000 band is £330. A transfer of the whole of a title that is already registered, lodged electronically, is £150 in that band. The quote should say which column it has used.
+The HM Land Registry bands are in the [registration services fees](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees) under the Land Registration Fee Order 2024, in force since 9 December 2024. For a lease, or any application that does not get the electronic reduction, the fee in the £200,001 to £500,000 band is £330. A transfer of the whole of a title that is already registered, lodged electronically, is £150 in that band. The quote should say which column it has used. Look up the fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), and choose the postal or paper rate where a lease does not get the electronic reduction.
 
 ## Why is shared-ownership conveyancing more work?
 
@@ -60,7 +60,7 @@ The developer's contract is not the form used on a second-hand house, and the de
 
 Snagging, the list of finishes to put right, is between you and the developer. It is not what the legal fee is for, though the contract may limit when you can raise those points.
 
-A new lease is registered on the higher HM Land Registry column, as the table above says. In Northern Ireland a new title is registered under the 2014 Fees Order, on the value of the estate. In Scotland the fee is Registers of Scotland's, and the tax is LBTT.
+A new lease is registered on the higher HM Land Registry column, as the table above says. In Northern Ireland a new title is registered under the 2014 Fees Order, on the value of the estate. In Scotland the fee is Registers of Scotland's, and the tax is LBTT. For a standard new-build purchase, not a shared-ownership tax election, work out the ordinary tax in the calculator for the nation where the home is: [England](/tools/stamp-duty-calculator-england/), [Scotland](/tools/stamp-duty-calculator-scotland/), [Wales](/tools/stamp-duty-calculator-wales/) or [Northern Ireland](/tools/stamp-duty-calculator-northern-ireland/). Add your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/).
 
 None of this is a reason to pick the lowest legal fee without reading what is excluded. A new-build file still has to catch a rentcharge or a planning condition. [Questions to ask before you instruct](/blog/questions-to-ask-before-instructing-a-solicitor/) covers fixed fees and what would make them rise.
 

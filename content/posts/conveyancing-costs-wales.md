@@ -5,12 +5,12 @@ short: Conveyancing costs in Wales
 description: "Conveyancing costs in Wales: the legal fee, VAT and disbursements, plus Land Transaction Tax, which replaces stamp duty and has no first-time buyer relief."
 summary: Conveyancing in Wales follows the same legal steps as England, but buyers pay Land Transaction Tax to the Welsh Revenue Authority rather than Stamp Duty Land Tax. There is no separate first-time buyer relief: on a main home, no Land Transaction Tax is due on the first £225,000, whoever the buyer is.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-20
 category: conveyancing
 nations: [Wales]
 service: purchase
 ---
-Conveyancing in Wales uses the same legal steps as England: searches, an exchange of contracts, completion, and registration at HM Land Registry. The tax is different. Buyers pay Land Transaction Tax to the Welsh Revenue Authority, not Stamp Duty Land Tax to HMRC. There is no separate first-time buyer relief. On a main home, the nil-rate band of £225,000 applies to every buyer. The solicitor's or licensed conveyancer's fee is set by the firm. You can [compare conveyancing fees in Wales](/conveyancing/wales/) with VAT and disbursements in the total.
+Conveyancing in Wales uses the same legal steps as England: searches, an exchange of contracts, completion, and registration at HM Land Registry. The tax is different. Buyers pay Land Transaction Tax to the Welsh Revenue Authority, not Stamp Duty Land Tax to HMRC. There is no separate first-time buyer relief. On a main home, the nil-rate band of £225,000 applies to every buyer. The solicitor's or licensed conveyancer's fee is set by the firm. Work out the tax in the [Land Transaction Tax calculator for Wales](/tools/stamp-duty-calculator-wales/), add your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees in Wales](/conveyancing/wales/) with VAT and disbursements in the total.
 
 A solicitor or licensed conveyancer qualified in England and Wales can act on a Welsh property, wherever their office is. Both are regulated, solicitors by the [Solicitors Regulation Authority](https://www.sra.org.uk/solicitors/resources/transparency/) and licensed conveyancers by the [Council for Licensed Conveyancers](https://www.clc-uk.org/).
 
@@ -31,7 +31,7 @@ Land Transaction Tax sits alongside that bill. It is the same whichever firm you
 | HM Land Registry fee | HM Land Registry, on a scale by price. Wales uses the same registry as England |
 | Land Transaction Tax | The Welsh Revenue Authority, on the bands below |
 
-Because Wales and England share HM Land Registry, the registration fee is the same scale. Under the [Land Registration Fee Order 2024](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees), a transfer of the whole of a registered title for between £200,001 and £500,000 costs **£150** if the application is electronic, or **£330** by post. Checked 21 November 2026.
+Because Wales and England share HM Land Registry, the registration fee is the same scale. Under the [Land Registration Fee Order 2024](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees), a transfer of the whole of a registered title for between £200,001 and £500,000 costs **£150** if the application is electronic, or **£330** by post. Checked 21 November 2026. Look up another price in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
 
 ## How Land Transaction Tax works
 
@@ -49,7 +49,7 @@ The Welsh Government's own example is a house bought for £280,000: nothing on t
 
 On a £300,000 main home the same bands give nothing on £225,000 and 6% on £75,000, so **£4,500**. A buyer in England pays Stamp Duty Land Tax of £5,000 on the same price, or nothing if they qualify for first-time buyer relief. Wales has no equivalent relief, so a first-time buyer pays the £4,500 as well. At higher prices the Welsh 6% and 7.5% bands can come out higher than England. [SDLT, LTT and LBTT compared](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) puts the three taxes side by side, and [conveyancing costs in England](/blog/conveyancing-costs-england/) shows the English calculation.
 
-Use the [Welsh Revenue Authority calculator](https://www.gov.wales/land-transaction-tax-calculator) for a figure of your own. The return is due within 30 days of completion, and your conveyancer will usually file it.
+For a figure of your own, use the [Land Transaction Tax calculator for Wales](/tools/stamp-duty-calculator-wales/). The Welsh Revenue Authority also publishes a [Land Transaction Tax calculator](https://www.gov.wales/land-transaction-tax-calculator). The return is due within 30 days of completion, and your conveyancer will usually file it.
 
 ### Higher rates if you already own a home
 

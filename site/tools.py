@@ -9,7 +9,8 @@ import calc
 
 R = calc.R
 CHECKED = R['checked']
-TOOLS_DATE = CHECKED
+# Sitemap lastmod for calculator pages. Bump when the page copy or links change.
+TOOLS_DATE = '2026-12-20'
 
 
 def gbp(n):
@@ -152,6 +153,7 @@ def pages():
         ('Why is stamp duty different in Scotland and Wales?', 'Property tax on home purchases is devolved. England and Northern Ireland use Stamp Duty Land Tax, Scotland uses Land and Buildings Transaction Tax and Wales uses Land Transaction Tax, each with its own bands and reliefs.'),
         ('Which nation is cheapest for first-time buyers?', 'It depends on the price. England and Northern Ireland charge nothing up to £300,000 for first-time buyers but give no relief above £500,000. Scotland gives relief at any price but charges from £175,000. Wales has no first-time buyer relief, but nothing is due on the first £225,000.'),
         ('Which tax applies to my purchase?', 'The tax depends on where the property is, not where you live. A home in Scotland is charged LBTT and a home in Wales LTT, whoever buys it.'),
+        ('Does this calculator cover Northern Ireland?', 'Yes. Northern Ireland uses Stamp Duty Land Tax at the same rates as England, including first-time buyer relief. The England and Northern Ireland column is the figure for a home in either nation.'),
     ]
     reg_note = lambda p: f'{gbp(calc.hmlr(p))} (England and Wales, online), {gbp(calc.ros(p))} (Scotland) and {gbp(calc.lrni(p))} (Northern Ireland, electronic)'
     conv_ref = table(['Price', 'England', 'Wales', 'Scotland', 'Northern Ireland'],
@@ -221,15 +223,15 @@ def pages():
              explain=f'<h2>Stamp Duty rates in Northern Ireland</h2><p>Northern Ireland uses the same Stamp Duty Land Tax bands as England.</p>{eng_rates}<h3>First-time buyer rates</h3>{ftb_rates}<h2>Land Registry NI fees</h2><p>Land &amp; Property Services charges a fee to register the transfer, set by the value of the property under the Land Registry (Fees) Order (Northern Ireland) 2014.</p>{nit}<h2>Stamp Duty and Land Registry fees on common prices</h2>{ni_ref}',
              faqs=ni_faqs, sources=['sdlt', 'lrni'], guides=G('conveyancing-costs-northern-ireland', 'conveyancing-solicitors-belfast', 'stamp-duty-sdlt-ltt-lbtt-compared'),
              tools=['sdlt-england', 'conveyancing-cost', 'land-registry-fee', 'stamp-duty-uk']),
-        dict(id='stamp-duty-uk', path='/tools/stamp-duty-calculator/', title='Stamp Duty Calculator UK: England, Scotland and Wales',
-             h1='Stamp duty calculator: compare England, Scotland and Wales', short='Stamp duty calculator: UK',
-             desc='Work out stamp duty on a home in England, Scotland or Wales: SDLT, LBTT or LTT, with first-time buyer and second home rates. Official rates checked Dec 2026.',
+        dict(id='stamp-duty-uk', path='/tools/stamp-duty-calculator/', title='Stamp Duty Calculator UK: England, Scotland, Wales, NI',
+             h1='Stamp duty calculator: compare England, Scotland, Wales and Northern Ireland', short='Stamp duty calculator: UK',
+             desc='Compare stamp duty on a home in England, Scotland, Wales or Northern Ireland: SDLT, LBTT or LTT, with first-time buyer and second home rates. Checked Dec 2026.',
              lede='See the tax on the same price in every UK nation: Stamp Duty Land Tax in England and Northern Ireland, LBTT in Scotland and Land Transaction Tax in Wales.',
              kind='compare', nation=None, area=['England', 'Scotland', 'Wales', 'Northern Ireland'],
              fields=price_input() + radios('buyer', BUYERS, 'Who is buying?'),
              answer=uk_answer,
-             explain=f'<h2>Stamp duty in each nation on common prices</h2><p>For someone moving home (standard rates). Use the nation calculators for first-time buyer and second home rates.</p>{uk_ref}',
-             faqs=uk_faqs, sources=['sdlt', 'lbtt', 'ltt'], guides=G('stamp-duty-sdlt-ltt-lbtt-compared', 'first-time-buyer-conveyancing-costs'),
+             explain=f'<h2>Which tax applies where the home is</h2><p>The tax follows the property, not where you live. England and Northern Ireland charge Stamp Duty Land Tax to HMRC. Scotland charges Land and Buildings Transaction Tax to Revenue Scotland. Wales charges Land Transaction Tax to the Welsh Revenue Authority. Each tax uses its own bands, so the same price is not the same bill.</p><p>This page compares the three taxes at one price. For first-time buyer relief, second-home rates and the non-UK resident surcharge, use the calculator for that nation: <a href="/tools/stamp-duty-calculator-england/">England</a>, <a href="/tools/stamp-duty-calculator-scotland/">Scotland</a>, <a href="/tools/stamp-duty-calculator-wales/">Wales</a> or <a href="/tools/stamp-duty-calculator-northern-ireland/">Northern Ireland</a>.</p><h2>Stamp duty in each nation on common prices</h2><p>For someone moving home (standard rates). Use the nation calculators for first-time buyer and second home rates.</p>{uk_ref}',
+             faqs=uk_faqs, sources=['sdlt', 'lbtt', 'ltt'], guides=G('stamp-duty-sdlt-ltt-lbtt-compared', 'first-time-buyer-conveyancing-costs', 'conveyancing-costs-england', 'conveyancing-costs-wales', 'conveyancing-costs-scotland', 'conveyancing-costs-northern-ireland'),
              tools=['sdlt-england', 'lbtt-scotland', 'ltt-wales', 'sdlt-ni']),
         dict(id='conveyancing-cost', path='/tools/conveyancing-cost-calculator/', title='Conveyancing Cost Calculator: Your Total Cost',
              h1='Conveyancing cost calculator: what you will pay in total', short='Conveyancing cost calculator',
@@ -252,11 +254,11 @@ def pages():
              answer=conv_answer,
              explain=f'<h2>What goes into the total</h2><ul><li><b>Property tax</b>: Stamp Duty Land Tax in England and Northern Ireland, LBTT in Scotland and Land Transaction Tax in Wales, from the official rates.</li><li><b>Land Registry fee</b>: HM Land Registry Scale 1 in England and Wales, the Registers of Scotland fee, or the Land Registry NI fee, from the official tables.</li><li><b>Your quote</b>: the legal fee you enter, VAT at 20% on it, and any searches or other items you enter. We never fill these in for you.</li></ul><h2>Official costs of buying, before legal fees</h2><p>Property tax plus the Land Registry fee for someone moving home (online or electronic Land Registry application).</p>{conv_ref}',
              faqs=conv_faqs, sources=['sdlt', 'lbtt', 'ltt', 'hmlr', 'ros', 'lrni'],
-             guides=G('conveyancing-disbursements-explained', 'conveyancing-quote-explained-england-wales', 'conveyancing-costs-england', 'conveyancing-costs-scotland'),
+             guides=G('conveyancing-disbursements-explained', 'conveyancing-quote-explained-england-wales', 'conveyancing-costs-england', 'conveyancing-costs-scotland', 'conveyancing-costs-wales', 'conveyancing-costs-northern-ireland'),
              tools=['stamp-duty-uk', 'land-registry-fee', 'sdlt-england', 'lbtt-scotland']),
-        dict(id='land-registry-fee', path='/tools/land-registry-fee-calculator/', title='Land Registry Fee Calculator (England, Scotland, NI)',
-             h1='Land Registry fee calculator', short='Land Registry fee calculator',
-             desc='Find the Land Registry fee on a purchase: HM Land Registry Scale 1 (England, Wales), Registers of Scotland fees and Land Registry NI fees. Checked Dec 2026.',
+        dict(id='land-registry-fee', path='/tools/land-registry-fee-calculator/', title='Land Registry Fee Calculator: England, Wales, Scotland, NI',
+             h1='Land Registry fee calculator for England, Wales, Scotland and Northern Ireland', short='Land Registry fee calculator',
+             desc='Find the Land Registry fee on a purchase: HM Land Registry Scale 1 (England and Wales), Registers of Scotland fees and Land Registry NI fees. Checked Dec 2026.',
              lede='Find the fee to register a purchase, a gift or a mortgage with HM Land Registry in England and Wales, Registers of Scotland, or Land Registry NI.',
              kind='land', nation=None, area=['England', 'Wales', 'Scotland', 'Northern Ireland'],
              fields=select('nation', [('england', 'England and Wales'), ('scotland', 'Scotland'), ('ni', 'Northern Ireland')], 'Where is the property?')
@@ -265,7 +267,7 @@ def pages():
              + radios('method', [('portal', 'Online (portal or electronic lodgement)'), ('post', 'By post or on paper')], 'How is the application made?', show='england ni'),
              answer=lr_answer,
              explain=f'<h2>HM Land Registry fees (England and Wales)</h2><h3>Scale 1: sales for money</h3>{hm1}<p>The fee is based on the price including any VAT.</p><h3>Scale 2: gifts, mortgages and other applications</h3>{hm2}<h2>Registers of Scotland fees</h2>{rost}<p>An extra £80 is charged for each additional title sheet. A standard security (mortgage) is £80 per title sheet, and discharging one is £80, or £60 through the digital discharge service.</p><h2>Land Registry NI fees</h2>{nit}<p>Registering a mortgage charge is £110, or £90 lodged electronically, and releasing a charge is £20.</p><h2>Land Registry fees on common prices</h2>{lr_ref}',
-             faqs=lr_faqs, sources=['hmlr', 'ros', 'lrni'], guides=G('conveyancing-disbursements-explained', 'transfer-of-equity-solicitor-fees', 'conveyancing-costs-northern-ireland'),
+             faqs=lr_faqs, sources=['hmlr', 'ros', 'lrni'], guides=G('conveyancing-disbursements-explained', 'transfer-of-equity-solicitor-fees', 'conveyancing-costs-england', 'conveyancing-costs-wales', 'conveyancing-costs-scotland', 'conveyancing-costs-northern-ireland', 'remortgage-legal-fees'),
              tools=['conveyancing-cost', 'stamp-duty-uk', 'sdlt-england', 'lbtt-scotland']),
     ]
 
@@ -277,13 +279,33 @@ GUIDE_TOOLS = {
     'conveyancing-costs-wales': ['ltt-wales', 'conveyancing-cost', 'land-registry-fee'],
     'conveyancing-costs-scotland': ['lbtt-scotland', 'conveyancing-cost', 'land-registry-fee'],
     'conveyancing-costs-northern-ireland': ['sdlt-ni', 'conveyancing-cost', 'land-registry-fee'],
-    'first-time-buyer-conveyancing-costs': ['sdlt-england', 'lbtt-scotland', 'ltt-wales', 'conveyancing-cost'],
+    'first-time-buyer-conveyancing-costs': ['sdlt-england', 'sdlt-ni', 'lbtt-scotland', 'ltt-wales', 'conveyancing-cost'],
     'conveyancing-disbursements-explained': ['conveyancing-cost', 'land-registry-fee'],
-    'conveyancing-quote-explained-england-wales': ['conveyancing-cost', 'sdlt-england', 'ltt-wales'],
-    'conveyancing-solicitors-belfast': ['sdlt-ni', 'conveyancing-cost'],
-    'transfer-of-equity-solicitor-fees': ['land-registry-fee', 'stamp-duty-uk'],
-    'buying-a-house-in-scotland-conveyancing': ['lbtt-scotland', 'conveyancing-cost'],
-    'shared-ownership-and-new-build-conveyancing-costs': ['stamp-duty-uk', 'conveyancing-cost'],
+    'conveyancing-quote-explained-england-wales': ['conveyancing-cost', 'sdlt-england', 'ltt-wales', 'land-registry-fee'],
+    'conveyancing-solicitors-belfast': ['sdlt-ni', 'conveyancing-cost', 'land-registry-fee'],
+    'transfer-of-equity-solicitor-fees': ['land-registry-fee'],
+    'buying-a-house-in-scotland-conveyancing': ['lbtt-scotland', 'conveyancing-cost', 'land-registry-fee'],
+    'shared-ownership-and-new-build-conveyancing-costs': ['stamp-duty-uk', 'conveyancing-cost', 'land-registry-fee'],
+    'remortgage-legal-fees': ['land-registry-fee'],
+    'selling-a-house-solicitor-fees': ['conveyancing-cost'],
+    'lease-extension-solicitor-fees': ['land-registry-fee'],
+    'do-i-need-a-solicitor-to-sell-my-house-in-scotland': ['land-registry-fee', 'conveyancing-cost'],
+    'online-conveyancing-vs-local-solicitor': ['conveyancing-cost', 'stamp-duty-uk'],
+    'best-conveyancing-solicitors-england': ['sdlt-england', 'conveyancing-cost', 'land-registry-fee'],
+    'best-conveyancing-solicitors-wales': ['ltt-wales', 'conveyancing-cost', 'land-registry-fee'],
+    'best-conveyancing-solicitors-scotland': ['lbtt-scotland', 'conveyancing-cost', 'land-registry-fee'],
+    'best-conveyancing-solicitors-northern-ireland': ['sdlt-ni', 'conveyancing-cost', 'land-registry-fee'],
+    'how-long-does-conveyancing-take': ['conveyancing-cost', 'stamp-duty-uk'],
+    'how-long-does-conveyancing-take-scotland': ['lbtt-scotland', 'conveyancing-cost'],
+}
+
+# Calculators that belong on a conveyancing service or nation hub.
+HUB_TOOLS = {
+    None: ['stamp-duty-uk', 'conveyancing-cost', 'land-registry-fee', 'sdlt-england', 'lbtt-scotland', 'ltt-wales', 'sdlt-ni'],
+    'England': ['sdlt-england', 'conveyancing-cost', 'land-registry-fee'],
+    'Wales': ['ltt-wales', 'conveyancing-cost', 'land-registry-fee'],
+    'Scotland': ['lbtt-scotland', 'conveyancing-cost', 'land-registry-fee'],
+    'Northern Ireland': ['sdlt-ni', 'conveyancing-cost', 'land-registry-fee'],
 }
 
 
@@ -294,6 +316,39 @@ def tool_links_html(slug, e):
         return ''
     items = ''.join(f'<li><a href="{by[i]["path"]}">{e(by[i]["short"])}</a></li>' for i in ids)
     return f'<div class="sidetools"><p class="eyebrow">Calculate it</p><ul>{items}</ul></div>'
+
+
+def hub_calc_html(area, nation, e):
+    """In-content calculator links for a conveyancing service or nation hub."""
+    if area != 'conveyancing':
+        return ''
+    by = {t['id']: t for t in pages()}
+    ids = HUB_TOOLS.get(nation)
+    if not ids:
+        return ''
+    items = ''.join(f'<li><a href="{by[i]["path"]}">{e(by[i]["h1"])}</a></li>' for i in ids)
+    if nation:
+        heading = f'Work out the official costs in {nation}'
+        intro = f'The legal fee differs between firms. Stamp duty or its equivalent, and the Land Registry fee, do not. Use the calculators for a home in {nation} before you compare quotes.'
+    else:
+        heading = 'Work out stamp duty, Land Registry fees and the total cost'
+        intro = 'The tax and the Land Registry fee are set by law, so they are the same whichever firm you use. Work those figures out first, then compare the legal fee.'
+    return f'''<section class="band"><div class="wrap narrow prose">
+  <h2>{e(heading)}</h2>
+  <p>{e(intro)}</p>
+  <ul>{items}</ul>
+</div></section>'''
+
+
+def category_calc_html(e):
+    by = {t['id']: t for t in pages()}
+    ids = HUB_TOOLS[None]
+    items = ''.join(f'<li><a href="{by[i]["path"]}">{e(by[i]["h1"])}</a></li>' for i in ids)
+    return f'''<section class="band alt"><div class="wrap narrow prose">
+  <h2>Calculators for the official costs</h2>
+  <p>Stamp duty, LBTT, Land Transaction Tax and Land Registry fees do not change with the firm. Use a calculator for the nation where the home is, then compare conveyancing quotes on the legal total.</p>
+  <ul>{items}</ul>
+</div></section>'''
 
 
 def build(sg):
@@ -311,6 +366,8 @@ def build(sg):
         if missing:
             raise SystemExit(f'tools: {t["id"]} links to missing guides {missing}')
         guide_cards = ''.join(sg.post_card(p) for p in guides)
+        guide_links = ', '.join(f'<a href="{p["url"]}">{e(p["short"])}</a>' for p in guides)
+        related_prose = f'<p>For the legal fee and the rest of the bill, read {guide_links}.</p>' if guides else ''
         tool_cards = ''.join(f'<a class="card" href="{by[i]["path"]}"><p class="eyebrow">Calculator</p><h3>{e(by[i]["h1"])}</h3><p class="muted">{e(by[i]["lede"])}</p></a>' for i in t['tools'])
         initial = f'<p class="calc-sub">{e(t["answer"])}</p>'
         body = f'''<section class="pagehead"><div class="wrap narrow">
@@ -323,6 +380,7 @@ def build(sg):
 <section class="band alt"><div class="wrap narrow prose">
   <div class="answer"><p class="eyebrow">Short answer</p><p>{e(t['answer'])}</p></div>
   {t['explain']}
+  {related_prose}
   {sources_html(t['sources'], e)}
   <p class="disclaimer">This calculator gives an estimate from the official rates on the date shown. It is not tax or legal advice: reliefs and surcharges depend on your circumstances, so check with your solicitor or the official source before you rely on a figure.</p>
 </div></section>

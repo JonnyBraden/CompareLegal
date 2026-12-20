@@ -5,14 +5,14 @@ short: Stamp duty across the UK
 description: "England and Northern Ireland use Stamp Duty Land Tax, Wales uses Land Transaction Tax and Scotland uses LBTT. Compare nil-rate bands, reliefs and extra rates."
 summary: England and Northern Ireland use Stamp Duty Land Tax, collected by HMRC. Wales uses Land Transaction Tax, collected by the Welsh Revenue Authority. Scotland uses Land and Buildings Transaction Tax, collected by Revenue Scotland. On a main home the nil-rate band is £125,000 in England and Northern Ireland, £225,000 in Wales and £145,000 in Scotland. The tax is separate from the solicitor's fee.
 date: 2026-11-13
-updated: 2026-11-24
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
 ---
 England and Northern Ireland use Stamp Duty Land Tax, which HMRC collects. Wales uses Land Transaction Tax, collected by the Welsh Revenue Authority, and Scotland uses Land and Buildings Transaction Tax, collected by Revenue Scotland.
 
-The same price is not the same bill. The tax does not change with the firm, and it is not the legal fee. Your solicitor or conveyancer normally files the return and pays it from your money. Compare the legal work on its own: [England](/blog/conveyancing-costs-england/), [Wales](/blog/conveyancing-costs-wales/), [Scotland](/blog/conveyancing-costs-scotland/), [Northern Ireland](/blog/conveyancing-costs-northern-ireland/), or [compare conveyancing fees](/conveyancing/).
+The same price is not the same bill. The tax does not change with the firm, and it is not the legal fee. Your solicitor or conveyancer normally files the return and pays it from your money. Compare the three taxes at one price in the [UK stamp duty calculator](/tools/stamp-duty-calculator/), or use the calculator for the nation where the home is: [England](/tools/stamp-duty-calculator-england/), [Scotland](/tools/stamp-duty-calculator-scotland/), [Wales](/tools/stamp-duty-calculator-wales/) or [Northern Ireland](/tools/stamp-duty-calculator-northern-ireland/). Then compare the legal work on its own: [England](/blog/conveyancing-costs-england/), [Wales](/blog/conveyancing-costs-wales/), [Scotland](/blog/conveyancing-costs-scotland/), [Northern Ireland](/blog/conveyancing-costs-northern-ireland/), or [compare conveyancing fees](/conveyancing/).
 
 ## Which property tax applies in each UK nation?
 
@@ -44,7 +44,7 @@ Rates where this will be your only residential property, from [GOV.UK](https://w
 | £925,001 to £1.5 million | 10% |
 | Above £1.5 million | 12% |
 
-GOV.UK's example of a house bought in April 2025 for £295,000 is **£4,750**.
+GOV.UK's example of a house bought in April 2025 for £295,000 is **£4,750**. Work out another price in the [Stamp Duty calculator for England](/tools/stamp-duty-calculator-england/) or the [Stamp Duty calculator for Northern Ireland](/tools/stamp-duty-calculator-northern-ireland/).
 
 ### Wales
 
@@ -58,7 +58,7 @@ GOV.UK's example of a house bought in April 2025 for £295,000 is **£4,750**.
 | Over £750,000 up to and including £1,500,000 | 10% |
 | Over £1,500,000 | 12% |
 
-The published example of a house at £280,000 is **£3,300**.
+The published example of a house at £280,000 is **£3,300**. Work out another price in the [Land Transaction Tax calculator for Wales](/tools/stamp-duty-calculator-wales/).
 
 ### Scotland
 
@@ -72,7 +72,7 @@ The published example of a house at £280,000 is **£3,300**.
 | £325,001 to £750,000 | 10% |
 | Over £750,000 | 12% |
 
-Revenue Scotland's example of a purchase at £235,000 is **£1,800**.
+Revenue Scotland's example of a purchase at £235,000 is **£1,800**. Work out another price in the [LBTT calculator for Scotland](/tools/stamp-duty-calculator-scotland/).
 
 Added from those slices, a £300,000 main home is **£5,000** in England and Northern Ireland, **£4,500** in Wales and **£4,600** in Scotland (£2,500 plus £2,500; 6% of £75,000; 2% of £105,000 plus 5% of £50,000).
 

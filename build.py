@@ -43,7 +43,7 @@ static_home = f'''<div class="wrap" style="padding:40px 0">
 <h2>Guides to legal fees</h2>
 <ul>{guide_list}</ul>
 <h2>Stamp duty and conveyancing cost calculators</h2>
-<ul><li><a href="/tools/stamp-duty-calculator-england/">Stamp Duty calculator for England</a></li><li><a href="/tools/stamp-duty-calculator-scotland/">LBTT calculator for Scotland</a></li><li><a href="/tools/stamp-duty-calculator-wales/">Land Transaction Tax calculator for Wales</a></li><li><a href="/tools/stamp-duty-calculator-northern-ireland/">Stamp Duty calculator for Northern Ireland</a></li><li><a href="/tools/conveyancing-cost-calculator/">Conveyancing cost calculator</a></li><li><a href="/tools/land-registry-fee-calculator/">Land Registry fee calculator</a></li></ul>
+<ul><li><a href="/tools/stamp-duty-calculator-england/">Stamp Duty calculator for England</a></li><li><a href="/tools/stamp-duty-calculator-scotland/">LBTT calculator for Scotland</a></li><li><a href="/tools/stamp-duty-calculator-wales/">Land Transaction Tax calculator for Wales</a></li><li><a href="/tools/stamp-duty-calculator-northern-ireland/">Stamp Duty calculator for Northern Ireland</a></li><li><a href="/tools/stamp-duty-calculator/">Stamp duty calculator: compare the UK nations</a></li><li><a href="/tools/conveyancing-cost-calculator/">Conveyancing cost calculator</a></li><li><a href="/tools/land-registry-fee-calculator/">Land Registry fee calculator</a></li></ul>
 <p><a href="/blog/">All guides</a> · <a href="/tools/">All calculators</a> · <a href="/solicitors/">Find a solicitor by city</a> · <a href="/about/">About Compare Legal and how prices are compared</a></p>
 </div>'''
 assert src.count('<main id="app"></main>') == 1

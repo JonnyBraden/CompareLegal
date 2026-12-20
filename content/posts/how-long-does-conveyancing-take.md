@@ -5,14 +5,14 @@ short: How long conveyancing takes
 description: "How long conveyancing takes in England, Wales, Scotland and Northern Ireland, which official figures to trust, and what can make a purchase take longer."
 summary: There is no single UK timetable. GOV.UK says buying a home in England and Wales takes about five months on average, while the legal work itself is usually 8 to 12 weeks if nothing significant delays it, and nidirect puts a Northern Ireland purchase at around two to three months. In Scotland the moving-in date is agreed in the offer, and the contract becomes binding when missives are concluded.
 date: 2026-11-21
-updated: 2026-12-04
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
 ---
 There is no single answer to how long conveyancing takes, and the published figures measure different things. [GOV.UK](https://www.gov.uk/buying-a-home) says buying a home in England and Wales takes about five months on average, and longer if you are in a chain of buyers and sellers. That is the whole purchase, from deciding to buy through to moving in. The [Council for Licensed Conveyancers](https://www.clc-uk.org/faq/), which regulates licensed conveyancers in England and Wales, says that if there are no significant delays the conveyancing transaction itself usually takes 8 to 12 weeks. In Northern Ireland, [nidirect](https://www.nidirect.gov.uk/articles/buying-home-step-step-guide) says buying a home usually takes around two to three months. Scotland does not publish an equivalent average: the date you get the keys is the date of entry agreed in the offer, and the contract becomes binding when missives are concluded, which can be well before that date.
 
-None of these is a promise for your move. Chains, searches, leasehold packs and mortgage offers decide the pace. You can [compare conveyancing fees](/conveyancing/) while you choose who will run the file.
+None of these is a promise for your move. Chains, searches, leasehold packs and mortgage offers decide the pace. While you wait, you can work out the official costs in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/) and the [UK stamp duty calculator](/tools/stamp-duty-calculator/), then [compare conveyancing fees](/conveyancing/) as you choose who will run the file.
 
 ## What the published figures measure
 

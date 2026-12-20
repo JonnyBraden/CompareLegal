@@ -5,7 +5,7 @@ short: Online or local conveyancing
 description: "Online conveyancing is often cheaper on the headline fee for a simple purchase. A local solicitor can be better value on a harder one. Compare the full total."
 summary: Online and national conveyancers are often cheaper on the headline fee and are a sound choice for a straightforward purchase or sale. A local solicitor can be better value for a leasehold, an unregistered title, a new build, a probate sale or a long chain. Compare the full quote, including VAT and disbursements or outlays, in England, Wales, Scotland and Northern Ireland.
 date: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
@@ -31,7 +31,7 @@ A local firm often charges more, and may include a meeting, a direct line, and k
 | Suitability | Registered freehold, a simple sale, a remortgage, a short chain | Leasehold, unregistered title, new build, executors, a gifted deposit, a long chain |
 | What to check | Regulated firm, what is included, and the total with VAT and disbursements or outlays | The same total, and what the fee covers |
 
-Stamp Duty Land Tax (England and Northern Ireland), Land Transaction Tax (Wales) and Land and Buildings Transaction Tax (Scotland) are the same for every firm. The cost guides set out the bands.
+Stamp Duty Land Tax (England and Northern Ireland), Land Transaction Tax (Wales) and Land and Buildings Transaction Tax (Scotland) are the same for every firm. The cost guides set out the bands. Compare the tax at one price in the [UK stamp duty calculator](/tools/stamp-duty-calculator/), then add the legal fee in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/).
 
 ## When is a local solicitor worth paying more for?
 

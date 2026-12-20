@@ -5,12 +5,12 @@ short: Conveyancing costs in Scotland
 description: "What conveyancing costs in Scotland: solicitor fees for buying a house, VAT, outlays and LBTT, plus Registers of Scotland registration dues on a purchase."
 summary: Conveyancing costs in Scotland are the solicitor's legal fee, VAT at 20% on that fee, and outlays such as Registers of Scotland registration dues. Buyers also pay Land and Buildings Transaction Tax to Revenue Scotland. The tax is the same whichever firm you use, and there is no official scale for the legal fee.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-20
 category: conveyancing
 nations: [Scotland]
 service: purchase
 ---
-Conveyancing costs in Scotland are the solicitor's legal fee, VAT at 20% on that fee, and outlays, including Registers of Scotland registration dues. Buyers also pay Land and Buildings Transaction Tax (LBTT) to Revenue Scotland, and that tax does not change with the firm you choose. You can [compare conveyancing fees in Scotland](/conveyancing/scotland/) with VAT and outlays in the total. Offers, the Home Report and missives are covered in [buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/).
+Conveyancing costs in Scotland are the solicitor's legal fee, VAT at 20% on that fee, and outlays, including Registers of Scotland registration dues. Buyers also pay Land and Buildings Transaction Tax (LBTT) to Revenue Scotland, and that tax does not change with the firm you choose. Work out LBTT in the [LBTT calculator for Scotland](/tools/stamp-duty-calculator-scotland/), add your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees in Scotland](/conveyancing/scotland/) with VAT and outlays in the total. Offers, the Home Report and missives are covered in [buying a house in Scotland](/blog/buying-a-house-in-scotland-conveyancing/).
 
 ## What should a Scottish conveyancing quote include?
 
@@ -45,7 +45,7 @@ The Land Register fee is the price in the deed or the value, whichever is greate
 | £500,001 to £700,000 | £800 |
 | £700,001 to £1,000,000 | £930 |
 
-Prices above £1,000,000 are on that page. £250,000 and £300,000 are **£530**; £300,001 is **£660**. An extra title sheet is **£80**, except some shared plots. A standard security is **£80** per title sheet, an advance notice is **£20**, and a discharge of the seller's security is **£80**, or **£60** digitally, usually on the seller's bill. A Sasine title uses this table when the disposition is registered in the Land Register.
+Prices above £1,000,000 are on that page. £250,000 and £300,000 are **£530**; £300,001 is **£660**. An extra title sheet is **£80**, except some shared plots. A standard security is **£80** per title sheet, an advance notice is **£20**, and a discharge of the seller's security is **£80**, or **£60** digitally, usually on the seller's bill. A Sasine title uses this table when the disposition is registered in the Land Register. Look up the fee for your price in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), which includes Registers of Scotland.
 
 ## How much is Land and Buildings Transaction Tax?
 
@@ -59,7 +59,7 @@ Scotland charges LBTT. England and Northern Ireland charge Stamp Duty Land Tax, 
 | £325,001 to £750,000 | 10% |
 | Over £750,000 | 12% |
 
-Revenue Scotland's example of £235,000 is nothing on £145,000 and 2% on £90,000, so **£1,800**. The same bands make £300,000 **£4,600**: nothing on £145,000, **£2,100** at 2% and **£2,500** at 5%. The [calculator](https://revenue.scot/calculate-tax/calculate-property-transactions) covers any other price. Purchases of £40,000 or more need a return even when no tax is due. File and pay within 30 days of the day after the [effective date](https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt1001-how-tax-works/lbtt1004-effective-date), which on a standard purchase is the date of entry. Your solicitor usually files.
+Revenue Scotland's example of £235,000 is nothing on £145,000 and 2% on £90,000, so **£1,800**. The same bands make £300,000 **£4,600**: nothing on £145,000, **£2,100** at 2% and **£2,500** at 5%. For any other price, use the [LBTT calculator for Scotland](/tools/stamp-duty-calculator-scotland/). Revenue Scotland also publishes its own [LBTT calculator](https://revenue.scot/calculate-tax/calculate-property-transactions). Purchases of £40,000 or more need a return even when no tax is due. File and pay within 30 days of the day after the [effective date](https://revenue.scot/taxes/land-buildings-transaction-tax/lbtt-legislation-guidance/lbtt1001-how-tax-works/lbtt1004-effective-date), which on a standard purchase is the date of entry. Your solicitor usually files.
 
 ### What do first-time buyers pay?
 

@@ -5,7 +5,7 @@ short: Transfer of equity costs
 description: "What a transfer of equity costs in the UK: the solicitor's fee, VAT, a registration fee, and any SDLT, LTT or LBTT on cash or a mortgage share taken on."
 summary: You pay the firm's legal fee, VAT at 20% on that fee, and a registration fee. Tax may also be due on cash paid and on mortgage debt the incoming owner takes on: Stamp Duty Land Tax in England and Northern Ireland, Land Transaction Tax in Wales, and LBTT in Scotland. The solicitor's fee is set by the firm.
 date: 2026-11-21
-updated: 2026-12-01
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: remortgage
@@ -42,7 +42,7 @@ A gift is Scale 2, including a share transferred with a mortgage on the title. D
 | £500,001 to £1,000,000 | £145 | £65 |
 | £1,000,001 and over | £305 | £140 |
 
-A gift into equal shares of a £200,000 home, with £100,000 owing, is assessed on £50,000: £20 electronically or £45 by post. On divorce, a £250,000 home with a £100,000 mortgage, transferred to one owner who must pay £50,000, is assessed on £75,000, and the electronic fee is £20.
+A gift into equal shares of a £200,000 home, with £100,000 owing, is assessed on £50,000: £20 electronically or £45 by post. On divorce, a £250,000 home with a £100,000 mortgage, transferred to one owner who must pay £50,000, is assessed on £75,000, and the electronic fee is £20. For a gift or other transfer that is not a sale for money in England and Wales, use the [Land Registry fee calculator](/tools/land-registry-fee-calculator/) and choose the transfer-not-for-money option.
 
 ## Do you pay Stamp Duty on a transfer of equity?
 
