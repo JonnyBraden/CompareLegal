@@ -5,12 +5,12 @@ short: Solicitor fees when you sell
 description: "What solicitor fees cover when you sell a house, which disbursements sellers pay, and how the sale works in England, Wales, Scotland and Northern Ireland."
 summary: A solicitor's fee for selling a house is set by the firm, plus VAT and a shorter list of disbursements than a buyer pays. Sellers do not pay Stamp Duty Land Tax, Land Transaction Tax or LBTT. In England and Wales the buyer, rather than the seller, normally commissions the searches.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: sale
 ---
-The solicitor's fee for selling a house is a price the firm sets. There is no national scale for it. On top of the fee you pay VAT at 20%, and a shorter list of disbursements than the buyer pays. You do not pay Stamp Duty Land Tax, Land Transaction Tax or Land and Buildings Transaction Tax on the sale. Those are the buyer's taxes. In England and Wales you do not normally pay for the searches either. The buyer commissions those. You can [compare conveyancing fees](/conveyancing/) for a sale with VAT and disbursements in the total.
+The solicitor's fee for selling a house is a price the firm sets. There is no national scale for it. On top of the fee you pay VAT at 20%, and a shorter list of disbursements than the buyer pays. You do not pay Stamp Duty Land Tax, Land Transaction Tax or Land and Buildings Transaction Tax on the sale. Those are the buyer's taxes. In England and Wales you do not normally pay for the searches either. The buyer commissions those. Add your sale quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees](/conveyancing/) for a sale with VAT and disbursements in the total.
 
 [GOV.UK](https://www.gov.uk/selling-a-home) says that to sell a home in England and Wales you need a solicitor or conveyancer to do the legal work of transferring ownership, alongside the estate agent and an Energy Performance Certificate. Selling takes about five months on average, and longer in a chain. [How long conveyancing takes](/blog/how-long-does-conveyancing-take/) separates that figure from the legal work itself.
 

@@ -4,7 +4,7 @@ seo_title: "Best Conveyancing Solicitors in England (2026)"
 short: Top-rated English conveyancers
 description: "Top-rated conveyancing solicitors in Manchester, Birmingham, Leeds and Bristol, and what their clients praise. Google ratings checked in November 2026."
 date: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-20
 category: conveyancing
 nations: [England]
 service: purchase
@@ -134,7 +134,7 @@ Across all four cities, the same few things come up again and again in five-star
 - **Pushing the chain along.** Many of the best reviews come from difficult transactions where the firm chased other solicitors, lenders or the seller to keep things moving.
 - **Being easy to reach.** Quick replies matter more to reviewers than almost anything else.
 
-You can ask any firm about these things before you instruct them. Our guide to [questions to ask before instructing a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/) has a full list, and our guide to [conveyancing quotes in England and Wales](/blog/conveyancing-quote-explained-england-wales/) explains what a quote should include.
+You can ask any firm about these things before you instruct them. Our guide to [questions to ask before instructing a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/) has a full list, and our guide to [conveyancing quotes in England and Wales](/blog/conveyancing-quote-explained-england-wales/) explains what a quote should include. Work out Stamp Duty Land Tax in the [Stamp Duty calculator for England](/tools/stamp-duty-calculator-england/), the registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), and the total in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/).
 
 ## How we chose these firms
 

@@ -5,14 +5,14 @@ short: Conveyancer costs in England
 description: "How much does a conveyancer cost in England in 2026? Published legal fees from regulated firms, plus VAT, searches, the Land Registry fee and Stamp Duty."
 summary: Four SRA-regulated firms publish freehold purchase fees of £1,100 to £1,700 before VAT for a band covering a £295,000 home in England. Compare the total with VAT and disbursements. Stamp duty does not change with the firm.
 date: 2026-11-21
-updated: 2026-12-16
+updated: 2026-12-20
 category: conveyancing
 nations: [England]
 service: purchase
 ---
 For a freehold home in England priced around £295,000, the legal fees on four SRA-regulated firms' own price pages are £1,100, £1,250, £1,350 and £1,700 before VAT. The comparison that matters is the total: that legal fee, VAT at 20%, and disbursements such as searches and the HM Land Registry fee.
 
-Stamp Duty Land Tax is the same whichever firm you instruct. [Compare conveyancing fees in England](/conveyancing/england/) with VAT and disbursements in each total. This guide is about England. Wales (Land Transaction Tax), Scotland and Northern Ireland work differently: [conveyancing costs in Wales](/blog/conveyancing-costs-wales/), [conveyancing costs in Scotland](/blog/conveyancing-costs-scotland/) and [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/).
+Stamp Duty Land Tax is the same whichever firm you instruct. Work out that tax in the [Stamp Duty calculator for England](/tools/stamp-duty-calculator-england/), add your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees in England](/conveyancing/england/) with VAT and disbursements in each total. This guide is about England. Wales (Land Transaction Tax), Scotland and Northern Ireland work differently: [conveyancing costs in Wales](/blog/conveyancing-costs-wales/), [conveyancing costs in Scotland](/blog/conveyancing-costs-scotland/) and [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/).
 
 ## What do conveyancing firms in England actually charge?
 
@@ -46,7 +46,7 @@ A main home in England at £295,000, registered freehold, with the whole title s
 
 ## How much is Stamp Duty Land Tax?
 
-On a main home, each rate applies only to its slice of the price. Bands from [GOV.UK](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates), checked December 2026, in force since 1 April 2025. The [England calculator](/tools/stamp-duty-calculator-england/) uses them.
+On a main home, each rate applies only to its slice of the price. Bands from [GOV.UK](https://www.gov.uk/stamp-duty-land-tax/residential-property-rates), checked December 2026, in force since 1 April 2025. The [Stamp Duty calculator for England](/tools/stamp-duty-calculator-england/) uses them.
 
 | Part of the price | Rate |
 | --- | --- |
@@ -60,7 +60,7 @@ GOV.UK's £295,000 example is **£4,750**: nothing on the first £125,000, £2,5
 
 ## How much is the Land Registry fee?
 
-[Scale 1](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees) under the Land Registration Fee Order 2024, in force since 9 December 2024. Checked December 2026. The lower column is the portal or Business Gateway fee for the whole title. A lease or a transfer of part pays the postal rate. Use the [fee calculator](/tools/land-registry-fee-calculator/).
+[Scale 1](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees) under the Land Registration Fee Order 2024, in force since 9 December 2024. Checked December 2026. The lower column is the portal or Business Gateway fee for the whole title. A lease or a transfer of part pays the postal rate. Use the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
 
 | Price | By post | Portal or Business Gateway, whole title |
 | --- | --- | --- |

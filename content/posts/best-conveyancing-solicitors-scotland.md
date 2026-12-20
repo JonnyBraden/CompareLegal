@@ -5,7 +5,7 @@ short: Top-rated Scottish conveyancers
 description: "Best-reviewed conveyancing solicitors in Glasgow, Edinburgh, Aberdeen and Dundee, with Google ratings and what clients praise. Ratings checked in November 2026."
 summary: "The best-reviewed conveyancing solicitors in Scotland, on Google ratings checked in November 2026, are Raeside Chisholm, BK Gill and Claphams in Glasgow, VMH, Connor Malcolm and Blair Cadell in Edinburgh, Gilson Gray and James & George Collie in Aberdeen, and The Chamber Practice, Alan E Masterton and Lindsays in Dundee. Compare the full quote, including VAT and outlays, before you instruct."
 date: 2026-11-16
-updated: 2026-11-26
+updated: 2026-12-20
 category: conveyancing
 nations: [Scotland]
 service: purchase
@@ -151,7 +151,7 @@ A quote for a purchase in Scotland should show the whole bill. There is no offic
 - Land and Buildings Transaction Tax (LBTT), paid to Revenue Scotland
 - extras, such as a new build, a mortgage (acting for the lender), a shared-equity or Help to Buy-style scheme, a title with unusual burdens, or further work if missives are never concluded
 
-Fixed-fee conveyancing is common in Scotland for a straightforward purchase. Check what the fee leaves out. A new build, acting for a lender, a shared-equity or Help to Buy-style scheme, or a title with unusual burdens can sit outside the fee, and the Home Report is the seller's cost. LBTT is the same whichever solicitor you use. Solicitors who act in Scotland are regulated by the Law Society of Scotland. [Conveyancing costs in Scotland](/blog/conveyancing-costs-scotland/) goes through the bill, and [Stamp Duty, Land Transaction Tax and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) compares the taxes in Scotland, Wales, England and Northern Ireland. [Compare conveyancing fees in Scotland](/conveyancing/scotland/) before you ask for a quote.
+Fixed-fee conveyancing is common in Scotland for a straightforward purchase. Check what the fee leaves out. A new build, acting for a lender, a shared-equity or Help to Buy-style scheme, or a title with unusual burdens can sit outside the fee, and the Home Report is the seller's cost. LBTT is the same whichever solicitor you use. Work it out in the [LBTT calculator for Scotland](/tools/stamp-duty-calculator-scotland/), the registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), and the total in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/). Solicitors who act in Scotland are regulated by the Law Society of Scotland. [Conveyancing costs in Scotland](/blog/conveyancing-costs-scotland/) goes through the bill, and [Stamp Duty, Land Transaction Tax and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) compares the taxes in Scotland, Wales, England and Northern Ireland. [Compare conveyancing fees in Scotland](/conveyancing/scotland/) before you ask for a quote.
 
 ## How did we choose these firms?
 

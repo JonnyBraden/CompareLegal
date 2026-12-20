@@ -5,12 +5,12 @@ short: Conveyancing disbursements
 description: "What conveyancing disbursements cover: searches, HM Land Registry fees in England and Wales, and the registration fees in Scotland and Northern Ireland."
 summary: Disbursements are the payments your conveyancer makes to other people for you, such as searches and land-registration fees, and they sit on top of the legal fee and VAT. In England and Wales many of those fees are set by HM Land Registry. Local authority search fees are set by each council, so they are not one national price.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
 ---
-Disbursements are the costs your conveyancer pays to other people on your behalf. In Scotland and Northern Ireland they are often called outlays. They are not the firm's legal fee, and they are not the VAT on that fee. A quote that leaves them out is not a total you can compare. Many of them are the same whichever firm you instruct, because a public body sets the price. The legal fee is the part that differs. You can [compare conveyancing fees](/conveyancing/) with VAT and the disbursements each firm has listed.
+Disbursements are the costs your conveyancer pays to other people on your behalf. In Scotland and Northern Ireland they are often called outlays. They are not the firm's legal fee, and they are not the VAT on that fee. A quote that leaves them out is not a total you can compare. Many of them are the same whichever firm you instruct, because a public body sets the price. The legal fee is the part that differs. Look up the registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), add it to your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees](/conveyancing/) with VAT and the disbursements each firm has listed.
 
 [How to read a conveyancing quote](/blog/conveyancing-quote-explained-england-wales/) shows where they sit in the bill. The fees below were checked on 21 November 2026.
 
@@ -48,7 +48,7 @@ The fee to register a purchase of the whole of a registered title is Scale 1 of 
 | £500,001 to £1,000,000 | £655 | £295 |
 | £1,000,001 and over | £1,105 | £500 |
 
-A registered home bought for £250,000 therefore costs **£150** to register electronically, because £250,000 falls in the £200,001 to £500,000 band. [Conveyancing costs in England](/blog/conveyancing-costs-england/) and [conveyancing costs in Wales](/blog/conveyancing-costs-wales/) use this same scale. Wales shares HM Land Registry with England.
+A registered home bought for £250,000 therefore costs **£150** to register electronically, because £250,000 falls in the £200,001 to £500,000 band. Look up another price in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/). [Conveyancing costs in England](/blog/conveyancing-costs-england/) and [conveyancing costs in Wales](/blog/conveyancing-costs-wales/) use this same scale. Wales shares HM Land Registry with England.
 
 If the mortgage is lodged with the transfer, or before that application is completed, there is no separate Land Registry fee for the mortgage. A mortgage lodged afterwards is charged on Scale 2, on the amount secured. Scale 2 is also the scale for a [remortgage](/blog/remortgage-legal-fees/). HM Land Registry publishes the Scale 2 table on the same fees page.
 

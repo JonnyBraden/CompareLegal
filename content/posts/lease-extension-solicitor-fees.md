@@ -5,12 +5,12 @@ short: Lease extension fees
 description: "What a lease extension costs in England and Wales: your solicitor's fee, the premium paid, the landlord's costs, and the tribunal and Land Registry fees."
 summary: There is no set solicitor's fee and no set premium for a lease extension in England and Wales. A statutory extension adds 90 years to a flat, or 50 years to a house, and the premium rises sharply once 80 years or fewer remain. If you cannot agree the price, the tribunal fee is £114 to apply and £227 if there is a hearing.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales]
 service: purchase
 ---
-There is no official solicitor's fee for extending a lease, and no official premium. In England and Wales the statutory route adds 90 years to the lease of a flat, or 50 years to the lease of a house, if you qualify. The premium you pay the landlord is calculated for that flat or house. It rises sharply once 80 years or fewer remain. Your other costs are your own solicitor and valuer, the landlord's reasonable costs, a Land Registry fee to register the new lease, and a tribunal fee only if you cannot agree. You can [compare conveyancing fees in England](/conveyancing/england/) and [in Wales](/conveyancing/wales/). This route does not apply in Scotland or Northern Ireland.
+There is no official solicitor's fee for extending a lease, and no official premium. In England and Wales the statutory route adds 90 years to the lease of a flat, or 50 years to the lease of a house, if you qualify. The premium you pay the landlord is calculated for that flat or house. It rises sharply once 80 years or fewer remain. Your other costs are your own solicitor and valuer, the landlord's reasonable costs, a Land Registry fee to register the new lease, and a tribunal fee only if you cannot agree. Look up that registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), using the postal rate because a new lease does not get the reduced electronic fee. You can [compare conveyancing fees in England](/conveyancing/england/) and [in Wales](/conveyancing/wales/). This route does not apply in Scotland or Northern Ireland.
 
 ## What does a lease extension actually buy?
 

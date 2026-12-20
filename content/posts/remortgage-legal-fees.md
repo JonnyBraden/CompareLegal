@@ -5,7 +5,7 @@ short: Remortgage legal fees
 description: "When a remortgage in the UK needs a solicitor, what that legal fee covers, and which Land Registry fees and other disbursements are added on top of it."
 summary: You need a solicitor or licensed conveyancer only if you switch lender. A product transfer with your existing lender usually needs no legal work. A remortgage quote should show the legal fee, VAT, the land-registry fee for the new charge, and searches or search insurance.
 date: 2026-11-13
-updated: 2026-11-21
+updated: 2026-12-20
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: remortgage
@@ -32,7 +32,7 @@ Checked 21 November 2026. There is no official scale for the legal fee.
 | Lender's valuation | Often arranged by the lender and charged on the mortgage offer, not inside the legal quote. | The lender's tariff, not a legal fee. |
 | Stamp duty | Not charged on a straightforward remortgage with no change of owner. | See below. |
 
-In England and Wales, HM Land Registry's Scale 2 fee for an electronic application to register a charge over the whole of a registered title is £20 up to £100,000, £30 from £100,001 to £200,000, £45 from £200,001 to £500,000, £65 from £500,001 to £1 million, and £140 above that. A postal application is higher, for example £100 where the amount secured is £200,001 to £500,000. The bands are in the Land Registration Fee Order 2024, in force since 9 December 2024. HM Land Registry is consulting on simplifying Scale 2 fees until 22 December 2026. The bands above are the ones in force.
+In England and Wales, HM Land Registry's Scale 2 fee for an electronic application to register a charge over the whole of a registered title is £20 up to £100,000, £30 from £100,001 to £200,000, £45 from £200,001 to £500,000, £65 from £500,001 to £1 million, and £140 above that. A postal application is higher, for example £100 where the amount secured is £200,001 to £500,000. The bands are in the Land Registration Fee Order 2024, in force since 9 December 2024. HM Land Registry is consulting on simplifying Scale 2 fees until 22 December 2026. The bands above are the ones in force. Look up the fee for registering a mortgage in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
 
 Ask whether the old lender charges an administration fee to close the account. That comes from your own funds, or from the new mortgage, and it is not part of the conveyancer's legal fee. The registration fees themselves, including the scales in Scotland and Northern Ireland, are set out in [conveyancing disbursements explained](/blog/conveyancing-disbursements-explained/).
 

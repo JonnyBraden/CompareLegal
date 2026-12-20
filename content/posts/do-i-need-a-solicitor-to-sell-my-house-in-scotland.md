@@ -5,7 +5,7 @@ short: Solicitor to sell in Scotland
 description: "Yes. In Scotland a seller in practice needs a solicitor to conclude missives and deliver a valid disposition. What that work covers, and the other costs."
 summary: In Scotland, missives are concluded by solicitors on each side. A seller in practice needs a solicitor to conclude missives and to check and deliver the disposition that transfers the home. The Law Society of Scotland says you can try to handle a sale yourself, but it does not recommend it.
 date: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-20
 category: conveyancing
 nations: [Scotland]
 service: sale
@@ -43,7 +43,7 @@ The firm sets the legal fee. There is no national scale. VAT at the standard rat
 | Advance notice | Before settlement | £20 |
 | Council searches | Before marketing | No Scotland-wide fee |
 
-[Registers of Scotland](https://kb.ros.gov.uk/fees/registration-fees) sets the £80 discharge for each title sheet, the £60 digital discharge and the £20 advance notice (updated 22 November 2026, checked December 2026). The [land register fee calculator](/tools/land-registry-fee-calculator/) includes Scotland.
+[Registers of Scotland](https://kb.ros.gov.uk/fees/registration-fees) sets the £80 discharge for each title sheet, the £60 digital discharge and the £20 advance notice (updated 22 November 2026, checked December 2026). The [Land Registry fee calculator](/tools/land-registry-fee-calculator/) includes Scotland. Add your sale quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/).
 
 ## Do I have to get a Home Report?
 

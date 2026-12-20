@@ -5,12 +5,12 @@ short: Conveyancing costs in NI
 description: "What you pay a solicitor to buy or sell a home in Northern Ireland, including VAT, searches, Land Registry fees and Stamp Duty Land Tax on the purchase."
 summary: There is no official scale for a solicitor's conveyancing fee in Northern Ireland. Compare the total of the legal fee, VAT at 20% and outlays. Land Registry fees follow the 2014 Fees Order, and buyers pay Stamp Duty Land Tax at the same rates as England.
 date: 2026-11-13
-updated: 2026-12-03
+updated: 2026-12-20
 category: conveyancing
 nations: [Northern Ireland]
 service: purchase
 ---
-There is no official scale for what a solicitor charges to buy or sell a house in Northern Ireland. The figure that matters is the total: the firm's legal fee, VAT at 20% on that fee, and outlays such as searches and Land Registry fees. Stamp Duty Land Tax is collected as well, and it is the same whichever firm you use. Your solicitor must be qualified in Northern Ireland. You can [compare conveyancing fees in Northern Ireland](/conveyancing/northern-ireland/) with VAT and outlays in the total.
+There is no official scale for what a solicitor charges to buy or sell a house in Northern Ireland. The figure that matters is the total: the firm's legal fee, VAT at 20% on that fee, and outlays such as searches and Land Registry fees. Stamp Duty Land Tax is collected as well, and it is the same whichever firm you use. Your solicitor must be qualified in Northern Ireland. Work out the tax in the [Stamp Duty calculator for Northern Ireland](/tools/stamp-duty-calculator-northern-ireland/), add your quote in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees in Northern Ireland](/conveyancing/northern-ireland/) with VAT and outlays in the total.
 
 ## What does a Northern Ireland conveyancing quote include?
 
@@ -45,7 +45,7 @@ Other fees in the same order, which a quote should list when they apply:
 - **Releasing a charge** when a mortgage is paid off: £20.
 - **A priority search**, including the certificate: £31.
 
-Where a registered owner transfers the land to themselves and another person, the fee is worked out on the share passing to the other person. Where registered co-owners transfer the land to themselves, the minimum fee applies (£100, or £80 electronically). [Transfer of equity solicitor fees](/blog/transfer-of-equity-solicitor-fees/) explains that job.
+Where a registered owner transfers the land to themselves and another person, the fee is worked out on the share passing to the other person. Where registered co-owners transfer the land to themselves, the minimum fee applies (£100, or £80 electronically). [Transfer of equity solicitor fees](/blog/transfer-of-equity-solicitor-fees/) explains that job. Look up the fee for a purchase in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
 
 Some older titles are still unregistered and recorded in the Registry of Deeds. Reading through older deeds is extra work, so expect a higher fee or a separate charge.
 
@@ -61,7 +61,7 @@ Northern Ireland uses Stamp Duty Land Tax at the same rates as England. From 1 A
 | £925,001 to £1.5 million | 10% |
 | Over £1.5 million | 12% |
 
-First-time buyers pay nothing on the first £300,000 and 5% on the portion between £300,001 and £500,000, if the price is not over £500,000. Above £500,000 the relief is lost and the normal rates apply. Buying an additional property adds a further percentage to each band. The [comparison of SDLT, LTT and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) sets the three UK taxes side by side, and [HMRC's calculator](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/) gives a figure for a particular price.
+First-time buyers pay nothing on the first £300,000 and 5% on the portion between £300,001 and £500,000, if the price is not over £500,000. Above £500,000 the relief is lost and the normal rates apply. Buying an additional property adds a further percentage to each band. The [comparison of SDLT, LTT and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) sets the three UK taxes side by side. For a particular price, use the [Stamp Duty calculator for Northern Ireland](/tools/stamp-duty-calculator-northern-ireland/). [HMRC's calculator](https://www.tax.service.gov.uk/calculate-stamp-duty-land-tax/) is the official check.
 
 Many homes in Northern Ireland sell for less than the UK average, so plenty of buyers pay little or no stamp duty. That makes the legal fee and outlays a larger share of the moving cost, and worth comparing.
 

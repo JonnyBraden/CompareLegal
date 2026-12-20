@@ -668,6 +668,7 @@ def build_blog(posts, cities):
   <p class="muted sub">Guides that cover more than one nation are listed under each nation they apply to.</p>
   {guides_by_nation(k, ps)}
 </div></section>
+{tools.category_calc_html(e) if k == 'conveyancing' else ''}
 {faq_band(hub['faqs'])}
 {local_band(k, cities, f'Compare {AREAS[k]["name"].lower()} fees by city')}'''
             ld = [crumbs_ld(crumbs), faq_ld(hub['faqs'])]
@@ -815,6 +816,7 @@ def build_local(cities, firms, posts):
   <p class="lede">Find {e(A['pro']['EW'])} near you and compare their fees for {e(A['what'])}. Every total includes VAT and disbursements, so you can compare like with like.</p>
   <a class="btn" href="{app_link(A['svc'])}">Compare fees now</a>
 </div></section>
+{tools.hub_calc_html(area, None, e)}
 <section class="band"><div class="wrap"><h2>Choose your nation</h2><p class="muted sub">The law, the process and the taxes differ between the UK's three legal systems.</p><div class="grid g4">{nat_cards}</div></div></section>
 <section class="band alt"><div class="wrap"><h2>Find a solicitor by city</h2><div class="cityblocks">{city_links(area, list(NATIONS), cities)}</div></div></section>
 {guides_band(guides)}'''
@@ -842,6 +844,7 @@ def build_local(cities, firms, posts):
   <p class="lede">{e(NOTES[area][n])}</p>
   <a class="btn" href="{app_link(A['svc'], n)}">Compare fees in {e(n)}</a>
 </div></section>
+{tools.hub_calc_html(area, n, e)}
 {summary_band(summ, n) if summ else ''}
 <section class="band"><div class="wrap"><h2>Choose your nearest city</h2><ul class="cities big">{''.join(f'<li><a href="/{area}/{N["slug"]}/{c["slug"]}/">{e(c["name"])}</a></li>' for c in cities[n])}</ul></div></section>
 {firms_band(nfirms[:12], area, f'Firms in {n}') if nfirms else ''}

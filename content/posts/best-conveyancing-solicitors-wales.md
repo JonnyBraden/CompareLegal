@@ -5,7 +5,7 @@ short: Top-rated Welsh conveyancers
 description: "Best-reviewed conveyancing solicitors in Cardiff, Swansea and Newport, with Google ratings and what their clients praise. Ratings checked in November 2026."
 summary: "The best-reviewed conveyancing solicitors in Wales, on Google ratings checked in November 2026, are HCB Solicitors, Ackland & Co and Martyn Prowel Gartsides in Cardiff, HCB Solicitors and Peter Lynn & Partners in Swansea, and Roger James Clements & Partners in Newport. Compare the full quote, including VAT and disbursements, before you instruct."
 date: 2026-11-16
-updated: 2026-11-26
+updated: 2026-12-20
 category: conveyancing
 nations: [Wales]
 service: purchase
@@ -111,7 +111,7 @@ A quote for a purchase in Wales should separate the firm's own charge from money
 - Land Transaction Tax, paid to the Welsh Revenue Authority
 - extras, such as leasehold, a new build, shared ownership or a mortgage
 
-England and Wales share a legal system. Solicitors are regulated by the Solicitors Regulation Authority, and the title is registered at HM Land Registry. Buyers in Wales pay Land Transaction Tax. Buyers in England pay Stamp Duty Land Tax. [Conveyancing costs in Wales](/blog/conveyancing-costs-wales/) and [what a quote in England and Wales should show](/blog/conveyancing-quote-explained-england-wales/) go through the bill. [Stamp Duty, Land Transaction Tax and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) compares the three UK property taxes. You can [compare conveyancing fees in Wales](/conveyancing/wales/) before you instruct.
+England and Wales share a legal system. Solicitors are regulated by the Solicitors Regulation Authority, and the title is registered at HM Land Registry. Buyers in Wales pay Land Transaction Tax. Buyers in England pay Stamp Duty Land Tax. Work out that tax in the [Land Transaction Tax calculator for Wales](/tools/stamp-duty-calculator-wales/), the registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), and the total in the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/). [Conveyancing costs in Wales](/blog/conveyancing-costs-wales/) and [what a quote in England and Wales should show](/blog/conveyancing-quote-explained-england-wales/) go through the bill. [Stamp Duty, Land Transaction Tax and LBTT](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) compares the three UK property taxes. You can [compare conveyancing fees in Wales](/conveyancing/wales/) before you instruct.
 
 ## How did we choose these firms?
 
