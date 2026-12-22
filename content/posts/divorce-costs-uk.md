@@ -10,7 +10,7 @@ category: family-law
 nations: [England, Wales, Scotland, Northern Ireland]
 service: divorce
 ---
-The court fee for ending a marriage is published. What a solicitor charges is not, and most of the cost sits in the finances rather than in the divorce itself. In England and Wales the fee to apply for divorce is £628, whether you apply alone or together, and a consent order to make a financial agreement binding is a further £62. Both figures have applied since 13 July 2026. Scotland and Northern Ireland charge different court fees and use different grounds. You can [compare divorce and family law fees](/family-law/) with VAT and disbursements included. The guides on [the family law hub](/blog/category/family-law/) sit alongside this one.
+The court fee for ending a marriage is published. What a solicitor charges is not, and most of the cost sits in the finances rather than in the divorce itself. In England and Wales the fee to apply for divorce is £628, whether you apply alone or together, and a [consent order](/blog/consent-order-cost/) to make a financial agreement binding is a further £62. Both figures have applied since 13 July 2026. Scotland and Northern Ireland charge different court fees and use different grounds. You can [compare divorce and family law fees](/family-law/) with VAT and disbursements included. The guides on [the family law hub](/blog/category/family-law/) sit alongside this one.
 
 ## What are the court fees?
 
