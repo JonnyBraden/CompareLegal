@@ -2,17 +2,17 @@
 title: "How much does a consent order cost?"
 seo_title: "Consent Order Cost 2026: £62 Court Fee & Solicitor Fees"
 short: Consent order cost
-description: "A consent order costs a £62 court fee in England and Wales, plus a solicitor's fee. Published agreed-case prices run from £550 plus VAT. Scotland and NI differ."
-summary: "In England and Wales a financial consent order costs a £62 court fee, plus a solicitor's fee if you use one. Published agreed-case prices checked in December 2026 run from £550 plus VAT to from £3,000 plus VAT. If you have not agreed, the court fee is £321. Scotland registers a minute of agreement for £20. Northern Ireland charges £407 in the county court or £488 in the High Court for ancillary relief."
+description: "A consent order costs a £62 court fee in England and Wales. Published agreed-case solicitor prices start at £920.80 including VAT. Scotland and NI differ."
+summary: "In England and Wales a financial consent order costs a £62 court fee, plus a solicitor's fee if you use one. Published agreed-case prices checked in December 2026 start at £920.80 including VAT, a £660 package plus a required meeting and ID check. The top is from £3,600 including VAT. Both figures are before the court fee. If you have not agreed, the court fee is £321. Scotland registers a minute of agreement for £20. Northern Ireland charges £407 in the county court or £488 in the High Court for ancillary relief."
 date: 2026-11-21
 updated: 2026-12-22
 category: family-law
 nations: [England, Wales, Scotland, Northern Ireland]
 service: finances
 ---
-In England and Wales, a financial consent order costs a court fee of **£62**, plus a solicitor's fee if you use one. Published agreed-case prices, checked on 22 December 2026, run from **£550 plus VAT (£660)** to **from £3,000 plus VAT (from £3,600)**; compare the VAT-inclusive fee and add £62 if the quote leaves it out.
+In England and Wales, a financial consent order costs a court fee of **£62**, plus a solicitor's fee if you use one. Published agreed-case prices, checked on 22 December 2026, start at **£920.80 including VAT**, a £660 package plus the required meeting and ID check. The top is **from £3,600 including VAT**. Both figures are before the £62 court fee.
 
-Those figures are examples, not an average, ranking or recommendation. [Compare family law fees](/family-law/). See [divorce costs](/blog/divorce-costs-uk/).
+Examples, not an average, ranking or recommendation. [Compare family law fees](/family-law/). [Divorce costs](/blog/divorce-costs-uk/).
 
 ## How much is the court fee for a consent order?
 
@@ -28,7 +28,7 @@ In England and Wales the fee is in family court fees EX50, updated on 18 Decembe
 
 ## What do solicitors charge for a consent order?
 
-There is no set solicitor's fee. These England and Wales examples, checked on 22 December 2026, cover different work. VAT is 20% where charged.
+There is no set solicitor's fee. These England and Wales examples cover different work. VAT is 20% where charged.
 
 | Firm | What it covers | Before VAT | With VAT | Court fee |
 | --- | --- | --- | --- | --- |
@@ -41,70 +41,73 @@ There is no set solicitor's fee. These England and Wales examples, checked on 22
 | [SKB Law](https://skb.law/pricing/) | Clean break, no joint assets | From £2,000 | From £2,400 | Extra |
 | SKB Law | Consent order, limited assets | From £3,000 | From £3,600 | Extra |
 
-FLC Solicitors Limited trades as Family Law Consultants. ID checks are extra. Taylor Bracewell's fee stops above £250,000 gross marital assets, including pensions. Do not copy its total: the April 2025 list still uses £60.
+Family Law Consultants charges a required meeting on top: £250 including VAT by phone or Teams, or £450 face to face, plus a compulsory ID check of £10.80 including VAT. Taylor Bracewell's £800 plus VAT leaves out the preliminary advice meeting. Its list dates from April 2025 and shows the earlier £60 court fee; the fee is now £62. That fixed fee stops above £250,000 gross assets, including pensions.
 
 ## What is a worked total for one agreed case?
 
-Family Law Consultants' clean-break package in England and Wales, already agreed, no assets to divide:
+Family Law Consultants' clean-break package in England and Wales. The firm publishes £722 as the package total before the meeting and ID check.
 
 | Item | Figure |
 | --- | --- |
 | Legal fee | £550 |
 | VAT at 20% | £110 |
+| Preparation meeting, including VAT | £250 |
+| ID and AML check, including VAT | £10.80 |
 | Court fee | £62 |
-| Their published total | £722 |
+| Total | £982.80 |
 
-ID and AML checks are extra: £10.80 including VAT as of 22 September 2026. A preparation meeting is extra: £250 including VAT by phone, or £450 face to face. If the home changes hands, see [transfer of equity fees](/blog/transfer-of-equity-solicitor-fees/) and the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
+If the home changes hands, see [transfer of equity fees](/blog/transfer-of-equity-solicitor-fees/) and the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
 
 ## What do fixed fees include and leave out?
 
 Ask whether the quote covers drafting, Form D81, filing and court queries.
 
-- **Pensions.** A pension share is often a higher package. Taylor Bracewell charges hourly to implement one.
-- **Disagreement.** These packages assume you have agreed. Negotiation is usually hourly.
+- **First meetings.** Family Law Consultants requires a preparation meeting. Taylor Bracewell leaves out the preliminary advice meeting.
+- **Pensions.** A pension share is often dearer. Taylor Bracewell charges hourly to implement one.
+- **Disagreement.** Packages assume you have agreed. Negotiation is usually hourly.
 - **ID checks.** Family Law Consultants and Taylor Bracewell charge these separately.
 - **VAT.** Some pages quote plus VAT. Add 20% before you compare.
-- **Pension scheme charges.** In England, Wales and Scotland, a scheme may recover reasonable pension-sharing expenses after a written schedule of charges.
+- **Pension scheme charges.** In England, Wales and Scotland, a scheme may recover reasonable pension-sharing expenses after a written schedule.
 
-Family Law Consultants also leaves out advice on whether the settlement is fair, and court attendance.
+Family Law Consultants also leaves out settlement advice and court attendance.
 
 ## Is a fixed fee or an hourly rate better?
 
-In England and Wales, a fixed fee fits finances already agreed. Hourly charging is usual while you negotiate, or if the other person will not sign. Ask whether VAT is extra, and what happens if the fixed fee no longer applies.
+In England and Wales, a fixed fee fits finances already agreed. Hourly charging is usual while you negotiate. Ask whether VAT is extra, and what happens if the fixed fee no longer applies.
 
 In Scotland, [Rooney Family Law](https://www.rooneyfamilylaw.co.uk/our-fees/) charges a minimum for the first draft, then the hourly rate.
 
 ## What is the cheapest safe way to get a financial consent order?
 
-In England and Wales, [GOV.UK](https://www.gov.uk/money-property-when-relationship-ends/apply-for-consent-order) says agreeing is usually more straightforward and less expensive. You can take advice, or ask a solicitor to draft the order. An agreement that is not legally binding cannot be enforced later. The fee is £62 by consent, and £321 if you have not agreed. Help with Fees covers the court fee only.
+In England and Wales, [GOV.UK](https://www.gov.uk/money-property-when-relationship-ends/apply-for-consent-order) says agreeing is usually more straightforward and less expensive. You can take advice, or ask a solicitor to draft the order. An unbound agreement cannot be enforced later. The fee is £62 by consent, and £321 if you have not agreed. Help with Fees covers the court fee only.
 
 ## How long does a consent order take?
 
-GOV.UK does not publish a number of weeks for approval in England and Wales. You can apply with the divorce or later. Approval cannot come before the conditional order. There is usually no hearing. The order takes effect after the final order. Asking later can have financial consequences, particularly for pensions.
+GOV.UK does not publish a number of weeks for approval in England and Wales. You can apply with the divorce or later. Approval cannot come before the conditional order. There is usually no hearing. The order takes effect after the final order. Asking later can affect pensions.
 
 ## How much is a civil consent order fee?
 
-In England and Wales this is not the family fee of £62. Civil court fees EX50, updated on 18 December 2026, charge **£126** for an application by consent or without notice where no other fee is specified. There is no fee for a consent adjournment received at least 14 days before the hearing.
+In England and Wales this is not the £62 family fee. Civil EX50, updated on 18 December 2026, charges **£126** by consent or without notice where no other fee is specified. A consent adjournment has no fee if received at least 14 days before the hearing.
 
 ## What does it cost in Scotland?
 
 Scotland uses a **minute of agreement**. Registers of Scotland charges **£20** to register a deed and issue an extract (updated 1 June 2026). Each further extract is £20 plus VAT.
 
-Rooney Family Law publishes a minimum of **£1,500 plus VAT (£1,800)** for the first draft, and says most fall between **£2,000 and £4,000 plus VAT (£2,400 to £4,800)**. That is one firm's range. If you cannot agree, an ordinary sheriff court divorce starts at **£191** from 1 April 2026. Simplified divorce is **£156**, where you qualify.
+Rooney Family Law publishes a minimum of **£1,500 plus VAT (£1,800)** for the first draft, and says most fall between **£2,000 and £4,000 plus VAT**. That is one firm's range. If you cannot agree, an ordinary sheriff court divorce starts at **£191** from 1 April 2026. Simplified divorce is **£156**, where you qualify.
 
 ## What does it cost in Northern Ireland?
 
-From 1 April 2026, nidirect lists **£326** to lodge a petition, **£407** county court, **£488** High Court, and **£123** for the decree absolute. Ancillary relief uses the same £407 and £488. Consent is outside the other-application fee of £189 to a Master or £244 to a judge. Ask which fee your form carries. You cannot petition in the first two years.
+From 1 April 2026, nidirect lists **£326** to lodge a petition, **£407** county court, **£488** High Court, and **£123** for the decree absolute. Ancillary relief uses £407 and £488. Consent is outside the £189 or £244 other-application fee. Ask which fee your form carries. You cannot petition in the first two years.
 
-Compare Legal did not find a published solicitor's drafting price in Northern Ireland when checking on 22 December 2026.
+Compare Legal did not find a published drafting price in Northern Ireland when checking on 22 December 2026.
 
 ## How can I get help with the fee?
 
-Each nation tests this separately. None of these schemes pays the solicitor.
+None of these schemes pays the solicitor.
 
-In England and Wales, [Help with Fees](https://www.gov.uk/get-help-with-court-fees) can cover the £62, £321 and civil fees. It depends on savings, income and benefits. Apply before you pay, or within three months.
+In England and Wales, [Help with Fees](https://www.gov.uk/get-help-with-court-fees) can cover the £62, £321 and civil fees. Apply before you pay, or within three months.
 
-In Scotland, certain benefits or civil legal aid can exempt a sheriff court fee. PIP or Adult Disability Payment can qualify if income is £26,437 or less. That does not cover the £20 fee.
+In Scotland, certain benefits or civil legal aid can exempt a sheriff court fee, including PIP if income is £26,437 or less. That does not cover the £20 fee.
 
 In Northern Ireland, a low income or certain benefits may mean you pay less or nothing. Apply on form ER1.
 
@@ -114,9 +117,10 @@ In Northern Ireland, a low income or certain benefits may mean you pay less or n
 2. Fixed fee or hourly rate, in pounds.
 3. Whether VAT at 20% is included.
 4. Whether the £62 court fee, or the Scottish £20 fee, is included.
-5. Whether pensions, a transfer, ID checks and court queries are included.
-6. What you pay if agreement breaks down, or the court asks for changes.
-7. The total, including VAT and disbursements.
+5. What is charged on top, such as a first meeting.
+6. Whether pensions, a transfer, ID checks and court queries are included.
+7. What you pay if agreement breaks down, or the court asks for changes.
+8. The total, including VAT and disbursements.
 
 A [separation agreement](/blog/separation-agreement-cost/) is a different document. In England and Wales it is not a court order.
 
@@ -128,15 +132,15 @@ A [separation agreement](/blog/separation-agreement-cost/) is a different docume
 
 ### How much does a consent order cost?
 
-In England and Wales, £62 plus the solicitor's fee. Published agreed-case prices run from £550 plus VAT to from £3,000 plus VAT.
+In England and Wales, £62 plus the solicitor's fee. Published agreed-case prices start at £920.80 including VAT, a £660 package plus the required meeting and ID check. The top is from £3,600 including VAT. Both figures are before the court fee.
 
 ### How much do solicitors charge for a consent order?
 
-Firms set the price. Examples include £799 plus VAT at OLS, court fee extra, and £1,325 plus VAT plus £62 at Stephensons. Not an average.
+Firms set the price. Examples include £799 plus VAT at OLS, and £1,325 plus VAT plus £62 at Stephensons. Not an average.
 
 ### Are there fixed fees for financial consent orders in the UK?
 
-Yes. Some England and Wales firms publish fixed fees for agreed finances. Clean break, property and pension packages often differ.
+Yes. Some England and Wales firms publish fixed fees for agreed finances. Check whether a first meeting is extra.
 
 ### What is the cheapest way to get a financial consent order in the UK?
 
