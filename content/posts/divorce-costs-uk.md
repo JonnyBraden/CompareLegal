@@ -31,6 +31,8 @@ Northern Ireland also charges to list the case for hearing and to apply for the 
 
 A divorce ends the marriage. It does not divide the home, savings or pensions, and it does not end financial claims. That needs a separate agreement, made binding by a court. In England, Wales and Northern Ireland that document is a consent order. In Scotland it is usually a minute of agreement, which can be registered so it can be enforced. Many people skip this step. Claims can be brought years later.
 
+Some people also change a surname after the final order. In England and Wales a marriage certificate and decree absolute may be enough for some record-holders, but others ask for a deed poll. The costs are in [deed poll and name-change costs](/blog/change-of-name-deed-cost/).
+
 When you compare fees, check whether a quote covers:
 
 - **the divorce only**, or
