@@ -10,13 +10,11 @@ category: family-law
 nations: [England, Wales, Scotland, Northern Ireland]
 service: children
 ---
-How much does it cost to change your name? In England and Wales it is free if you write your own unenrolled deed poll, **£53.05** to enrol, and published solicitor prices for preparing a deed include **£120 including VAT**.
+How much does it cost to change your name? In England and Wales it is free if you write your own unenrolled deed poll, **£53.05** to enrol, and published solicitor prices for preparing a deed include **£120 including VAT** in England.
 
-In Scotland, National Records of Scotland charges **£40** to record a change if you were born or adopted there.
+Scotland charges **£40** to record a change if you were born or adopted there. Northern Ireland charges **£35** to record a change, and **£81** for a deed poll application.
 
-In Northern Ireland, recording a change costs **£35**, and a Court of Judicature deed poll application costs **£81**.
-
-Published examples, not recommendations. [Family law fees](/family-law/). [Find a solicitor](/solicitors/).
+The solicitor prices below are published examples we checked in December 2026, not recommendations. If a child's name is in dispute, you can [compare family law fees](/family-law/) or [find a solicitor](/solicitors/).
 
 ## What is the total cost by route in England and Wales?
 
@@ -28,7 +26,7 @@ Published examples, not recommendations. [Family law fees](/family-law/). [Find 
 | Enrol it yourself | Court fee £53.05. Premium: £50 including VAT to witness an adult enrolled application | £53.05, or £103.05 with that witnessing |
 | Solicitor-prepared and enrolled | Samuels: £300 plus VAT (£360), plus £53.05 court fee | £413.05 before the oath fee, usually £5 to £10 |
 
-Samuels' page still shows about £50.32. The £413.05 total uses £53.05.
+Samuels Solicitors' page still quotes an older court fee of about £50.32. We used the current GOV.UK fee of £53.05.
 
 ## What are the official fees by nation?
 
@@ -46,7 +44,7 @@ Samuels' page still shows about £50.32. The £413.05 total uses £53.05.
 
 ## What do solicitors charge, and what does that include?
 
-There is no set fee. No published solicitor price was found for Scotland or Northern Ireland.
+We found no published price from a solicitor in Scotland or Northern Ireland, so ask local firms for a quote rather than relying on these English prices.
 
 | Firm in England | What the price covers | Price |
 | --- | --- | --- |
@@ -61,102 +59,78 @@ There is no set fee. No published solicitor price was found for Scotland or Nort
 | Premium Solicitors | Witness an adult enrolled application | £50 including VAT. Court fee extra |
 | Premium Solicitors | Witness a child's enrolled application | £60 including VAT. Court fee extra |
 
-VAT is 20% where charged. Ask whether copies and enrolment are included.
-
 ## Do you need a solicitor to change your name?
 
-In England and Wales you can do this yourself from 16 if an unenrolled deed is enough. From 18 you can enrol. Wales uses the same rules.
-
-LOC020 is signed before 2 witnesses. LOC021 and LOC027 are signed before a solicitor or another authorised witness.
-
-Under 16, GOV.UK says an unenrolled deed is made through an agency or a solicitor.
-
-Scotland: post the form yourself if born or adopted there. Northern Ireland: a justice of the peace or lay magistrate can witness the form free. See [questions to ask a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/).
+In England and Wales you can write an unenrolled deed yourself from 16, and you can enrol from 18. If you enrol, HMCTS sends forms LOC020, LOC021 and LOC027. LOC020 is signed in front of 2 witnesses, and LOC021 and LOC027 are signed in front of a solicitor or another authorised witness. See [questions to ask a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/).
 
 ## Is an enrolled or unenrolled deed poll cheaper?
 
-An unenrolled deed you write yourself is cheapest in England and Wales. Enrolment is £53.05.
-
-Some banks, phone companies and energy providers may only accept an enrolled deed. Ask first. Enrolment publishes a Gazette notice. GOV.UK lists no separate Gazette fee.
+An unenrolled deed that you write yourself is the cheapest official route in England and Wales. Ask the organisation first, because some banks, phone companies and energy providers may only accept an enrolled deed.
 
 ## Does it cost more to change only a first name or a surname?
 
-The fee is the same. One deed can change any part of your name in England and Wales. Enrolment stays £53.05. Scotland charges £40. Northern Ireland charges £35.
+The official fee is the same if you change only a first name, only a surname, or both.
 
 ## How much does it cost to go back to a maiden name after divorce?
 
-In England and Wales you need no deed poll to take a spouse's surname. After divorce, marriage papers and the decree absolute may be enough. Some organisations still want a deed poll. Enrolment is £53.05. See [divorce costs](/blog/divorce-costs-uk/).
-
-[HM Passport Office](https://www.gov.uk/changing-passport-information/divorce-or-returning-to-a-previous-surname) asks for a birth certificate, a signed statement, proof of use, and the marriage or civil partnership certificate.
-
-In Scotland, [most organisations accept a decree of divorce](https://www.nrscotland.gov.uk/registration/change-your-name-in-scotland/after-marriage-divorce-or-civil-partnership/). The £40 service is not for marriage or divorce.
+This often costs nothing, if organisations accept your marriage certificate and decree absolute or final order. If they want a deed poll, your own unenrolled deed costs £0 and enrolment costs £53.05. See [divorce costs](/blog/divorce-costs-uk/).
 
 ## How much does it cost to change a child's name?
 
-**England and Wales.** Enrolment is £53.05 if everyone with parental responsibility agrees, or you have a court order. A specific issue order is £270 in EX50, updated 18 December 2026. GOV.UK still shows £263. See [children arrangements costs](/blog/children-arrangements-order-cost/).
-
-**Scotland.** Under 16, one forename change and one surname change. The fee is £40.
-
-**Northern Ireland.** Recording is £35. A parent or guardian signs before a justice of the peace, lay magistrate or solicitor. Under 18, only one change.
+In England and Wales, a parent can enrol a child's deed if everyone with parental responsibility agrees, or if you have a court order. A specific issue order costs £270. See [children arrangements costs](/blog/children-arrangements-order-cost/). In Northern Ireland, nidirect says you can only change your name or surname once while you are under 18.
 
 ## How do you change your name in Scotland?
 
-There is no deed poll enrolment. Recording costs £40, plus £10 each other family member, if born or adopted in Scotland. Apply by post. National Records of Scotland aims to email within 20 days, then within 15 working days after you pay.
-
-[Born outside Scotland](https://www.nrscotland.gov.uk/registration/change-your-name-in-scotland/if-you-were-born-outside-scotland/): use that country's process, a deed poll, or a statutory declaration. [A justice of the peace signs free](https://www.scotcourts.gov.uk/courts-and-tribunals/sheriff-and-justice-of-the-peace-courts/justice-of-the-peace-courts/signing-documents/).
+If you were born or adopted in Scotland, you apply by post. National Records of Scotland aims to email within 20 days of receiving the application, to confirm the details and ask for payment. After you pay, it aims to email within 15 working days to confirm the change is complete.
 
 ## How does a deed poll work in Northern Ireland?
 
-Recording costs £35 if born or adopted there, plus £16 for another family member and £15 for a certificate. An adult can change a first name once, and a surname up to three times.
-
-The Court of Judicature charges £81 from 1 April 2026. Ask which papers to lodge. nidirect sets no drafting fee.
+If you were born or adopted in Northern Ireland, you can record the change with the General Register Office, or apply for a deed poll. The £81 fee is listed under the Central Office. nidirect does not say which papers to lodge, so contact the Central Office and ask which documents your application needs.
 
 ## How long does a name change take?
 
-In England and Wales you can use a new name after an unenrolled deed. Enrolment can take several months. Ask for an update after 6 months. nidirect publishes no processing time.
+You can start using a new name after an unenrolled deed in England and Wales. GOV.UK says enrolment can take several months. In Scotland, the 20 days are for confirming the application, and the 15 working days are for confirming the change.
 
 ## What else costs money after a name change?
 
-A new British passport: adult £102 online or £115.50 on paper. Child under 16: £66.50 online or £80 on paper.
-
-DVLA charges nothing to change a Great Britain licence name. A new photo is £17. Northern Ireland has a different licence process.
+You need a new British passport before you travel, because the name on it must match the name you use to book. An adult passport costs £102 online or £115.50 on paper, and a child under 16 costs £66.50 online or £80 on paper. DVLA charges nothing to change a Great Britain licence name, or £17 for a new photo.
 
 ## How should you compare quotes?
 
-Ask for the VAT-inclusive total, and whether the official fee is inside it. £175 plus VAT is £210. If a child's name is disputed in England and Wales, £270 is the court fee only.
+Compare the VAT-inclusive total, because a plus-VAT price is 20% higher. Samuels Solicitors' £175 plus VAT is £210 including VAT. Ask whether the court fee, oath fee, ID checks and certified copies are included.
 
 ## Checklist before you ask for a quote
 
-1. Nation, and place of birth or adoption.
-2. Unenrolled, enrolled, or register recording.
-3. Adult or child, and who must agree.
-4. Does the price include VAT, ID checks and copies?
-5. Is the official fee extra?
-6. Does a bank or employer want an enrolled deed?
-7. Passport and licence costs afterwards.
-8. Total including VAT, official fees and witnessing.
+1. Which nation is this for, and where were you born or adopted?
+2. Do you need an unenrolled deed, an enrolled deed, or register recording?
+3. Is this for an adult or a child, and has everyone required agreed?
+4. Does the price include VAT, ID checks and certified copies?
+5. Is the official fee already included in the total?
+6. Has a bank or employer asked for an enrolled deed?
+7. What will a new passport and driving licence cost?
+8. What is the total including VAT, official fees and witnessing?
 
 ## Frequently asked questions
 
 ### What is the cheapest deed poll cost?
 
-In England and Wales, £0 to write an unenrolled deed from 16. Premium Solicitors charges £15 including VAT to witness it. Enrolment is £53.05.
+In England and Wales, writing an unenrolled deed yourself from age 16 has no court fee. You pay the court fee only if you enrol.
 
 ### How much does it cost to legally change your name?
 
-England and Wales: free unenrolled deed, or £53.05 to enrol. Scotland: £40 to record. Northern Ireland: £35 to record, or £81 for a deed poll.
+The official cost depends on the nation and the route, as set out in the tables above. A solicitor's fee is extra if you use one.
 
 ### How much does it cost to change your first name?
 
-The official fee matches a surname change. England and Wales: £0, or £53.05 to enrol. Scotland: £40. Northern Ireland: £35.
+You pay the same official fee as you would for changing a surname.
 
 ### Do I need a deed poll to change my name back to my maiden name?
 
-Not always. Marriage papers and the decree absolute may be enough in England and Wales. Some organisations still ask for a deed poll.
+You may not need one. In England and Wales, a marriage certificate and decree absolute or final order may be enough, although some organisations still ask for a deed poll.
 
 ### Can I enrol a deed poll if I am 16?
 
-No. In England and Wales you can make an unenrolled deed from 16. Enrolment is from 18. A child's enrolled deed is also £53.05.
+You cannot enrol as an adult until you are 18, but a parent or guardian can apply for a child under 18. A child aged 16 or 17 must supply a letter agreeing to the change, witnessed by someone aged 18 or over who is not related to the child. If you are 16 or 17 and you are or have been married or in a civil partnership, GOV.UK says you enrol as an adult.
 
 ## Sources
 
