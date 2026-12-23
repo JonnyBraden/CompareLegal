@@ -89,15 +89,15 @@ If you were born or adopted in Northern Ireland, you can record the change with 
 
 ## How long does a name change take?
 
-You can start using a new name after an unenrolled deed in England and Wales. GOV.UK says enrolment can take several months. In Scotland, the 20 days are for confirming the application, and the 15 working days are for confirming the change.
+You can start using a new name after an unenrolled deed in England and Wales. GOV.UK says enrolment can take several months.
 
 ## What else costs money after a name change?
 
-You need a new British passport before you travel, because the name on it must match the name you use to book. An adult passport costs £102 online or £115.50 on paper, and a child under 16 costs £66.50 online or £80 on paper. DVLA charges nothing to change a Great Britain licence name, or £17 for a new photo.
+If you want a British passport in your new name you have to pay for a new one, and GOV.UK says the name on your passport must match the name you use when you book travel. An adult passport costs £102 online or £115.50 on paper, and a child under 16 costs £66.50 online or £80 on paper. DVLA charges nothing to change a Great Britain licence name, or £17 for a new photo.
 
 ## How should you compare quotes?
 
-Compare the VAT-inclusive total, because a plus-VAT price is 20% higher. Samuels Solicitors' £175 plus VAT is £210 including VAT. Ask whether the court fee, oath fee, ID checks and certified copies are included.
+Compare the VAT-inclusive total, because 20% VAT is added to a plus-VAT price. Samuels Solicitors' £175 plus VAT is £210 including VAT. Ask whether the court fee, oath fee, ID checks and certified copies are included.
 
 ## Checklist before you ask for a quote
 
@@ -114,11 +114,11 @@ Compare the VAT-inclusive total, because a plus-VAT price is 20% higher. Samuels
 
 ### What is the cheapest deed poll cost?
 
-In England and Wales, writing an unenrolled deed yourself from age 16 has no court fee. You pay the court fee only if you enrol.
+In England and Wales, writing an unenrolled deed yourself from age 16 has no court fee.
 
 ### How much does it cost to legally change your name?
 
-The official cost depends on the nation and the route, as set out in the tables above. A solicitor's fee is extra if you use one.
+In England and Wales it costs nothing if you write your own unenrolled deed poll, or £53.05 to enrol one. Recording a change costs £40 in Scotland and £35 in Northern Ireland. A solicitor's fee is extra if you use one.
 
 ### How much does it cost to change your first name?
 
