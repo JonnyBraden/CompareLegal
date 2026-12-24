@@ -10,7 +10,7 @@ category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
 ---
-Disbursements in conveyancing are costs your solicitor pays to other people for you, such as searches and land-registration fees, rather than the firm's legal fee. On one freehold purchase in England with a mortgage, in the £200,001 to £500,000 Land Registry band, disbursements add up to **£572.40** on top of a £1,500 legal fee including VAT, before stamp duty ([MJP Conveyancing](https://mjpconveyancing.com/price-transparency-guide/), checked 24 December 2026).
+Disbursements in conveyancing are costs your solicitor pays to other people for you, such as searches and land-registration fees, rather than the firm's legal fee. On one published quote for a freehold purchase in England with a mortgage, in the £200,001 to £500,000 Land Registry band, disbursements add up to **£572.40** on top of a £1,500 legal fee including VAT, before stamp duty ([MJP Conveyancing](https://mjpconveyancing.com/price-transparency-guide/), checked 24 December 2026).
 
 Use the [Land Registry fee calculator](/tools/land-registry-fee-calculator/) and the [conveyancing cost calculator](/tools/conveyancing-cost-calculator/), then [compare conveyancing fees](/conveyancing/).
 
@@ -37,13 +37,13 @@ One example has a mortgage and the other is a £355,000 purchase with no mortgag
 
 In England and Wales the buyer pays for the searches. A standard council search has two parts. The LLC1 checks the local land charges register, for example for planning conditions or tree preservation orders. The CON29R asks the council about matters such as roads and planning history. Each council sets its own fee. The figures include VAT on the CON29R. The Conwy and Colchester fees apply from 1 April 2026.
 
-| Council | Nation | Fee |
-| --- | --- | --- |
-| Conwy | Wales | £124.00 electronic (CON29R £120.00 + LLC1 £4.00) |
-| Newcastle upon Tyne | England | £165.10 (CON29 £153.60 + LLC1 £11.50) |
-| Colchester | England | £235.90 |
+| Council | Fee |
+| --- | --- |
+| [Conwy, Wales](https://www.conwy.gov.uk/en/Resident/Planning-Building-Control-and-Conservation/Local-Land-Charges/Local-Land-Charges-Fees/Local-Land-Charges-Fees.aspx) | £124.00 electronic (CON29R £120.00 + LLC1 £4.00) |
+| [Newcastle upon Tyne, England](https://new.newcastle.gov.uk/planning-building-development/local-land-charges/local-land-charges-search-fees) | £165.10 (CON29 £153.60 + LLC1 £11.50) |
+| [Colchester, England](https://www.colchester.gov.uk/local-authority-search-fees/) | £235.90 |
 
-See [Conwy](https://www.conwy.gov.uk/en/Resident/Planning-Building-Control-and-Conservation/Local-Land-Charges/Local-Land-Charges-Fees/Local-Land-Charges-Fees.aspx), [Newcastle upon Tyne](https://new.newcastle.gov.uk/planning-building-development/local-land-charges/local-land-charges-search-fees) and [Colchester](https://www.colchester.gov.uk/local-authority-search-fees/). Some firms buy a pack from a search company instead, so ask which one your quote uses. Where HM Land Registry holds the register, the search is [£15](https://www.gov.uk/guidance/hm-land-registry-local-land-charges-fees).
+Some firms buy a pack from a search company instead, so ask which one your quote uses. Where HM Land Registry holds the register, the search is [£15](https://www.gov.uk/guidance/hm-land-registry-local-land-charges-fees).
 
 ## How much is the Land Registry fee?
 
@@ -60,7 +60,7 @@ In England and Wales, [HM Land Registry](https://www.gov.uk/guidance/hm-land-reg
 
 ## Is there VAT on disbursements?
 
-Sometimes. The registration fee itself carries no VAT, and both quotes above show it that way. Other lines can have VAT added. HMRC's [guidance on search fees](https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper47000) says that when a solicitor uses a personal search of official records to advise you, the cost counts as part of the solicitor's own service, so VAT applies. The [Law Society](https://www.lawsociety.org.uk/topics/business-management/vat-treatment-of-disbursements-and-expenses) explains that a tax tribunal took a similar view of electronic property searches. That is why a £7 Land Registry search appears as £8.40 on both firms' quotes. Compare totals that include VAT.
+Sometimes. The registration fee itself carries no VAT, and both quotes above show it that way. Other lines can have VAT added. HMRC's [guidance on search fees](https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper47000) says that when a solicitor uses a personal search of official records to advise you, the cost counts as part of the solicitor's own service, so VAT applies. The [Law Society](https://www.lawsociety.org.uk/topics/business-management/vat-treatment-of-disbursements-and-expenses) explains that a tax tribunal took a similar view of electronic property searches. On both firms' quotes, a £7 Land Registry search appears as £8.40 once VAT is added. Compare totals that include VAT.
 
 ## What disbursements do you pay when selling?
 
@@ -85,7 +85,7 @@ Registering the mortgage deed, called a standard security, costs £80. An advanc
 
 ## What are the outlays in Northern Ireland?
 
-Solicitors in Northern Ireland also call these costs outlays. Under the [2014 Fees Order](https://www.legislation.gov.uk/nisr/2014/139/made), a £200,001 to £250,000 transfer is £355 lodged electronically, or £425 otherwise. A mortgage charge is £90 electronically, or £110 otherwise. At £250,000 with a mortgage, lodged electronically, that is £355 + £90 = £445. See [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/). A [draft 2026 Order](https://www.niassembly.gov.uk/globalassets/documents/committees/2022-2027/finance/legislation/delegated-legislation/2026/land-registry-fees-order-ni-2026/annex-a---draft-statutory-rules---the-land-registry-fees-order-northern-ireland-2026.pdf) would replace these fees from August 2027. Property certificates and a search at the Enforcement of Judgments Office are extra, so ask for each to be listed with its price. We did not find published prices for these from Northern Ireland firms.
+Solicitors in Northern Ireland also call these costs outlays. Under the [2014 Fees Order](https://www.legislation.gov.uk/nisr/2014/139/made), a £200,001 to £250,000 transfer is £355 lodged electronically, or £425 otherwise. A mortgage charge is £90 electronically, or £110 otherwise. At £250,000 with a mortgage, lodged electronically, that is £355 + £90 = £445. See [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/). A [draft 2026 Order](https://www.niassembly.gov.uk/globalassets/documents/committees/2022-2027/finance/legislation/delegated-legislation/2026/land-registry-fees-order-ni-2026/annex-a---draft-statutory-rules---the-land-registry-fees-order-northern-ireland-2026.pdf) would change Land Registry fees in stages from August 2027. Property certificates and a search at the Enforcement of Judgments Office are extra, so ask for each to be listed with its price. We did not find published prices for these from Northern Ireland firms.
 
 ## What is an engrossment fee?
 
@@ -93,7 +93,7 @@ An engrossment fee pays for the final, signable version of a legal document, oft
 
 ## When do you pay, and what if the purchase falls through?
 
-Ask before any searches are ordered, because firms differ. [Waterstone Legal](https://waterstonelegal.co.uk/blog/solicitor-fees-for-buying-a-house/), a firm in England, says a buyer whose purchase falls through before exchange pays its £240 including VAT file opening fee and any disbursements already paid out, such as searches. [MJP Conveyancing](https://mjpconveyancing.com/price-transparency-guide/), also a firm in England, caps its first-time buyer package at £200 including VAT even if searches are ordered.
+Ask before any searches are ordered, because firms differ. [Waterstone Legal](https://waterstonelegal.co.uk/blog/solicitor-fees-for-buying-a-house/) says a buyer whose purchase falls through before exchange pays its £240 including VAT file opening fee and any disbursements already paid out, such as searches. [MJP Conveyancing](https://mjpconveyancing.com/price-transparency-guide/) says that if a purchase under its first-time buyer package falls through, the buyer pays it £200 including VAT and nothing more, even if searches have been ordered.
 
 ## What should you check before you accept a quote?
 
@@ -109,7 +109,7 @@ Ask before any searches are ordered, because firms differ. [Waterstone Legal](ht
 
 ### Do I pay disbursements if I am only selling?
 
-A seller in England and Wales does not normally pay those costs.
+Yes, but usually fewer. A seller in England and Wales pays for items such as official copies and bank transfers, not the buyer's searches or registration fee.
 
 ### Can two firms charge different amounts for the same search?
 
@@ -117,15 +117,15 @@ Yes. The council's own fee is the same for everyone, but a firm may buy a search
 
 ### Is the bank transfer fee a disbursement?
 
-Not always. One English quote folds part of a £40 transfer into its fee.
+Only partly, in some cases. On one published quote in England, the bank charges £10 plus VAT and the firm keeps the rest of the £40 as its own fee.
 
 ### Are registration dues the same as the Land Registry fee?
 
 They do the same job. Registration dues are what buyers in Scotland pay Registers of Scotland, while buyers in England and Wales pay HM Land Registry. The amounts are different.
 
-### Should I wait for the Northern Ireland fee change?
+### Are Northern Ireland's Land Registry fees changing?
 
-The 2014 fees still apply.
+Possibly. The 2014 fees still apply, but a draft 2026 Order would change them in stages from August 2027.
 
 ## Sources
 
