@@ -5,7 +5,7 @@ short: Conveyancing disbursements
 description: "Conveyancing disbursements are costs your solicitor pays to others for you. See published prices for searches, Land Registry fees and bank transfers in the UK."
 summary: "Disbursements are costs your solicitor pays to others for you, such as searches and land-registration fees. On one published freehold purchase quote in England they add up to £572.40 on top of a £1,500 legal fee including VAT, before stamp duty. Scotland and Northern Ireland call the same kind of costs outlays."
 date: 2026-11-21
-updated: 2026-12-24
+updated: 2026-12-25
 category: conveyancing
 nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
@@ -85,7 +85,7 @@ Registering the mortgage deed, called a standard security, costs £80. An advanc
 
 ## What are the outlays in Northern Ireland?
 
-Solicitors in Northern Ireland also call these costs outlays. Under the [2014 Fees Order](https://www.legislation.gov.uk/nisr/2014/139/made), a £200,001 to £250,000 transfer is £355 lodged electronically, or £425 otherwise. A mortgage charge is £90 electronically, or £110 otherwise. At £250,000 with a mortgage, lodged electronically, that is £355 + £90 = £445. See [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/). A [draft 2026 Order](https://www.niassembly.gov.uk/globalassets/documents/committees/2022-2027/finance/legislation/delegated-legislation/2026/land-registry-fees-order-ni-2026/annex-a---draft-statutory-rules---the-land-registry-fees-order-northern-ireland-2026.pdf) would change Land Registry fees in stages from August 2027. Property certificates and a search at the Enforcement of Judgments Office are extra, so ask for each to be listed with its price. We did not find published prices for these from Northern Ireland firms.
+Solicitors in Northern Ireland also call these costs outlays. Under the [2014 Fees Order](https://www.legislation.gov.uk/nisr/2014/139/made), a £200,001 to £250,000 transfer is £355 lodged electronically, or £425 otherwise. A mortgage charge is £90 electronically, or £110 otherwise. At £250,000 with a mortgage, lodged electronically, that is £355 + £90 = £445. See [conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/). The [Land Registry (Fees) Order (Northern Ireland) 2026](https://www.legislation.gov.uk/nisr/2026/224/made) (S.R. 2026 No. 224), made on 10 December 2026, is due to change the house-transfer scale on 28 June 2028. The 2014 fees apply until then. Property certificates and a search at the Enforcement of Judgments Office are extra, so ask for each to be listed with its price. We did not find published prices for these from Northern Ireland firms.
 
 ## What is an engrossment fee?
 
@@ -125,7 +125,7 @@ They do the same job. Registration dues are what buyers in Scotland pay Register
 
 ### Are Northern Ireland's Land Registry fees changing?
 
-Possibly. The 2014 fees still apply, but a draft 2026 Order would change them in stages from August 2027.
+The 2014 fees still apply to house transfers. The Land Registry (Fees) Order (Northern Ireland) 2026 was made on 10 December 2026 and is due to change that scale on 28 June 2028.
 
 ## Sources
 
@@ -145,6 +145,6 @@ Checked 24 December 2026.
 - [Registers of Scotland registration fees](https://kb.ros.gov.uk/fees/registration-fees), last updated 22 November 2026
 - [Complete Conveyancing fees](https://complete-conveyancing.com/conveyancing-fees/)
 - [Land Registry (Fees) Order (Northern Ireland) 2014](https://www.legislation.gov.uk/nisr/2014/139/made)
-- [Draft Land Registry (Fees) Order (Northern Ireland) 2026](https://www.niassembly.gov.uk/globalassets/documents/committees/2022-2027/finance/legislation/delegated-legislation/2026/land-registry-fees-order-ni-2026/annex-a---draft-statutory-rules---the-land-registry-fees-order-northern-ireland-2026.pdf)
+- [Land Registry (Fees) Order (Northern Ireland) 2026](https://www.legislation.gov.uk/nisr/2026/224/made), S.R. 2026 No. 224, made 10 December 2026
 - [Home Builders Federation: engrossment fee](https://new-homes.co.uk/engrossment-fee/), reviewed 4 November 2026
 - [Waterstone Legal: solicitor fees for buying a house](https://waterstonelegal.co.uk/blog/solicitor-fees-for-buying-a-house/)
