@@ -1,22 +1,22 @@
 ---
 title: "How much does confirmation cost in Scotland?"
-seo_title: "Confirmation Costs in Scotland"
-short: Confirmation costs in Scotland
-description: "Confirmation in Scotland is free for estates up to £50,000, then £351 up to £250,000 and £705 above that. Solicitors' fees for the executry are extra."
-summary: "From 1 April 2026, confirmation costs nothing when the estate for which it is required is £50,000 or less, £351 up to £250,000, and £705 above that. An estate of £36,000 or less can be prepared with help from the sheriff clerk, and there is no court fee for the confirmation itself. Solicitors' fees for the executry are extra."
+seo_title: "Confirmation Fees Scotland: Court Dues & Solicitor Costs"
+short: Confirmation fees in Scotland
+description: "Confirmation in Scotland: no court fee up to £50,000, £351 to £250,000, £705 above. Plus published solicitor fees for confirmation only, VAT and outlays."
+summary: "From 1 April 2026, confirmation in Scotland costs no court fee when the estate for which it is required is £50,000 or less, £351 up to £250,000, and £705 above that. Published confirmation-only solicitor fees checked on 28 December 2026 include a Wilson & Fish example of £995 plus VAT (£1,194), and starting prices from £1,200 plus VAT (£1,440) at Morgan Law and The Glasgow Law Practice, before outlays."
 date: 2026-11-21
-updated: 2026-11-30
+updated: 2026-12-28
 category: probate
 nations: [Scotland]
 service: grant
 ---
-Confirmation is the document a Scottish sheriff court issues to the executors of someone who has died. Banks, insurers and the property registers ask for it before they will release assets that were in the person's sole name. From 1 April 2026 the court fee is based on the value of the estate for which confirmation is required. It is nothing up to £50,000, **£351** from £50,000.01 to £250,000, and **£705** above £250,000. A solicitor's fee is separate. The figures in this guide were checked on 21 November 2026.
+Confirmation in Scotland costs a sheriff court fee of nothing up to £50,000, **£351** from £50,000.01 to £250,000, and **£705** above £250,000. Published confirmation-only solicitor fees we found start from about **£995 to £1,200 plus VAT**, before outlays.
 
-You can [compare confirmation fees](/probate/scotland/) for a confirmation-only service or full executry. [Probate costs across the UK](/blog/probate-costs-uk/) puts the English, Welsh and Northern Irish court fees next to these. [Fixed fee or percentage](/blog/probate-fixed-fee-vs-percentage/) is a way to compare the solicitor's charge, which is the larger and more variable part.
+Those dues apply from 1 April 2026. Checked 28 December 2026. [Compare confirmation fees](/probate/scotland/). [UK probate costs](/blog/probate-costs-uk/) covers England and Wales, and Northern Ireland.
 
-## The sheriff court fee
+## What are the confirmation dues in Scotland?
 
-The bands are in the Sheriff Court Fees Order 2026. They use the value of the estate vested in or belonging beneficially to the person who died, of which confirmation is required: in short, the estate you list in the inventory as needing confirmation.
+The bands are in the Sheriff Court Fees Order 2026. They use the estate listed in the inventory as needing confirmation.
 
 | Value of the estate for which confirmation is required | Court fee from 1 April 2026 |
 | --- | --- |
@@ -24,80 +24,127 @@ The bands are in the Sheriff Court Fees Order 2026. They use the value of the es
 | £50,000.01 to £250,000 | £351 |
 | Over £250,000 | £705 |
 
-A further table of fees applies from 1 April 2027, so check the Scottish Courts and Tribunals Service list if you apply after that date.
+If the inventory declares that confirmation is not required, the fee is 50% of the band. The other 50% is payable if confirmation is later needed (Fees Order 2026, Part 1, paragraph 3(c)). An additional or corrective inventory uses the same bands. A further table applies from 1 April 2027.
 
-Extra documents are cheaper if you order them when you lodge the inventory.
+| Document | With the inventory | Ordered later |
+| --- | --- | --- |
+| Certificate of confirmation | £10 | £23 for the first, then £10 each |
+| Copy or duplicate confirmation | £15 | £33 |
+| Certified extract of the confirmation and will | £33 | £46 |
+| Dative petition | £23 | £23 |
 
-| Document, ordered with the inventory | Fee |
-| --- | --- |
-| Certificate of confirmation, for a particular asset | £10 |
-| Copy or duplicate confirmation | £15 |
-| Certified extract of the confirmation and the will, if there is one | £33 |
-| Petition to appoint an executor (a dative petition) | £23 |
+A certificate has the same effect as the confirmation for that asset. Court dues carry no VAT.
 
-The same documents ordered later cost more, because a search fee is added. A certificate of confirmation has the same effect as the confirmation for the asset it names, and it lets you approach more than one organisation at once.
+You cannot claim the usual sheriff court fee exemption against commissary fees. Certificates and copies remain payable. A nil inventory fee applies where the estate is already exempt from inheritance tax because of certain deaths in service.
 
-You cannot claim the usual sheriff court fee exemption against the confirmation fee. The fee order says the exemptions for civil legal aid and for certain benefits do not apply to commissary fees, which is the name for this part of the court's work. The small-estates guidance says the same in plain terms: you cannot apply for a fee exemption when applying for confirmation, and fees for certificates and copies remain payable.
+## How much do solicitors charge for confirmation only?
 
-An additional or corrective inventory is charged on the same bands. That is the form you use if something was missed, or a value has to be changed.
+There is no set solicitor's fee. These published starting prices and examples, checked on 28 December 2026, are not quotes. Your estate may cost more.
 
-## Small estates: £36,000 or under
+| Firm | What it covers | Fee | Source |
+| --- | --- | --- | --- |
+| Wilson & Fish Solicitors, Glasgow | Example confirmation-only service, February 2026. Disbursements nil | £995 + VAT £199 = £1,194 | [Pricing](https://www.wilsonandfish.co.uk/our-pricing/) |
+| Morgan Law | Confirmation only; executors supply the information | From £1,200 + VAT (£1,440 including VAT) | [Estate costs](https://morganlaw.co.uk/fees/cost-of-dealing-with-an-estate/) |
+| Morgan Law | Initial meeting only | From £250 + VAT (£300) | Same page |
+| Morgan Law | Full administration, hourly: partner £295, associate £255, solicitor £230, trainee or paralegal £200, all + VAT | Hourly | Same page |
+| The Glasgow Law Practice | Confirmation only: property the only asset, valid will | From £1,200 + VAT and outlays | [Executries](https://www.theglasgowlawpractice.co.uk/private-client/executries-lawyer-glasgow/) |
+| The Glasgow Law Practice | Confirmation only, intestate: petition and bond needed | From £1,500 + VAT | Same page |
+| The Glasgow Law Practice | Full executry with a will | From £2,500 + VAT | Same page |
+| The Glasgow Law Practice | Full executry, intestate | From £3,500 + VAT | Same page |
+| Wm Skelton & Co | Executry, hourly | £190 + VAT (£228) an hour | [Price guide](https://wmskelton.co.uk/wp-content/uploads/2026/03/EXECUTRY-April-2026.pdf) |
 
-The Scottish Courts and Tribunals Service treats an estate as small when the total value of the person's money and property is **£36,000 or less**. Work that figure out without deducting debts. The funeral, household bills and the balance of a mortgage stay in the total. Bank balances include interest up to the date of death.
+Morgan Law says the average bond of caution premium is £270. Wm Skelton & Co lists will recording dues of £44, including two extracts. Use the sheriff court table above for court dues.
 
-For a small estate, the sheriff clerk can help you complete the inventory. Phone the sheriff clerk for the area where the person lived and book an appointment. If that court is awkward to get to, your local sheriff clerk can complete the inventory instead. Take the small-estate checklist. For a death on or after 1 January 2022 the form the clerk completes with you is form C1. Court staff cannot give legal advice, and they cannot help you divide the estate once confirmation has been issued.
+[Compare confirmation-only fees in Scotland](/probate/scotland/).
 
-Because a small estate is under £50,000, the court fee for the confirmation itself is nil. You still pay for any certificates or copies you order.
+## What does a confirmation-only fee include, and what is extra?
 
-A large estate, meaning anything over £36,000, is one the court service will not help you prepare. It points people to a solicitor. The Law Society of Scotland can give you names.
+Confirmation only is usually the inventory and the tax forms. You then collect the assets. A full executry also collects the estate, deals with any sale, debts, tax and payments to beneficiaries. See [executry solicitor fees in Scotland](/blog/executry-solicitor-fees-scotland/).
 
-## If there is no will
+Outlays sit outside the legal fee unless the quote includes them: court dues, certificates, will registration, a bond of caution and its premium, and a dative petition at £23 where there is no will and the estate is over £36,000. Selling a house is separate conveyancing.
 
-Where there is no will, the person who wants to be executor may need a **bond of caution**. It is insurance against someone taking up the estate who is not entitled to, and against an executor failing to distribute it as the law requires. The premium is set by the insurer. The court does not publish a premium.
+## Is VAT charged on confirmation fees?
 
-Two points from the Scottish Courts and Tribunals Service matter to the cost:
+VAT at 20% is charged on the solicitor's fee. Court dues carry no VAT. Add 20% to a "plus VAT" price before you compare quotes. Wilson & Fish's example is £995 plus VAT of £199, which is £1,194. Morgan Law's £1,200 plus VAT is £1,440 including VAT.
 
-- If the estate is under £36,000 and the sheriff clerk helps prepare the inventory, a bond of caution is not required.
-- If a solicitor prepares the inventory in a case where a bond is required, you need the bond before confirmation is issued. The solicitor explains the steps and the premium.
+## Fixed fee, hourly rate or a percentage of the estate?
 
-If the estate is over £36,000 and there is no will, you also apply to be appointed executor, by a dative petition. The court fee for that petition is £23. The court service recommends legal advice for that application.
+Firms charge a fixed fee, an hourly rate, or a percentage of the estate. Confirmation only is often a fixed fee. A full executry is often hourly. Ask for any percentage in pounds. [Fixed fee or percentage](/blog/probate-fixed-fee-vs-percentage/).
 
-## What a solicitor charges
+## How long does confirmation take in Scotland?
 
-Solicitors offer confirmation only, or the full executry. Confirmation only is often a fixed fee: the firm prepares the inventory and the tax forms, and you collect the assets. Full executry is the collecting, the sale or transfer of property, the debts, the tax and the payments to beneficiaries. Firms charge a fixed fee, an hourly rate, or a percentage of the estate. Ask for any percentage as a pound figure for this estate before you compare it with a fixed fee. VAT is added to the legal fee. What that charge covers on a full executry, and how an executor can question the account, is set out in [solicitors' fees for winding up an estate in Scotland](/blog/executry-solicitor-fees-scotland/).
+The Scottish Courts and Tribunals Service does not publish a set number of weeks. Timing depends on a complete inventory, any inheritance tax steps, and whether a dative petition or bond of caution is needed first.
 
-[Compare confirmation-only fees in Scotland](/probate/scotland/). The total on Compare Legal includes VAT and the disbursements the firm lists. The court fee above should be one of those disbursements, or it should be named beside the quote.
+## What if the estate is £36,000 or less?
+
+A small estate is **£36,000 or less**, counted without deducting debts. Funeral costs, bills and any mortgage balance stay in. Bank interest to the date of death is included.
+
+The sheriff clerk can help complete the inventory, by appointment. Take the small-estate checklist. For a death on or after 1 January 2022 the form is C1. Court staff cannot give legal advice, or help divide the estate afterwards.
+
+The confirmation fee is nil, because a small estate is under £50,000. Certificates and copies are still charged. Above £36,000 the court will not prepare the inventory. The Law Society of Scotland can give solicitor names.
+
+## What if there is no will?
+
+The would-be executor may need a **bond of caution**, insurance against the estate being taken or distributed wrongly. The insurer sets the premium. Morgan Law says the average is £270.
+
+- If the estate is under £36,000 and the sheriff clerk prepares the inventory, a bond is not required.
+- If a solicitor prepares the inventory where a bond is required, the bond is needed before confirmation is issued.
+
+Over £36,000 with no will, you also lodge a dative petition. The court fee is £23. The court recommends legal advice. The Glasgow Law Practice starts confirmation only from £1,500 plus VAT in that case, and from £1,200 plus VAT where the property is the only asset and there is a valid will.
 
 ## Inheritance tax, and when you may not need confirmation
 
-Inheritance tax uses the same rules across the UK. Most estates pay none. Where tax is due, some of it is usually paid before confirmation. The current bands are on the [inheritance tax](https://www.gov.uk/inheritance-tax) pages on GOV.UK.
+Inheritance tax uses the same UK rules. Most estates pay none. Where tax is due, some is usually paid before confirmation ([GOV.UK](https://www.gov.uk/inheritance-tax)). Ask who prepares the form.
 
-You may not need confirmation if the organisation holding the money will release it without one. Each bank and insurer sets its own limit, so ask each of them. A house or flat in the sole name of the person who died almost always needs confirmation before it can be transferred or sold. Selling it is a separate instruction: [compare conveyancing fees in Scotland](/conveyancing/scotland/).
+You may not need confirmation if the holder will release the money without one. Each bank sets its own limit. A solely owned house or flat almost always needs confirmation before sale or transfer. Legal rights can add work.
 
-A spouse or civil partner, and children, may have legal rights in the moveable estate whatever a will says. That can add work, and it is one reason a Scottish will is drafted with those rights in mind. [Wills across the UK](/blog/wills-and-powers-of-attorney-uk-differences/) explains legal rights.
+## How do I compare quotes for confirmation?
+
+Compare written totals for the same job. See [questions to ask before instructing a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/).
+
+Before you ask for confirmation quotes:
+
+1. List the estate value, and which assets need confirmation.
+2. Say whether there is a will, and whether a bond of caution is needed and what the premium is.
+3. Say how many certificates of confirmation you need.
+4. Say whether a property is being sold.
+5. Ask whether the quote is confirmation only or the full executry, and who prepares the inheritance tax form.
+6. Ask for the fee in pounds, including VAT.
+7. Ask for a list of outlays: court dues, certificates, will registration, any bond and any dative petition.
 
 ## Frequently asked questions
 
-### How much does confirmation cost in 2026?
+### Do I need a solicitor for confirmation in Scotland?
 
-From 1 April 2026 the sheriff court fee is nil up to £50,000, £351 up to £250,000, and £705 above that. Certificates and copies are extra if you need them. A solicitor's fee for preparing the application, or for the full executry, is on top.
+No. You can apply yourself. At £36,000 or less the sheriff clerk will help with the inventory. Above that, consider a solicitor if there is a house, tax, or no will.
+
+### Is VAT charged on confirmation dues?
+
+No. Court dues carry no VAT. VAT at 20% is charged on the solicitor's fee.
+
+### How much is a certificate of confirmation?
+
+£10 with the inventory. Ordered later, the first is £23 and each further certificate then is £10.
+
+### Can I get a fee exemption?
+
+You cannot claim the usual sheriff court fee exemption against commissary fees. Certificates and copies remain payable. A nil inventory fee applies where the estate is already exempt from inheritance tax because of certain deaths in service.
 
 ### Is confirmation the same as probate?
 
-It does the same job. Executors apply to the sheriff court with an inventory of the estate, and the court issues confirmation. The fee depends on the value of that estate. England and Wales charge a flat £526 probate fee above £5,000. [Probate costs across the UK](/blog/probate-costs-uk/) compares the three systems.
+It does the same job. Scotland uses confirmation. England and Wales, and Northern Ireland, use probate, or letters of administration where there is no will.
 
-### Can I apply for confirmation myself?
+### Who pays the confirmation fee?
 
-Yes. If the estate is £36,000 or less, the sheriff clerk will help you prepare the inventory, by appointment. Above that, you prepare it yourself or with a solicitor. A solicitor is worth considering when there is a house, a business, inheritance tax to pay, or no will.
-
-### Do I pay a court fee for a small estate?
-
-The confirmation itself has no court fee when the value for which you need confirmation is £50,000 or under, which includes every small estate. Copies and certificates still have a fee. You cannot apply to have the confirmation fee waived. If you use a solicitor, their fee is separate.
+The executor arranges payment. Court dues and any solicitor's fee are usually met from the estate.
 
 ## Sources
 
-- [Sheriff court fees](https://www.scotcourts.gov.uk/taking-action/court-fees/sheriff-court-fees/) (Scottish Courts and Tribunals Service)
-- [The Sheriff Court Fees Order 2026](https://www.legislation.gov.uk/ssi/2026/74)
-- [Small estates](https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/small-estates/) (Scottish Courts and Tribunals Service)
-- [Guide to dealing with a deceased's estate in Scotland](https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/guide-to-dealing-with-a-deceaseds-estate-in-scotland/) (Scottish Courts and Tribunals Service)
-- [Inheritance tax](https://www.gov.uk/inheritance-tax) (GOV.UK)
+Checked 28 December 2026.
+
+- [Sheriff court fees](https://www.scotcourts.gov.uk/taking-action/court-fees/sheriff-court-fees/)
+- [Sheriff Court Fees Order 2026](https://www.legislation.gov.uk/ssi/2026/74/schedule/1/part/1)
+- [Small estates](https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/small-estates/)
+- [Deceased's estate guide](https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/guide-to-dealing-with-a-deceaseds-estate-in-scotland/)
+- [Inheritance tax](https://www.gov.uk/inheritance-tax) and [VAT rates](https://www.gov.uk/vat-rates)
+- [Wilson & Fish](https://www.wilsonandfish.co.uk/our-pricing/), [Morgan Law](https://morganlaw.co.uk/fees/cost-of-dealing-with-an-estate/), [The Glasgow Law Practice](https://www.theglasgowlawpractice.co.uk/private-client/executries-lawyer-glasgow/), [Wm Skelton & Co](https://wmskelton.co.uk/wp-content/uploads/2026/03/EXECUTRY-April-2026.pdf)
