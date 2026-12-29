@@ -38,7 +38,7 @@ Scotland uses a continuing power of attorney for money and property, and a welfa
 
 A solicitor, or a medical practitioner, must sign a certificate that you understand what you are signing. That professional's charge is separate from the £99. You may get help with a solicitor's fee through the advice and assistance scheme. The Scottish Legal Aid Board publishes who qualifies.
 
-You may pay no registration fee if you receive certain benefits. For Personal Independence Payment or Adult Disability Payment, that exemption applies only if your gross annual income is £26,437 or less. The Office of the Public Guardian (Scotland) lists the other qualifying benefits and the exemption form. If you claim the exemption, you post the power of attorney rather than using the electronic service. You can [compare power of attorney fees in Scotland](/wills/scotland/).
+You may pay no registration fee if you receive certain benefits. For Personal Independence Payment or Adult Disability Payment, that exemption applies only if your gross annual income is £26,437 or less. The Office of the Public Guardian (Scotland) lists the other qualifying benefits and the exemption form. If you claim the exemption, you post the power of attorney rather than using the electronic service. You can [compare power of attorney fees in Scotland](/wills/scotland/). [Power of attorney costs in Scotland](/blog/power-of-attorney-cost-scotland/) covers the £99 fee, exemptions, published solicitor prices and the registration wait.
 
 ## Northern Ireland: enduring powers of attorney
 
