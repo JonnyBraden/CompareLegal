@@ -1,113 +1,134 @@
 ---
 title: "How much does a separation agreement cost in the UK?"
-seo_title: "Separation Agreement Cost UK: What You'll Pay (2026)"
+seo_title: "Separation Agreement Cost UK & Minute of Agreement Scotland"
 short: Separation agreement cost
-description: "There is no court fee for a separation agreement in England and Wales. Scotland charges £20 to register a minute of agreement, and a solicitor's fee is extra."
-summary: "The cost is driven by the solicitor's work, not by one UK court fee. In England and Wales the agreement itself has no court fee and a later consent order is £62; Scotland charges £20 to register a minute of agreement; in Northern Ireland a court fee applies only if you ask the court to deal with the finances."
+description: "Minute of agreement cost in Scotland is £20 to register, plus the solicitor. UK separation agreement fees start at £800 plus VAT where a firm publishes a price."
+summary: "How much does a separation agreement cost? There is no single UK price. Published solicitor fees checked on 30 December 2026 start at £800 plus VAT in England and Wales, and at £695 for a minute of agreement in Scotland, plus £20 to register it. A separation agreement itself has no court fee in England, Wales or Northern Ireland."
 date: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-30
 category: family-law
 nations: [England, Wales, Scotland, Northern Ireland]
 service: finances
 ---
-The cost of a separation agreement is driven by the solicitor's work: how much is still to be agreed, and whether the home, pensions or children make the drafting harder. There is no single UK court fee for the agreement itself: in England and Wales the fee to have those terms approved later as a consent order is £62, Scotland charges £20 to register a minute of agreement, and Northern Ireland charges a court fee only when you ask the court to deal with the finances.
+How much does a separation agreement cost? There is no single UK price: published solicitor fees checked on 30 December 2026 start at **£800 plus VAT** in England and Wales, and in Scotland a minute of agreement starts at a published **£695**, plus **£20** to register it. England, Wales and Northern Ireland charge no court fee for the agreement itself. [Compare family law fees](/family-law/).
 
-Figures checked December 2026. England and Wales, including civil partners, share these fees. [Compare family law fees](/family-law/). Firms set the solicitor's fee themselves.
+## How much does a separation agreement cost in the UK?
 
-## What does a separation agreement cost?
+Each of you usually needs a solicitor. A later [consent order](/blog/consent-order-cost/) in England and Wales is **£62**.
 
-A pension, a business, a farm, a home abroad or arrangements for children all add solicitor time. Take separate advice before you sign, so plan for two bills. VAT is charged on that fee. A fixed fee fits terms you have already settled. An hourly rate, while you are still negotiating, is where the bill grows.
+| Firm, England and Wales | Agreed-terms fee | With VAT at 20% |
+| --- | --- | --- |
+| [McCabe and Co](https://www.mccabeandco.com/family/costs/) | £800 plus VAT. Advice extra | £960 |
+| [Jayne Acklam Family Law](https://jayneacklamfamilylaw.co.uk/charges/) | £850 plus VAT | £1,020 |
+| [OLS Solicitors](https://www.ols-solicitors.co.uk/fixed-fee-separation-agreements/) | £899 plus VAT | £1,078.80 |
+| [Family Law Consultants](https://familylawconsultants.co.uk/how-we-charge/separation-deed-package) | £1,180 plus VAT. ID check extra | £1,416 |
+| [Laker Legal](https://lakerlegal.co.uk/charges-fixed-fees/separation-agreement-fees/) | From £1,250 plus VAT | From £1,500 |
+| [Kayson Family Lawyers](https://kaysonlaw.co.uk/fixed-fee/) | £1,800 plus VAT, plus £36 ID check | £2,160 plus ID check |
 
-| Nation | Document | Binding status | Official fee | How to make it enforceable |
-| --- | --- | --- | --- | --- |
-| England and Wales | Separation agreement, often a deed | Contract, not a court order | None. Later consent order £62 | Consent order after the conditional order |
-| Scotland | Minute of agreement | Binding contract, open to challenge if not fair and reasonable when signed | £20, including the first extract | Register for preservation and execution |
-| Northern Ireland | Separation agreement or deed | Private until made a rule of court | None for the deed. Ancillary relief £407 county or £488 High Court | Lodge it with the petition |
+[Stephensons](https://www.stephensons.co.uk/site/individuals/srvfamily/fixed_price_family_law/) publishes £1,500 plus VAT, and [Sarker Solicitors](https://www.sarkersolicitors.co.uk/fees) from £1,250 plus VAT. McCabe and Co and Jayne Acklam Family Law still show older court fees on those pages.
 
-Judicial separation, an order that you are separated without ending the marriage, is **£426** in England and Wales (EX50, updated 26 October 2026). A private agreement does not carry it. A financial order that is not by consent is **£321**, and divorce is **£628**. See [divorce costs](/blog/divorce-costs-uk/).
+## What is included in the fee?
 
-## Is a separation agreement legally binding?
+A fixed fee usually covers drafting agreed terms, advice on signing, and a round of changes. The first meeting, negotiation, pensions and the other person's advice are often extra. Family Law Consultants caps its package at four hours. Sarker charges from **£600 plus VAT** for independent advice.
 
-In England and Wales it is not a court order. [GOV.UK](https://www.gov.uk/money-property-when-relationship-ends/apply-for-consent-order) says you draft a consent order and a judge approves it if it is fair. On divorce or dissolution that cannot happen before the conditional order, and the order takes effect with the final order.
+In Scotland, [Rooney Family Law](https://www.rooneyfamilylaw.co.uk/our-fees/) charges a minimum for the first draft, then hourly for later work and registration. [Macbeath Family Law](https://www.macbeathfamilylaw.co.uk/) includes VAT and standard outlays, and charges **£600** to check a minute drafted elsewhere.
 
-Where it was properly and fairly made, with competent legal advice, the court should not displace it unless holding you to it would be unjust (*Edgar v Edgar*). A clear deal in the financial case is not usually undone by a quarrel about drafting (*Xydhias v Xydhias*). [Consent order costs](/blog/consent-order-cost/) sets out the £62 fee. A new child arrangements application in England and Wales is **£270**: see [children arrangements](/blog/children-arrangements-order-cost/). Transferring the home is also conveyancing: [transfer of equity solicitor fees](/blog/transfer-of-equity-solicitor-fees/).
+If the home will change hands, use the [Land Registry fee calculator](/tools/land-registry-fee-calculator/).
 
-## How is it different in Scotland?
+## What disbursements and outlays apply?
 
-Scotland uses a **minute of agreement**, which [mygov.scot](https://www.mygov.scot/separation-agreement) describes as a legally binding separation agreement. Registration in the Books of Council and Session is voluntary. Solicitors usually do it so an official copy is kept.
+- **England and Wales.** No court fee for the agreement. A consent order is **£62** in [EX50](https://www.gov.uk/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50), updated 18 December 2026.
+- **Scotland.** [Registers of Scotland](https://kb.ros.gov.uk/fees/registration-fees) charges **£20** to register a deed in the Books of Council and Session, including the first extract. Each further extract is **£20 plus VAT**. Paper and digital extracts are both charged if you want both. [McSherry Halliday](https://www.mcsherryhalliday.co.uk/wp-content/uploads/PRICE-TRANSPARENCY-DOCUMENT-June-2026.pdf) also lists **£50 plus VAT** for ID and storage, and **£35 plus VAT** for posts.
+- **Northern Ireland.** No fee for the deed. A court fee applies if the court is asked to deal with the finances.
 
-Registers of Scotland charges **£20**, including the first extract (updated 22 November 2026). Each further extract is £20 plus VAT, and both a paper and a digital extract are charged if you want both. Where the deed consents to preservation and execution, the extract is equivalent to a Court of Session decree and can support summary diligence in some cases. It must be a self-proving original.
+## Is VAT charged on the solicitor's fee?
 
-If the minute sets out financial provision on divorce, section 16 of the Family Law (Scotland) Act 1985 lets the court set it aside or vary it where it was not fair and reasonable at the time. A clause that blocks that application is void. [Family law fees in Scotland](/family-law/scotland/).
+The standard VAT rate is **20%** ([GOV.UK](https://www.gov.uk/vat-rates)). Most fees above are plus VAT. Macbeath's fixed fees include VAT. [XK Solicitors](https://www.xksolicitors.co.uk/divorce-fees/) publishes **£695** without saying whether VAT is included. Add 20% before you compare a plus-VAT quote.
 
-## What about Northern Ireland?
+## How long does a separation agreement take?
 
-The deed is private until a court makes it a rule of court. [nidirect](https://www.nidirect.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership) lets you lodge that agreement with the divorce petition.
+No official UK timescale is published. In Scotland, [Rooney Family Law](https://www.rooneyfamilylaw.co.uk/resources/legal-guides/minute-of-agreement-scotland/) says a minute is commonly concluded within a few weeks where terms are agreed, and more usually takes several months where matters still need negotiating.
 
-From 1 April 2026 the [Family Proceedings Fees Order](https://www.legislation.gov.uk/nisr/2026/38) sets **£326** to lodge a petition, **£407** to set a county court case down (**£488** in the High Court), **£123** for the decree absolute, and the same £407 or £488 to file for ancillary relief. The hearing fee and the ancillary relief notice are separate items. An order by consent is outside the other-application fee of £189 to a Master or £244 to a judge, so ask the court which fee your form carries. Most fees rise again on 1 April 2027 and 1 April 2028. You cannot petition in the first two years. [Family law fees in Northern Ireland](/family-law/northern-ireland/).
+## Is a fixed fee or an hourly rate better?
 
-## Can you turn a separation agreement into a consent order?
+A fixed fee fits settled terms. Hourly rates apply while you negotiate.
 
-In England and Wales, yes. The fee is **£62** for a draft order, Form D81 and a notice of application, usually with no hearing. The court cannot approve it before the conditional order, and applying after the final order can affect pensions. Legal separation uses the same £62. Help with the court fee does not pay the solicitor. Divorce is a separate **£628**.
+In England and Wales, Jayne Acklam Family Law charges **£230** an hour. McCabe and Co charges **£250 plus VAT**. Sarker publishes **£146 to £319** an hour, exclusive of VAT. In Scotland, XK charges **£220** an hour, Rooney **£275 to £400 plus VAT**, and McSherry Halliday **£325 plus VAT**. Ask what happens to a fixed fee if agreement fails.
 
-Scotland enforces the minute by registering it for preservation and execution, rather than converting it into that order. In Northern Ireland you ask for a rule of court, or you file for ancillary relief at the fees above.
+## How do you compare quotes?
 
-## What should you agree before you see a solicitor?
+Compare the total, with VAT and every disbursement. The [SRA Transparency Rules](https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/) require published prices for services such as conveyancing. Separation work is outside that list.
 
-Write the headlines down first. Solicitors charge for time in every nation, so a clear note shortens the drafting.
+Checklist before you ask for quotes:
 
-Checklist before the meeting:
+- Nation, and whether the terms are already agreed
+- Home, mortgage, savings, debts, pensions and maintenance
+- Children: where they live, and time with each of you
+- Separate advice for each of you, and the second fee
+- Fixed fee or hourly rate, VAT, and what is extra
+- In Scotland, the **£20** registration and any further extract
+- What you pay if agreement fails, and which of you the firm acts for
 
-- Which nation's law applies, and where you each live
-- The home, the mortgage, and whether it will be sold
-- Savings, debts, businesses and property abroad
-- Pensions, and any maintenance
-- Where the children live, and time with each of you
-- Divorce now, or separation only
-- Independent advice for each of you before signing
+## How do the three UK documents differ?
 
-Ask the quote for a fixed fee or an hourly rate, what happens if agreement fails, one round of changes, VAT, and the court fee or £20 registration as a disbursement. It should name which of you the solicitor acts for. See [questions to ask before instructing a solicitor](/blog/questions-to-ask-before-instructing-a-solicitor/).
+| Nation | Document | Official fee | Enforceable by |
+| --- | --- | --- | --- |
+| England and Wales | Separation agreement or deed | None | Later consent order, £62 |
+| Scotland | Minute of agreement | £20 to register | Registration for execution |
+| Northern Ireland | Separation deed | None for the deed | Rule of court with the petition |
 
-## How can you keep the cost down?
+**England and Wales.** [GOV.UK](https://www.gov.uk/money-property-when-relationship-ends/apply-for-consent-order) says a financial agreement binds you once a judge approves a consent order, after the conditional order. A child arrangements application is **£270**: see [children arrangements](/blog/children-arrangements-order-cost/).
 
-Agree before anyone drafts. In England and Wales the Family Mediation Voucher Scheme contributes **up to £500** for one case per family. The Ministry of Justice extended it for another year in May 2026. It covers a dispute about a child, or money where a child dispute runs alongside. It does not cover a money-only dispute or the solicitor's drafting. A Mediation Information and Assessment Meeting usually costs around **£120** per person. Mediators set that rate, and the voucher cannot pay it.
+**Scotland.** [mygov.scot](https://www.mygov.scot/separation-agreement) describes a separation agreement as legally binding, drawn up as a minute of agreement. [Registration](https://kb.ros.gov.uk/other-registration-types/register-of-deeds/register-of-deeds-guidance) is voluntary. A deed that consents to preservation and execution can be enforced like a Court of Session decree in some cases, if it is a self-proving original. Under [section 16 of the 1985 Act](https://www.legislation.gov.uk/ukpga/1985/37/section/16), a court can set aside a divorce finance agreement that was not fair and reasonable when made. See [contact orders in Scotland](/blog/contact-order-cost-scotland/).
 
-The same early note of money, bills and children cuts time in Scotland. In Northern Ireland it is also what avoids a contested hearing. Compare quotes with VAT and disbursements included.
+**Northern Ireland.** [nidirect](https://www.nidirect.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership) lists agreements to be made a rule of court with the divorce petition. Divorce cannot be petitioned in the first two years.
+
+## How much does a minute of agreement cost in Scotland?
+
+Registration is **£20**. Drafting is extra.
+
+| Firm | Published fee |
+| --- | --- |
+| XK Solicitors | £695. VAT not stated. Pension share £350 extra |
+| McSherry Halliday | Interim minute £1,250 plus VAT. Full settlement £1,500 plus VAT. Extract £20 |
+| Macbeath Family Law | £1,400 to £2,000, including VAT and standard outlays |
+| Rooney Family Law | First draft from £1,500 plus VAT. Most £2,000 to £4,000 plus VAT |
+| [Stevenson and Marshall](https://www.stevenson-marshall.co.uk/pricing-policy/) | Possible £1,800 plus VAT of £330 where terms are agreed |
+
+## What does a separation deed cost in Northern Ireland?
+
+The deed has no court fee. From 1 April 2026, [NI fees](https://www.legislation.gov.uk/nisr/2026/38) charge **£407** in the county court or **£488** in the High Court for ancillary relief. A petition is **£326**, the hearing **£407** or **£488**, and the decree absolute **£123**. Fees rise on 1 April 2027. No NI firm price was found today.
+
+## How much does legal separation cost?
+
+Legal separation is a court order. The marriage continues.
+
+- **England and Wales.** [GOV.UK](https://www.gov.uk/legal-separation) says **£426**. [Divorce](/blog/divorce-costs-uk/) is **£628**. A financial order that is not by consent is **£321**.
+- **Scotland.** The [2026 fee order](https://www.legislation.gov.uk/ssi/2026/74/schedules) lists no separate judicial separation fee. An initial writ with no other specified fee is **£176**. Ordinary divorce starts at **£191**. Ask the sheriff clerk.
+- **Northern Ireland.** [Judicial separation](https://www.justice-ni.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership) can be sought at any time, by petition. Sealing a petition is **£326**. Setting down is **£407** or **£488**.
 
 ## Frequently asked questions
 
-### How much does a separation agreement cost in the UK?
+### How much does a separation agreement cost?
 
-The solicitor's work sets it. England and Wales charge no fee for the agreement and £62 later for a consent order. Scotland charges £20 to register. Northern Ireland charges only if the court is asked to deal with the finances.
+Published prices checked on 30 December 2026 start at £800 plus VAT in England and Wales. Scotland charges £20 to register a minute, plus drafting. Northern Ireland charges no fee for the deed.
 
-### How much are separation agreement solicitor fees?
+### How much does a minute of agreement cost in Scotland?
 
-No national fee is published. Ask whether the quote is fixed or hourly, whether it includes VAT, and whether the court or £20 registration fee is extra.
+£20 to register, including the first extract. Each further extract is £20 plus VAT. Published drafting starts at £695, where VAT is not stated.
 
-### What is the minute of agreement cost in Scotland?
+### How much are solicitor fees for a separation agreement?
 
-£20 to register, including the first extract. Each further extract is £20 plus VAT. Drafting is extra.
+Published England and Wales fixed fees for agreed terms run from £800 plus VAT to £1,800 plus VAT. Ask whether VAT, the other person's advice and registration are included.
 
-### How much does a separation agreement cost in Northern Ireland?
+### How much is a legal separation?
 
-Nothing for the deed itself. A petition is £326, the hearing is £407 or £488, the decree absolute is £123, and ancillary relief is £407 or £488.
+In England and Wales the court fee is £426. In Northern Ireland, sealing a petition costs £326. In Scotland, ask the sheriff clerk.
 
-### Is a separation agreement the same as judicial separation?
+### Is a separation agreement the same as a consent order?
 
-No. Judicial separation is a court application. In England and Wales the fee is £426, and the marriage continues.
-
-### Can a separation agreement become a consent order?
-
-In England and Wales, yes, for £62, but not before the conditional order. Scotland registers the minute for £20. Northern Ireland can make it a rule of court.
+In England and Wales a consent order costs £62. Scotland registers a minute for £20. Northern Ireland can make a deed a rule of court.
 
 ## Sources
 
-Checked December 2026.
-
-- [EX50 family court fees](https://www.gov.uk/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50), updated 26 October 2026
-- [Consent order](https://www.gov.uk/money-property-when-relationship-ends/apply-for-consent-order) and [mediation](https://www.gov.uk/looking-after-children-divorce/mediation) (GOV.UK)
-- [Mediation voucher](https://www.gov.uk/guidance/family-mediation-voucher-scheme) and the [May 2026 extension](https://www.gov.uk/government/news/families-spared-time-and-money-during-separation-thanks-to-government-action)
-- [RoS registration fees](https://kb.ros.gov.uk/fees/registration-fees), updated 22 November 2026, and [Register of Deeds](https://kb.ros.gov.uk/other-registration-types/register-of-deeds/register-of-deeds-guidance), updated 1 June 2026
-- [mygov.scot separation agreement](https://www.mygov.scot/separation-agreement) and [1985 Act, section 16](https://www.legislation.gov.uk/ukpga/1985/37/section/16)
-- [PN v SA [2025] EWFC 141](https://caselaw.nationalarchives.gov.uk/ewfc/2025/141)
-- [NI family fees 2026](https://www.legislation.gov.uk/nisr/2026/38) and [nidirect](https://www.nidirect.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership)
+Checked 30 December 2026. [EX50](https://www.gov.uk/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50), [legal separation](https://www.gov.uk/legal-separation), [consent orders](https://www.gov.uk/money-property-when-relationship-ends/apply-for-consent-order), [VAT](https://www.gov.uk/vat-rates), [SRA rules](https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/), [RoS fees](https://kb.ros.gov.uk/fees/registration-fees), [Register of Deeds](https://kb.ros.gov.uk/other-registration-types/register-of-deeds/register-of-deeds-guidance), [mygov.scot](https://www.mygov.scot/separation-agreement), [1985 Act s16](https://www.legislation.gov.uk/ukpga/1985/37/section/16), [sheriff court fees](https://www.legislation.gov.uk/ssi/2026/74/schedules), [NI fees](https://www.legislation.gov.uk/nisr/2026/38), [nidirect](https://www.nidirect.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership), [Department of Justice](https://www.justice-ni.gov.uk/articles/getting-divorce-or-dissolving-civil-partnership). Firm prices are linked above.
