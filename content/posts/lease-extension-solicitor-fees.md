@@ -1,103 +1,128 @@
 ---
-title: "Lease extension solicitor fees in England and Wales"
-seo_title: "Lease Extension Solicitor Fees"
-short: Lease extension fees
-description: "What a lease extension costs in England and Wales: your solicitor's fee, the premium paid, the landlord's costs, and the tribunal and Land Registry fees."
-summary: There is no set solicitor's fee and no set premium for a lease extension in England and Wales. A statutory extension adds 90 years to a flat, or 50 years to a house, and the premium rises sharply once 80 years or fewer remain. If you cannot agree the price, the tribunal fee is £114 to apply and £227 if there is a hearing.
+title: "Lease extension solicitor fees: fixed fees compared"
+seo_title: "Lease Extension Solicitor Fees 2026: Fixed Fees Compared"
+short: Lease extension solicitor fees
+description: "Published fixed fees for a lease extension solicitor start at £750 plus VAT. You usually also pay the landlord's costs, a valuer, the premium and Land Registry."
+summary: "Published fixed fees for a statutory lease extension, checked on 31 December 2026, start at £750 plus VAT and run to £1,750 plus VAT where the firm includes a valuation. The leaseholder usually also pays the landlord's reasonable legal and valuation costs, their own valuer, the premium and the HM Land Registry fee. The statutory route applies in England and Wales."
 date: 2026-11-21
-updated: 2026-12-20
+updated: 2026-12-31
 category: conveyancing
-nations: [England, Wales]
+nations: [England, Wales, Scotland, Northern Ireland]
 service: purchase
 ---
-There is no official solicitor's fee for extending a lease, and no official premium. In England and Wales the statutory route adds 90 years to the lease of a flat, or 50 years to the lease of a house, if you qualify. The premium you pay the landlord is calculated for that flat or house. It rises sharply once 80 years or fewer remain. Your other costs are your own solicitor and valuer, the landlord's reasonable costs, a Land Registry fee to register the new lease, and a tribunal fee only if you cannot agree. Look up that registration fee in the [Land Registry fee calculator](/tools/land-registry-fee-calculator/), using the postal rate because a new lease does not get the reduced electronic fee. You can [compare conveyancing fees in England](/conveyancing/england/) and [in Wales](/conveyancing/wales/). This route does not apply in Scotland or Northern Ireland.
+Lease extension solicitor fees for a statutory claim, on prices firms published and we checked on 31 December 2026, start at **£750 plus VAT** and run to **£1,750 plus VAT** where the firm includes a valuation. You usually also pay the landlord's reasonable legal and valuation costs, your own valuer, the premium, and the HM Land Registry fee.
 
-## What does a lease extension actually buy?
+That route is the 1993 Act for a flat and the 1967 Act for a house, in **England and Wales**. [GOV.UK](https://www.gov.uk/leasehold-property/extending-changing-or-ending-a-lease) says a qualifying leaseholder might extend by 90 years on a flat or 50 years on a house. Cost rises significantly once 80 years or fewer remain. [Compare conveyancing fees](/conveyancing/).
 
-[GOV.UK](https://www.gov.uk/leasehold-property/extending-changing-or-ending-a-lease) describes the two statutory extensions. A qualifying leaseholder of a flat can claim a new lease 90 years longer than the term that remains, at a peppercorn ground rent, under the Leasehold Reform, Housing and Urban Development Act 1993. A qualifying leaseholder of a house can claim a 50-year extension under the Leasehold Reform Act 1967. The house rules are different from the flat rules, including how the ground rent is reset. The Leasehold Advisory Service publishes the detail.
+## What does a lease extension solicitor's fixed fee include?
 
-You can also agree an extension informally with the landlord. An informal deal can be on any terms the landlord offers, which may be shorter, or may keep a ground rent. A solicitor's job is to compare that offer with the statutory terms before you accept it.
+The fee pays for the legal work: the lease, a notice or informal deal, the new lease, lender consent and registration. Judge Law, Waterstone Legal and Peppercorn Law say the premium, valuer, landlord's costs and Land Registry fee are extra. Hetts includes a valuation; disbursements are usually £65 extra.
 
-You no longer need to have owned the property for two years before you claim. Section 27 of the Leasehold and Freehold Reform Act 2024 removed that qualifying period on 31 January 2025. You still have to be a qualifying tenant, and the claim is made by the registered owner. HM Land Registry records the change in [practice guide 27](https://www.gov.uk/government/publications/the-leasehold-reform-legislation-pg27/practice-guide-27-the-leasehold-reform-legislation).
+Checked 31 December 2026. Published prices, not quotes.
 
-## Which parts of the 2024 Act are not in force yet?
+| Firm | Cover | Ex VAT | Inc VAT |
+| --- | --- | --- | --- |
+| [Busbys](https://busbyslaw.co.uk/our-fees) | Lease extension. Non-statutory £995 + VAT. Values up to £1,000,000 | £750 | £900 |
+| [Judge Law](https://judgelaw.co.uk/areas-of-practice/conveyancing/lease-extension-solicitors/) | Statutory or informal legal work. ID £19.01 per person extra | £900 | £1,080 |
+| [Waterstone Legal](https://waterstonelegal.co.uk/conveyancing/leasehold-and-lease-extension/) | Statutory from £1,000 + VAT; informal from £750 + VAT | From £1,000 | From £1,200 |
+| [Stephensons](https://www.stephensons.co.uk/site/individuals/srvhouse/london_conveyancing_solicitors/lease_extensions_london/) | From £1,250 + VAT. Section 42 notice a further £500 + VAT | From £1,250 | From £1,500 |
+| [Peppercorn Law](https://www.peppercornlaw.co.uk/services/lease-extension) | Statutory notice, new lease, completion, registration | £1,495 | £1,794 |
+| [Hetts](https://hetts.co.uk/services/lease-extension) | Statutory, including valuation. Informal £1,200 + VAT | £1,750 | £2,100 |
 
-The Leasehold and Freehold Reform Act 2024 will, when the relevant sections are brought into force, extend statutory leases by 990 years, remove marriage value from the price, and stop leaseholders paying the freeholder's process costs. The government's [plain-English explainer](https://www.gov.uk/government/consultations/leasehold-enfranchisement-valuation-rates/plain-english-explainer-extending-your-lease-or-buying-your-freehold-its-getting-cheaper-and-easier) describes those changes as still to come. They need regulations, and a consultation on the valuation rates ran until 21 October 2026. Until they start, budget on the current law:
+Stephensons' page still refers to two years' ownership. That period ended on 31 January 2025.
 
-- The premium still includes marriage value where 80 years or fewer remain. That is why GOV.UK says the cost increases significantly at that point.
-- On a statutory claim, the leaseholder still pays the landlord's reasonable valuation and legal costs. Those costs are not on a tariff.
-- A flat still gains 90 years, not 990.
+## What else do you pay besides the solicitor?
 
-Do not agree a deal, or delay one, on the assumption that the new valuation method already applies. Ask the solicitor to say which statute the quote is based on.
+These extra costs apply in England and Wales.
 
-## What is in the bill?
+| Cost | What is known |
+| --- | --- |
+| Premium | Valued for that property. The [Leasehold Advisory Service calculator](https://www.lease-advice.org/calculator/) is an estimate, not a valuation. |
+| Your valuer | A professional fee. Hetts lists a desktop report at £250 + VAT. |
+| Landlord's costs | On a statutory flat claim, [section 60 of the 1993 Act](https://www.legislation.gov.uk/ukpga/1993/28/section/60) makes the tenant pay reasonable costs of investigating the claim, the valuation and the new lease. No tariff. |
+| HM Land Registry | Scale 1 on the premium plus any quantifiable rent. Peppercorn rent counts as nothing. Lease rate: £45 up to £80,000, £330 from £200,001 to £500,000, £1,105 at £1,000,001 and over. No electronic discount. |
+| Tribunal | £114 to apply, £227 if a hearing is listed, since 13 July 2026. |
+| VAT and extras | VAT on the legal fee is 20%. Stephensons lists ID at £5 + VAT, a transfer at £25 + VAT and office copies at £15 + VAT. |
 
-Checked 21 November 2026. None of the solicitor, valuer or premium lines is an official fee.
+[HM Land Registry](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees) charges no separate surrender fee where a scale fee is paid for the new lease and the owner stays the same.
 
-| Part | What it is | Official figure, where there is one |
-| --- | --- | --- |
-| Your solicitor | Serves or answers the notice, agrees the draft lease, and registers it. The statutory timetable is strict, so this is rarely a do-it-yourself form. | Set by the firm. Compare the total, not a headline. |
-| Your valuer | Calculates, or negotiates, the premium. | A professional fee, not a court fee. |
-| The premium | Paid to the landlord for the extra years. | Not a tariff. GOV.UK points to the Leasehold Advisory Service calculator as a guide only, not a quote. |
-| The landlord's costs | The landlord's reasonable valuation and legal costs on a statutory claim. | No tariff. Still payable by the leaseholder until the 2024 Act cost rules commence. |
-| Tribunal, if you cannot agree | The First-tier Tribunal (Property Chamber) decides the premium and the terms. | £114 to apply under the 1967 Act or the 1993 Act, and £227 if a hearing is listed. In force since 13 July 2026. |
-| HM Land Registry | Registers the new lease. There is no reduced electronic fee for a lease. | Scale 1 on the premium: £45 up to £80,000, £330 from £200,001 to £500,000, and £1,105 over £1 million. |
+The [Land Registry fee calculator](/tools/land-registry-fee-calculator/) looks up Scale 1. It has no lease-extension option. Choose England and Wales, buying, and **by post or on paper**, then enter the premium. That postal figure is the lease rate. See [conveyancing disbursements](/blog/conveyancing-disbursements-explained/).
 
-VAT at 20% is added to your solicitor's fee. A premium can also attract Stamp Duty Land Tax in England, or Land Transaction Tax in Wales, if it is high enough. A peppercorn rent usually means no tax on the rent itself. Many premiums fall inside the nil-rate band. The [stamp duty comparison](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) has the bands, and your conveyancer applies them to the premium rather than to the flat's full market value.
+Stamp Duty Land Tax in England, or Land Transaction Tax in Wales, can apply if the premium is high enough. See the [stamp duty comparison](/blog/stamp-duty-sdlt-ltt-lbtt-compared/) and [conveyancing quotes](/blog/conveyancing-quote-explained-england-wales/).
 
-How these lines should appear on a quote is covered in [conveyancing quotes in England and Wales](/blog/conveyancing-quote-explained-england-wales/). The questions to put to the firm are in [questions to ask before you instruct](/blog/questions-to-ask-before-instructing-a-solicitor/).
+## How do a statutory and an informal lease extension differ?
 
-## How does the statutory route work, in outline?
+**England and Wales.** A statutory claim uses a formal notice. A flat gains 90 years at a peppercorn rent. A house gains 50 years, with different rent rules. If you cannot agree, either side can apply to the tribunal.
 
-You, or more often your solicitor, serve a formal notice on the landlord. That starts a timetable. The landlord responds with a counter-notice. If you agree the premium and the wording of the lease, there is no hearing and no hearing fee. If you do not agree, either side can apply to the First-tier Tribunal (Property Chamber). The application fee is £114. The £227 hearing fee is charged only if a hearing is listed.
+An informal deal is whatever the landlord offers. Waterstone Legal's informal fee starts lower. Ask the solicitor to compare that offer with the statutory terms.
 
-Missing a deadline in that timetable can lose the claim. That is the practical reason firms charge more for a statutory extension than for a simple purchase task, and why the notice is not a form to send casually. An informal deal avoids the timetable and the tribunal, but only if the terms are actually better than the statute once the landlord's costs are included.
+You no longer need two years' ownership. [Section 27](https://www.legislation.gov.uk/ukpga/2024/22/section/27) started on 31 January 2025. [Practice guide 27](https://www.gov.uk/government/publications/the-leasehold-reform-legislation-pg27/practice-guide-27-the-leasehold-reform-legislation) records the change.
 
-## What should you ask before you instruct?
+## What of the Leasehold and Freehold Reform Act 2024 is in force?
 
-- Is the quote for a statutory claim, an informal deal, or both, so you can compare them?
-- Does it include your valuer, or only the legal work?
-- What estimate has the firm given for the landlord's costs, and what happens if those costs come in higher?
-- Is the premium a separate payment to the landlord, not part of the legal fee?
-- Will the fee rise if the claim goes to a tribunal hearing?
-- Who will be registered as the owner before the notice is served?
+Checked on 31 December 2026.
 
-A lease extension is often discussed at the same time as a sale or a remortgage, because a short lease puts buyers and lenders off. It is still a separate piece of work from the purchase quote. [Compare conveyancing fees](/conveyancing/) for the sale or purchase itself.
+**In force:** the two-year qualifying period has gone.
+
+**Not in force:** [section 33](https://www.legislation.gov.uk/ukpga/2024/22/section/33) (990 years), [sections 36](https://www.legislation.gov.uk/ukpga/2024/22/section/36) and [37](https://www.legislation.gov.uk/ukpga/2024/22/section/37) (the new price, including marriage value), and [sections 38](https://www.legislation.gov.uk/ukpga/2024/22/section/38) and [39](https://www.legislation.gov.uk/ukpga/2024/22/section/39) (landlord costs). A statutory flat extension is still 90 years. Marriage value still applies at 80 years or fewer. You still pay the landlord's reasonable costs.
+
+The [Bill guide](https://www.gov.uk/government/publications/guide-to-the-commonhold-and-leasehold-reform-bill/guide-to-the-commonhold-and-leasehold-reform-bill) says those reforms are intended to start as soon as possible after Royal Assent. The Bill is not law.
+
+## How long does a lease extension take?
+
+GOV.UK publishes no set number of weeks. Hetts says the statutory process typically takes 4 to 6 months. Waterstone Legal says the landlord has at least two months to reply, and a tribunal application is needed within six months of the counter-notice if terms are still open.
+
+## Is a fixed fee or an hourly rate better?
+
+A fixed fee fits a standard extension. Stephensons' starting fee is separate from its section 42 charge. Hetts includes the valuation, so a lower legal fee is not automatically cheaper. The [SRA Transparency Rules](https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/) cover sales, purchases and remortgages, not lease extensions. Ask for the total in writing.
+
+## How do you compare lease extension quotes?
+
+Compare the same route, with VAT, and with every extra cost written beside the legal fee.
+
+1. England or Wales, and flat or house.
+2. Years left and ground rent.
+3. Statutory price, informal price, or both.
+4. Whether your valuer is included.
+5. An estimate of the landlord's costs.
+6. Whether VAT, ID checks, lender work, the notice and Land Registry are included.
+7. The fee if the claim goes to the tribunal.
+8. That you are the registered owner, and whether a lender must consent.
+
+A short lease often comes up with a [transfer of equity](/blog/transfer-of-equity-solicitor-fees/) or [shared ownership and new-build costs](/blog/shared-ownership-and-new-build-conveyancing-costs/).
+
+## What applies in Scotland and Northern Ireland?
+
+**Scotland.** The 1993 and 1967 Acts do not apply. [Registers of Scotland](https://kb.ros.gov.uk/land-and-property-registration/leases-and-the-land-register/long-leases-scotland-act-2012) says the Long Leases (Scotland) Act 2012 converted certain ultra-long leases into ownership on 28 November 2015. Qualifying leases generally had to be registered, last more than 175 years, have more than 100 years left if mainly a home, and carry rent of £100 a year or less. Conversion was automatic unless the tenant opted out. Updating the register has no fee.
+
+**Northern Ireland.** The [1971 Act](https://www.legislation.gov.uk/apni/1971/7/section/1) lets a qualifying residential lessee enlarge the lease into a fee simple, or extend it once by up to 50 years, only in the last five years. Some flat leases are excluded. [Ground rent redemption](https://www.finance-ni.gov.uk/articles/how-redeem-your-ground-rent) lets some owners buy out the rent on a long residential lease or fee farm grant. Flats, and leases with 50 years or fewer left, are exceptions. The fee is currently £50. Registering the freehold afterwards is currently £190 by post, or £15 in the Registry of Deeds. See [Northern Ireland conveyancing costs](/blog/conveyancing-costs-northern-ireland/).
 
 ## Frequently asked questions
 
-### How much does a solicitor charge to extend a lease?
+### How much does a lease extension solicitor charge?
 
-There is no official fee. You pay your solicitor, your valuer, the premium, and usually the landlord's reasonable costs. Ask for each of those separately, plus VAT and the Land Registry fee. Tribunal fees apply only if the price is not agreed.
+Published fixed fees checked on 31 December 2026 start at £750 plus VAT at Busbys. Peppercorn Law publishes £1,495 plus VAT. Hetts publishes £1,750 plus VAT including a valuation. You usually also pay the premium, a valuer, the landlord's costs and the Land Registry fee.
 
-### How much is the premium to extend a lease?
+### How much is the Land Registry fee on a lease extension?
 
-It is calculated for the property. It is not a fixed sum, and it rises sharply when 80 years or fewer remain, because marriage value is still part of the price. The Leasehold Advisory Service calculator, which GOV.UK links to, is a guide. It is not the figure the landlord has to accept.
+Scale 1 on the premium, plus any rent that can be quantified. Peppercorn rent counts as nothing. There is no reduced electronic fee. The fee is £45 up to £80,000, and £330 from £200,001 to £500,000.
 
-### Do I have to have owned the flat for two years?
+### Do I still pay the landlord's costs?
 
-No. The two-year qualifying period was removed on 31 January 2025. You still have to qualify as a leaseholder, and the person who claims should be the registered owner.
+Yes, on a statutory claim in England and Wales. Section 60 of the 1993 Act still applies. Sections 38 and 39 of the 2024 Act are not in force.
 
 ### Can I extend by 990 years yet?
 
-Not under the statutory right. That part of the Leasehold and Freehold Reform Act 2024 is not in force. A statutory flat extension is still 90 years on top of what remains, at a peppercorn rent. A statutory house extension is 50 years.
+No. Section 33 is not in force. A statutory flat extension is still 90 years. A house extension is still 50 years.
 
-### What if we cannot agree the price?
+### Do I have to have owned the flat for two years?
 
-Either side can apply to the First-tier Tribunal (Property Chamber). The application fee is £114, and a hearing fee of £227 is payable if a hearing is listed. Both have applied since 13 July 2026. Many claims settle without a hearing.
+No. That period ended on 31 January 2025. You still have to qualify, and the registered owner makes the claim.
 
 ### Does this apply in Scotland or Northern Ireland?
 
-No. This guide is England and Wales only. Scottish and Northern Ireland property law is different. [Conveyancing costs in Northern Ireland](/blog/conveyancing-costs-northern-ireland/) covers long leases and fee farm grants there.
+No. This statutory extension is England and Wales. Scotland converted qualifying ultra-long leases in 2015. Northern Ireland has its own rules.
 
 ## Sources
 
-Figures checked 21 November 2026.
-
-- [Extending, changing or ending a lease](https://www.gov.uk/leasehold-property/extending-changing-or-ending-a-lease) (GOV.UK)
-- [Practice guide 27: the leasehold reform legislation](https://www.gov.uk/government/publications/the-leasehold-reform-legislation-pg27/practice-guide-27-the-leasehold-reform-legislation) (HM Land Registry)
-- [Leasehold and Freehold Reform Act 2024 (Commencement No. 2) Regulations 2025](https://www.legislation.gov.uk/uksi/2025/57) (legislation.gov.uk)
-- [Extending your lease or buying your freehold: plain-English explainer](https://www.gov.uk/government/consultations/leasehold-enfranchisement-valuation-rates/plain-english-explainer-extending-your-lease-or-buying-your-freehold-its-getting-cheaper-and-easier) (GOV.UK)
-- [The Court and Tribunal Fees (Miscellaneous Amendments) Order 2026](https://www.legislation.gov.uk/uksi/2026/642) (legislation.gov.uk)
-- [HM Land Registry registration services fees](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees) (GOV.UK)
-- [Stamp Duty Land Tax](https://www.gov.uk/stamp-duty-land-tax) (GOV.UK)
+Checked 31 December 2026: [GOV.UK](https://www.gov.uk/leasehold-property/extending-changing-or-ending-a-lease), [LEASE calculator](https://www.lease-advice.org/calculator/), [HM Land Registry fees](https://www.gov.uk/guidance/hm-land-registry-registration-services-fees), [Fee Order 2024](https://www.legislation.gov.uk/uksi/2024/931/schedule/1), [1993 Act s60](https://www.legislation.gov.uk/ukpga/1993/28/section/60), [2024 Act](https://www.legislation.gov.uk/ukpga/2024/22/contents), [practice guide 27](https://www.gov.uk/government/publications/the-leasehold-reform-legislation-pg27/practice-guide-27-the-leasehold-reform-legislation), [Bill guide](https://www.gov.uk/government/publications/guide-to-the-commonhold-and-leasehold-reform-bill/guide-to-the-commonhold-and-leasehold-reform-bill), [tribunal fees](https://www.legislation.gov.uk/uksi/2026/642/schedule/6), [VAT](https://www.gov.uk/vat-rates), [SRA rules](https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/), [Registers of Scotland](https://kb.ros.gov.uk/land-and-property-registration/leases-and-the-land-register/long-leases-scotland-act-2012), [NI ground rents](https://www.finance-ni.gov.uk/articles/how-redeem-your-ground-rent), [NI 1971 Act](https://www.legislation.gov.uk/apni/1971/7/section/1). Firm prices are linked above.
