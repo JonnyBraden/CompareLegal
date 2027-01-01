@@ -42,7 +42,7 @@ Paragraph numbers are in Schedule 1 of the fees order. The £291 line is not wri
 
 ## Who can be excused the court fee?
 
-The fee is waived in Scotland for civil legal aid on that step, or special-urgency legal aid. Advice and assistance alone waives a simplified divorce, not a contact order. It is also waived for universal credit, income support, income-based jobseeker's allowance, pension credit guarantee credit or income-related employment and support allowance (a partner's award counts for some). Personal independence payment or Adult Disability Payment waives it only if gross annual income is £26,437 or less, as does a Scottish Welfare Fund payment in the past three months. A domestic interdict or exclusion order is free. A contact order as the main remedy is not. Forms are on the [court fee pages](https://www.scotcourts.gov.uk/taking-action/court-fees/).
+The fee is waived in Scotland for civil legal aid on that step, or special-urgency legal aid. Advice and assistance alone waives a simplified divorce, not a contact order. It is also waived for universal credit, income support, income-based jobseeker's allowance, pension credit guarantee credit or income-related employment and support allowance (a partner's award counts for some). Personal independence payment or Adult Disability Payment waives it only if gross annual income is £26,437 or less, as does a Scottish Welfare Fund payment in the past three months. A domestic interdict or exclusion order is free. See [interdict costs in Scotland](/blog/interdict-cost-scotland/). A contact order as the main remedy is not. Forms are on the [court fee pages](https://www.scotcourts.gov.uk/taking-action/court-fees/).
 
 ## Can legal aid pay for a contact order?
 
